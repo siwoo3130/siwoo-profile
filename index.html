@@ -1,111 +1,180 @@
 <!doctype html>
 <html lang="ko">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="시우의 프로필과 페소캐 소개, 이미지 프롬프트 제작이력, 투고 리스트와 공지사항.">
-<title>時雨 · 시우라는 페이지</title>
-<style>
-/* 01. 색상과 기본값 — 이 변수에서 테마 전체를 조정합니다. */
-:root{--paper:#f8f6f0;--ink:#101110;--blue:#1018c4;--lime:#d3ff16;--muted:#595a62;--rule:#18191c;--line:#c6c5c2;--font:"Arial","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 var(--font);word-break:keep-all}button,a{-webkit-tap-highlight-color:transparent}button,input{font:inherit}button{color:inherit;cursor:pointer}a{color:inherit}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:5px}h1,h2,h3,h4,p,figure{margin:0}h1,h2,h3,h4{line-height:1.18}h1,h2,h3{letter-spacing:-.055em}button{border:0;background:none}img,svg{display:block;max-width:100%}button:disabled{cursor:default}[hidden]{display:none!important}::selection{background:var(--lime);color:var(--ink)}.wrap{max-width:1520px;margin:auto;padding:24px 28px 0}.skip{position:absolute;top:0;left:10px;transform:translateY(-150%);background:var(--lime);padding:12px;z-index:5}.skip:focus{transform:none}.eyebrow{font-size:.875rem;font-weight:700;letter-spacing:.14em}.draft{font-size:.75rem;letter-spacing:.08em;color:var(--muted)}
-/* 02. 머리말과 네 개의 기본 링크. 스크립트 실행 시 접근성 탭으로 향상됩니다. */
-.topline{display:flex;align-items:center;gap:14px;font-weight:800;font-size:1.05rem}.topline::before{content:"";width:17px;height:22px;background:var(--lime);transform:skew(-23deg)}.topline::after{content:"";height:1px;background:var(--rule);flex:1;margin-left:12px}.masthead{display:grid;grid-template-columns:29% 1fr;align-items:end;gap:20px;border-bottom:3px solid var(--rule);padding-top:19px}.wordmark{font-family:"Arial Black","Noto Sans CJK KR","Malgun Gothic",sans-serif;font-size:clamp(5rem,10.4vw,10rem);font-weight:1000;letter-spacing:-.105em;line-height:1.02;position:relative;isolation:isolate;padding:0 0 5px}.wordmark::after{content:"";position:absolute;top:0;bottom:4px;left:71%;width:25%;background:var(--lime);transform:skew(-27deg);z-index:-1}.mast-right{min-width:0}.mast-right>.eyebrow{text-align:right;font-size:clamp(.875rem,1.6vw,1.4rem);letter-spacing:-.02em;padding:3px 0 21px}.tabs{display:flex;border-top:1px solid var(--rule);padding:9px 0 12px;gap:6px}.tabs a{flex:1;min-width:0;text-align:center;text-decoration:none;white-space:nowrap;font-size:clamp(.9rem,1.5vw,1.3rem);font-weight:800;line-height:1.4;padding:12px 5px;position:relative}.tabs a+ a:before{position:absolute;content:"";height:22px;left:-3px;top:50%;transform:translateY(-50%);border-left:1px solid var(--rule)}.tabs a:hover{background:#e9e9df}.tabs a[aria-selected=true]{color:white;background:var(--blue)}.tabs a[aria-selected=true]:before,.tabs a[aria-selected=true]+a:before{opacity:0}.tabs a:nth-child(2){flex:1.5}
-/* 03. 메인 — 창작자와 페소캐, 세 개의 요약 영역 */
-.hero{display:grid;grid-template-columns:46px 35% 1fr;gap:24px;padding:24px 0 18px;border-bottom:2px solid var(--rule);min-height:430px}.margin-note{writing-mode:vertical-rl;font-size:1rem;letter-spacing:.16em;padding:20px 0;border-right:1px solid var(--rule);align-self:stretch}.margin-note:after{content:"";display:inline-block;width:9px;height:9px;background:var(--blue);margin-top:17px}.creator{padding:18px 0 20px 14px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.section-no{display:flex;gap:15px;align-items:center;width:100%;font-size:.875rem;font-weight:700;letter-spacing:.12em}.section-no strong{font-size:3rem;line-height:1;letter-spacing:-.05em;position:relative;padding-bottom:8px}.section-no strong:after{content:"";width:100%;height:2px;background:currentColor;position:absolute;bottom:0;left:0}.section-no span{height:1px;background:currentColor;flex:1;max-width:100px}.creator h1{font-size:clamp(5rem,9vw,9.25rem);font-weight:1000;letter-spacing:-.09em;margin:18px 0 10px;line-height:1}.intro{font-size:clamp(1rem,1.55vw,1.4rem);font-weight:650;line-height:1.65}.tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px;list-style:none;padding:0}.tags li{background:var(--lime);padding:3px 14px;font-weight:800;font-size:1.05rem}.persona{position:relative;background:var(--blue);color:var(--paper);overflow:hidden;isolation:isolate;display:grid;grid-template-columns:48% 52%;align-items:center;min-height:390px;clip-path:polygon(13% 0,100% 0,100% 85%,85% 100%,0 100%)}.persona:after{content:"";position:absolute;right:0;top:0;width:19%;height:12%;background:var(--paper);clip-path:polygon(30% 0,100% 0,100% 100%,0 100%);z-index:-1}.persona-image{height:100%;position:relative;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}.persona-image svg{width:115%;max-width:none;height:100%;position:absolute;bottom:-3%;left:0;fill:var(--paper)}.persona-image img{width:100%;height:100%;object-fit:cover}.persona-copy{padding:23px 24px 38px 8px;position:relative}.persona .section-no{margin-bottom:48px}.persona .section-no strong{font-size:2.5rem}.persona .section-no span{max-width:none}.persona-title{background:var(--paper);color:var(--ink);padding:18px 18px 14px;position:relative}.persona-title:after{content:"";position:absolute;right:14px;bottom:-14px;width:20px;height:48px;background:var(--lime);transform:skew(-25deg)}.persona-title h2{font-size:clamp(1.25rem,2.05vw,2.2rem);letter-spacing:-.06em}.persona-title p{font-size:.75rem;letter-spacing:.3em;font-weight:bold;margin-top:9px}.persona-desc{border-top:1px solid #ffffff80;margin-top:33px;padding-top:14px;font-size:1.05rem}.overview{display:grid;grid-template-columns:1.12fr 1fr 1fr;padding:25px 0 32px;gap:18px}.overview>section{min-width:0}.overview>section+section{border-left:1px solid var(--rule);padding-left:18px}.overview-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-bottom:2px solid var(--rule);padding-bottom:11px;margin-bottom:15px}.overview-head h2{color:white;background:var(--blue);font-size:1.1rem;padding:8px 12px;letter-spacing:-.04em}.text-link{font-size:.875rem;font-weight:700;color:var(--blue);padding:6px 0;margin-left:auto}.text-link:hover{text-decoration:underline;text-underline-offset:4px}.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card{min-width:0;text-align:left;width:100%;padding:0}.thumb{aspect-ratio:1.15;overflow:hidden;position:relative;background:#ecebe7;margin-bottom:9px}.thumb svg{width:100%;height:100%;transition:transform .25s}.card:hover .thumb svg{transform:scale(1.04)}.card h3{font-size:1rem;letter-spacing:-.05em}.card small{display:block;color:var(--muted);font-size:.8125rem;margin-top:5px}.mini-work{display:grid;grid-template-columns:48px 1fr auto;gap:12px;padding:13px 0;border-bottom:1px solid var(--rule);align-items:center}.work-cover{width:48px;height:55px;background:linear-gradient(135deg,#dededb 49%,#f1f0ed 50%,#d6d6d3);display:grid;place-items:center;font-size:1.15rem;font-weight:bold;color:var(--muted)}.mini-work strong{font-size:1rem}.mini-work small{display:block;color:var(--muted);font-size:.8125rem}.badge{font-size:.75rem;background:#e3e2df;color:#49494f;padding:2px 9px;white-space:nowrap}.notice-pin{background:linear-gradient(110deg,#e6ff92,#efffc8);padding:13px;font-weight:700}.notice-pin p{font-weight:400;font-size:.875rem;margin-top:6px}.mini-news{margin-top:12px}.mini-news details{border-bottom:1px solid var(--rule)}summary{cursor:pointer;font-weight:700;padding:10px 0}details p{padding:0 0 12px;color:var(--muted);font-size:.9rem}.mini-news summary{font-size:.9rem}
-/* 04. 제작이력·투고작·공지의 전체 화면 */
-.panel:not(#home){padding:36px 0 48px;min-height:520px}.panel-head{display:flex;justify-content:space-between;gap:20px;align-items:end;padding-bottom:23px;border-bottom:2px solid var(--rule);margin-bottom:22px}.panel-head h2{font-size:clamp(2rem,4vw,4rem);font-weight:900;margin-top:9px}.panel-head p{max-width:480px;color:var(--muted)}.records{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.records .thumb{aspect-ratio:1.5}.records h3{font-size:1.4rem}.example-note{font-size:.875rem;color:var(--muted);margin-bottom:22px}.work-table{border-collapse:collapse;width:100%;text-align:left}.work-table th{background:var(--blue);color:white;font-size:.875rem;letter-spacing:.04em}.work-table th,.work-table td{padding:18px;border-bottom:1px solid var(--line)}.work-table td:first-child{font-weight:bold}.work-table a{color:var(--blue)}.news-list details{border-bottom:1px solid var(--rule);padding:14px 0}.news-list summary{font-size:1.25rem;display:flex;gap:16px;align-items:center;list-style:none}.news-list summary::-webkit-details-marker{display:none}.news-list summary:after{content:'+';margin-left:auto;font-weight:400;font-size:1.6rem}.news-list details[open] summary:after{content:'−'}.news-list p{font-size:1rem;padding:8px 0 17px}.news-list .badge{background:var(--lime);color:var(--ink);font-size:.875rem}.footer{border-top:2px solid var(--rule);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:17px 0 22px;color:var(--muted);font-size:.8125rem}.footer strong{color:var(--blue);font-weight:900;letter-spacing:.1em}
-/* 05. 기록 상세 대화상자 */
-dialog{width:min(680px,calc(100% - 28px));max-height:85dvh;overflow:auto;padding:28px;background:var(--paper);color:var(--ink);border:2px solid var(--ink)}dialog::backdrop{background:#080a27aa}.dialog-head{display:flex;align-items:start;justify-content:space-between;gap:18px;border-bottom:2px solid var(--ink);padding-bottom:17px}.dialog-head h2{font-size:1.75rem;margin-top:5px}.close{background:var(--ink);color:white;padding:6px 12px;font-size:.875rem}.dialog-art{margin-top:20px}.dialog-art svg{width:100%;height:160px;object-fit:cover}.record-meta{display:flex;gap:18px;font-size:.875rem;margin:13px 0;color:var(--muted)}blockquote{margin:16px 0;padding:18px;background:#edede7;border-left:4px solid var(--blue);white-space:pre-line}.copy{background:var(--blue);color:white;padding:9px 20px;font-weight:bold}.copy-status{font-size:.875rem;margin-left:10px}.dialog-hint{font-size:.875rem;color:var(--muted);margin:18px 0 0}
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
-@media(max-width:1000px){.wrap{padding:18px 20px 0}.hero{grid-template-columns:30px 37% 1fr;gap:15px;min-height:390px}.creator{padding-left:3px}.persona{grid-template-columns:36% 64%;min-height:350px;clip-path:polygon(10% 0,100% 0,100% 89%,87% 100%,0 100%)}.persona-copy{padding-right:18px}.persona .section-no{margin-bottom:35px}.persona-title{padding:15px 12px}.persona-image svg{width:175%;left:-45%}.persona-desc{font-size:.9rem}.overview{grid-template-columns:1fr 1fr}.overview>section:last-child{grid-column:1/-1;border-left:0;border-top:1px solid var(--rule);padding:20px 0 0}.intro{font-size:1rem}.section-no{gap:9px;font-size:.75rem}.section-no strong{font-size:2.5rem}}
-@media(max-width:680px){.wrap{padding:16px 16px 0}.topline{font-size:.875rem}.masthead{grid-template-columns:1fr;gap:12px;padding-top:15px}.wordmark{font-size:6.5rem;width:205px}.wordmark::after{left:76%;width:26%}.mast-right>.eyebrow{position:absolute;right:17px;top:83px;font-size:.75rem;width:130px;letter-spacing:.04em}.tabs{padding:8px 0;gap:4px}.tabs a{font-size:.875rem;padding:12px 1px}.tabs a:nth-child(2){flex:1.7}.tabs a+ a:before{height:16px;left:-2px}.hero{grid-template-columns:1fr;gap:0;padding-top:15px;min-height:0}.margin-note{writing-mode:horizontal-tb;border-right:0;font-size:.75rem;padding:0;letter-spacing:.06em;margin-bottom:13px}.margin-note:after{width:6px;height:6px;margin:0 0 0 10px}.creator{padding:8px 8px 27px}.section-no{font-size:.875rem}.section-no strong{font-size:2rem}.section-no span{max-width:65px}.creator h1{font-size:5.2rem;margin:16px 0 12px}.intro{font-size:1rem}.tags{margin:18px 0 0}.tags li{font-size:.9375rem;padding:2px 12px}.persona{min-height:315px;grid-template-columns:41% 59%}.persona-image svg{width:156%;left:-20%;height:100%}.persona-copy{padding:30px 12px 30px 0}.persona .section-no{font-size:.75rem;gap:9px;margin-bottom:30px}.persona .section-no strong{font-size:2rem}.persona-title h2{font-size:1.25rem}.persona-title p{font-size:.6875rem;letter-spacing:.24em}.persona-desc{font-size:.875rem;margin-top:29px}.overview{grid-template-columns:1fr;padding-top:22px;gap:24px}.overview>section+section{border-left:0;border-top:1px solid var(--rule);padding:20px 0 0}.overview>section:last-child{grid-column:auto}.overview-head h2{font-size:1.05rem}.gallery{gap:9px}.card h3{font-size:.875rem}.panel:not(#home){padding-top:25px}.panel-head{display:block;margin-bottom:18px}.panel-head p{margin-top:15px;font-size:.9375rem}.records{grid-template-columns:1fr}.records .card{display:grid;grid-template-columns:42% 1fr;column-gap:15px;align-items:center}.records .thumb{grid-row:1/4;margin:0;aspect-ratio:1.1}.records h3{font-size:1.1rem;align-self:end}.records small{align-self:start}.work-table th,.work-table td{padding:12px 8px;font-size:.875rem}.work-table th:first-child{width:35%}.news-list summary{font-size:1rem;gap:10px}.footer{font-size:.75rem;align-items:start}.footer span{max-width:180px;text-align:right}.dialog-head h2{font-size:1.4rem}dialog{padding:20px}.copy-status{display:block;margin:10px 0 0}}
-.thumb img{width:100%;height:100%;object-fit:cover}@media(max-width:360px){.tabs{display:grid;grid-template-columns:1fr 1fr}.tabs a+ a:before{display:none}.mast-right>.eyebrow{font-size:.6875rem;max-width:90px}.persona-title h2{font-size:1.05rem}.persona-desc{font-size:.8125rem}}
-</style>
-</head>
-<body>
-<a class="skip" href="#content">본문으로 건너뛰기</a>
-<div class="wrap">
-<!-- A. 시우 이름과 소개는 아래 HTML에서 수정합니다. -->
-<header>
-<div class="topline">시우라는 페이지</div>
-<div class="masthead"><div class="wordmark" aria-label="시우, 한자로 때 시와 비 우">時雨</div>
-<div class="mast-right"><p class="eyebrow">SIWOO / CREATIVE NOTES</p>
-<nav class="tabs" aria-label="프로필 메뉴">
-<a id="tab-home" href="#home">메인</a><a id="tab-prompts" href="#prompts">프롬프트 제작이력</a><a id="tab-works" href="#works">투고 리스트</a><a id="tab-notices" href="#notices">공지사항</a>
-</nav></div></div>
-</header>
-<main id="content">
-<section class="panel" id="home" aria-labelledby="tab-home">
-<div class="hero">
-<aside class="margin-note">시우의 창작과 캐릭터에 관한 기록</aside>
-<article class="creator"><div class="section-no" aria-hidden="true"><strong>01</strong><span></span>CREATOR · 시우</div>
-<h1>시우</h1><p class="intro">글과 캐릭터를 만드는 사람<br>이곳에 나와 나의 이야기를 모읍니다.</p>
-<ul class="tags" aria-label="관심 분야"><li>창작</li><li>캐릭터</li><li>이미지</li></ul>
-</article>
-<article class="persona" aria-labelledby="persona-name">
-<!-- B. 실제 페소캐 이미지는 이 SVG 대신 img 태그를 넣습니다. -->
-<div class="persona-image"><svg viewBox="0 0 310 410" role="img" aria-label="페소캐 이미지 자리 표시용 실루엣"><path d="M3 410L11 350Q16 321 70 301L112 280 118 244Q91 225 89 178Q74 174 77 150L82 139Q70 103 91 68L85 57 108 49 110 36 137 31 158 18 175 25 200 25 211 40 229 44 225 57Q248 88 236 131L237 147Q253 163 239 178L232 183Q231 220 205 242L209 280 257 303Q295 316 302 352L310 410Z"/></svg></div>
-<div class="persona-copy"><div class="section-no" aria-hidden="true"><strong>02</strong>PERSONA<span></span></div><div class="persona-title"><h2 id="persona-name">페소캐 · 이미지 예정</h2><p>PERSONA</p></div><p class="persona-desc">캐릭터 소개를 담을 자리</p></div>
-</article>
-</div>
-<div class="overview">
-<section aria-labelledby="preview-prompts"><div class="overview-head"><h2 id="preview-prompts">프롬프트 제작이력</h2><a class="text-link" data-tab="prompts" href="#prompts">기록 보기</a></div><div id="prompt-preview" class="gallery"></div></section>
-<section aria-labelledby="preview-works"><div class="overview-head"><h2 id="preview-works">투고 리스트</h2><a class="text-link" data-tab="works" href="#works">목록 보기</a></div><div id="work-preview"></div></section>
-<section aria-labelledby="preview-notices"><div class="overview-head"><h2 id="preview-notices">공지사항</h2><a class="text-link" data-tab="notices" href="#notices">전체 보기</a></div><div id="notice-preview"></div></section>
-</div>
-</section>
-<section class="panel" id="prompts" aria-labelledby="tab-prompts"><header class="panel-head"><div><p class="eyebrow">IMAGE / PROMPT ARCHIVE</p><h2>프롬프트 제작이력</h2></div><p>만든 이미지와 그 장면을 완성한 문장을 함께 기록합니다.</p></header><p class="example-note">아래 세 기록은 배치 확인을 위한 예시입니다. 실제 제작이력으로 교체할 예정이에요.</p><div class="gallery records" id="prompt-records"></div></section>
-<section class="panel" id="works" aria-labelledby="tab-works"><header class="panel-head"><div><p class="eyebrow">PUBLISHED WORKS</p><h2>투고 리스트</h2></div><p>투고한 작품과 만날 수 있는 곳을 모았습니다.</p></header><p class="example-note">작품명·투고처·링크가 확정되면 아래 예시를 실제 목록으로 바꿉니다.</p><table class="work-table"><caption class="example-note">작품별 투고 기록</caption><thead><tr><th scope="col">작품명</th><th scope="col">투고처</th><th scope="col">공개일</th><th scope="col">링크</th></tr></thead><tbody id="work-rows"></tbody></table></section>
-<section class="panel" id="notices" aria-labelledby="tab-notices"><header class="panel-head"><div><p class="eyebrow">NOTICE BOARD</p><h2>공지사항</h2></div><p>페이지 이용 안내와 새로운 소식을 전합니다.</p></header><div class="news-list" id="notice-list"></div></section>
-</main>
-<footer class="footer"><strong>時雨 / SIWOO</strong><span>CREATIVE NOTES · 소개와 기록을 위한 공간</span></footer>
-</div>
-<noscript><p style="padding:24px">자기소개와 페소캐 소개를 볼 수 있습니다. 제작이력·투고 목록·공지는 JavaScript를 사용할 때 표시됩니다.</p></noscript>
-<dialog id="record-dialog" aria-labelledby="record-title"><div class="dialog-head"><div><p class="eyebrow">PROMPT RECORD</p><h2 id="record-title"></h2></div><button class="close" type="button" aria-label="제작이력 상세 닫기">닫기</button></div><div class="dialog-art" id="record-art"></div><div class="record-meta"><span id="record-category"></span><span>제작일 미입력 · 예시</span></div><blockquote id="record-text"></blockquote><button class="copy" type="button">문장 복사</button><span class="copy-status" role="status" aria-live="polite"></span><p class="dialog-hint">디자인 확인용 예시 문장입니다. 실제 작업 당시의 프롬프트와 수정 이력으로 교체해 주세요.</p></dialog>
-<script>
-'use strict';
-/* C. 콘텐츠 수정 영역
-   - 작품 링크가 있을 때만 url에 https:// 주소를 넣습니다.
-   - 예시 이미지는 내장 SVG입니다. 실제 이미지 주소를 image에 입력하면 교체됩니다.
-   - 본문은 HTML로 해석하지 않고 텍스트로 넣습니다. */
-const CONTENT={
- prompts:[
-  {id:'scene',title:'장면 프롬프트',category:'장면',image:'',text:'청보랏빛 새벽의 도시. 건물 사이로 작은 불빛이 남아 있고, 하늘에는 첫 빛이 번진다. 차분한 분위기와 넓은 공간감으로 표현해 줘.'},
-  {id:'expression',title:'표정 프롬프트',category:'표정',image:'',text:'참고 이미지의 인물과 의상을 유지해 줘. 눈가에 힘을 풀고 입꼬리만 살짝 올린 자연스러운 미소를 표현해 줘. 얼굴을 가슴 위까지 담아 줘.'},
-  {id:'mood',title:'분위기 프롬프트',category:'분위기',image:'',text:'노을이 사라지는 시간, 옆모습을 보여 주는 인물. 낮은 채도의 보랏빛과 부드러운 역광으로 조용한 분위기를 만들어 줘.'}
- ],
- works:[{title:'작품명 · 예시 1',platform:'투고처 미입력',date:'미입력',url:''},{title:'작품명 · 예시 2',platform:'투고처 미입력',date:'미입력',url:''}],
- notices:[{title:'페이지 이용 안내 · 예시',pinned:true,text:'소개와 제작이력, 투고 작품을 이 페이지에서 확인할 수 있습니다. 현재 표시된 기록은 디자인을 확인하기 위한 예시입니다.'},{title:'업데이트 소식 · 예시',pinned:false,text:'실제 공지사항이 정해지면 이 자리에 내용을 입력합니다.'}]
-};
-const $=selector=>document.querySelector(selector);
-const element=(tag,className,text)=>{const node=document.createElement(tag);if(className)node.className=className;if(text!==undefined)node.textContent=text;return node};
-const safeURL=value=>{try{const u=new URL(value,location.href);return ['https:','http:'].includes(u.protocol)?u.href:null}catch{return null}};
-/* D. 이미지가 준비되기 전 사용하는 내장 장식 SVG */
-function artwork(kind){
- const svg=(body)=>'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'+body+'</svg>';
- if(kind==='scene')return svg('<rect width="240" height="190" fill="#181553"/><path d="M0 78Q70 105 240 62V190H0" fill="#5949a0"/><path d="M0 106H24V92H45V115H63V75H83V108H101V64H129V107H151V89H173V110H201V57H227V98H240V190H0Z" fill="#111335"/><path d="M18 190L130 108 155 111 94 190" fill="#615ec2"/>'+Array.from({length:30},(_,i)=>'<rect x="'+(8+i*31%221)+'" y="'+(117+i*19%60)+'" width="3" height="5" fill="'+(i%3?'#9da2e0':'#d7ffa1')+'"/>').join('')+'<g fill="#c8cee7"><circle cx="21" cy="29" r="1"/><circle cx="103" cy="26" r="1"/><circle cx="172" cy="38" r="1"/><circle cx="199" cy="19" r="1"/></g>');
- if(kind==='expression')return svg('<rect width="240" height="190" fill="#dce4d2"/><path d="M0 190Q55 134 80 17Q137 54 119 180L177 190Q157 67 240 12V190" fill="#67816b"/><path d="M53 191Q79 141 121 85" stroke="#315843" fill="none" stroke-width="4"/>'+Array.from({length:8},(_,i)=>'<ellipse cx="120" cy="61" rx="17" ry="40" fill="'+(i%2?'#f9f5e8':'#ece6d4')+'" transform="rotate('+(i*45)+' 120 96)"/>').join('')+'<circle cx="120" cy="96" r="14" fill="#d4b45f"/>');
- return svg('<rect width="240" height="190" fill="#b4aecf"/><path d="M0 135Q70 90 140 110T240 104V190H0" fill="#e8bdc0"/><path d="M46 190Q46 153 93 143L101 121Q74 98 83 61Q85 24 122 23Q153 17 165 44L176 70 164 91 173 99 160 108 155 124 132 132 136 148Q183 161 190 190" fill="#222640"/>');
-}
-function art(record,className){const box=element('div',className);const url=record.image&&safeURL(record.image);if(url){const img=element('img');img.src=url;img.alt=record.title;img.loading='lazy';box.append(img)}else box.innerHTML=artwork(record.id);return box}
-const dialog=$('#record-dialog');let lastTrigger=null;
-function openRecord(record,trigger){lastTrigger=trigger;$('#record-title').textContent=record.title;$('#record-category').textContent=record.category;$('#record-text').textContent=record.text;$('#record-art').replaceChildren(art(record,''));$('.copy-status').textContent='';dialog.showModal()}
-function card(record){const b=element('button','card');b.type='button';b.setAttribute('aria-label',record.title+' 상세 보기');b.append(art(record,'thumb'),element('h3','',record.title),element('small','','제작이력 예시'));b.addEventListener('click',()=>openRecord(record,b));return b}
-for(const record of CONTENT.prompts){$('#prompt-preview').append(card(record));$('#prompt-records').append(card(record))}
-for(const work of CONTENT.works){const row=element('div','mini-work'),text=element('div');text.append(element('strong','',work.title),element('small','',work.platform));row.append(element('div','work-cover','/'),text,element('span','badge','예시'));$('#work-preview').append(row);const tr=element('tr');for(const value of [work.title,work.platform,work.date])tr.append(element('td','',value));const td=element('td'),url=work.url&&safeURL(work.url);if(url){const link=element('a','','작품 보기');link.href=url;link.target='_blank';link.rel='noopener noreferrer';td.append(link)}else td.textContent='등록 예정';tr.append(td);$('#work-rows').append(tr)}
-function notice(item){const d=element('details'),s=element('summary');s.append(element('span','badge',item.pinned?'고정':'소식'),document.createTextNode(item.title));d.append(s,element('p','',item.text));return d}
-for(const item of CONTENT.notices){$('#notice-list').append(notice(item));if(item.pinned){const pin=element('div','notice-pin','고정 공지');pin.append(element('p','',item.title));$('#notice-preview').append(pin)}else{const list=element('div','mini-news');list.append(notice(item));$('#notice-preview').append(list)}}
-/* E. 탭. 초기 HTML은 모두 읽을 수 있고, JS 사용 시 한 화면씩 표시합니다. */
-const links=[...document.querySelectorAll('.tabs a')],panels=[...document.querySelectorAll('.panel')];$('.tabs').setAttribute('role','tablist');
-for(const link of links){link.setAttribute('role','tab');link.setAttribute('aria-controls',link.hash.slice(1))}
-for(const panel of panels){panel.setAttribute('role','tabpanel');panel.tabIndex=0}
-function activate(id,{focus=false,historyMode=false}={}){if(!panels.some(p=>p.id===id))id='home';for(const panel of panels)panel.hidden=panel.id!==id;for(const link of links){const selected=link.hash==='#'+id;link.setAttribute('aria-selected',String(selected));link.tabIndex=selected?0:-1;if(focus&&selected)link.focus()}if(historyMode&&location.hash!=='#'+id)history.pushState(null,'','#'+id)}
-for(const [i,link] of links.entries()){link.addEventListener('click',e=>{e.preventDefault();activate(link.hash.slice(1),{historyMode:true})});link.addEventListener('keydown',e=>{let index;if(e.key==='ArrowRight')index=(i+1)%links.length;else if(e.key==='ArrowLeft')index=(i+links.length-1)%links.length;else if(e.key==='Home')index=0;else if(e.key==='End')index=links.length-1;else return;e.preventDefault();activate(links[index].hash.slice(1),{focus:true,historyMode:true})})}
-for(const link of document.querySelectorAll('[data-tab]'))link.addEventListener('click',e=>{e.preventDefault();activate(link.dataset.tab,{focus:true,historyMode:true});$('.tabs').scrollIntoView({block:'nearest'})});
-window.addEventListener('popstate',()=>activate(location.hash.slice(1)));window.addEventListener('hashchange',()=>{if(panels.some(p=>p.id===location.hash.slice(1)))activate(location.hash.slice(1))});activate(location.hash.slice(1));
-$('.close').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}});dialog.addEventListener('close',()=>lastTrigger?.focus());
-$('.copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('#record-text').textContent);$('.copy-status').textContent='문장을 복사했어요.'}catch{const range=document.createRange();range.selectNodeContents($('#record-text'));const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);$('.copy-status').textContent='선택된 문장을 직접 복사해 주세요.'}});
-</script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="시우의 프로필과 페소캐 소개, 이미지 프롬프트 제작이력, 투고 리스트와 공지사항."
+    />
+    <title>時雨 · 시우라는 페이지</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/content.js" defer></script>
+    <script src="assets/js/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">본문으로 건너뛰기</a>
+    <div class="wrap">
+      <!-- 화면 구조. 표시되는 내용은 assets/js/content.js에서 수정합니다. -->
+      <header>
+        <div class="topline">시우라는 페이지</div>
+        <div class="masthead">
+          <div class="wordmark" aria-label="시우, 한자로 때 시와 비 우">時雨</div>
+          <div class="mast-right">
+            <p class="eyebrow">SIWOO / CREATIVE NOTES</p>
+            <nav class="tabs" aria-label="프로필 메뉴">
+              <a id="tab-home" href="#home">메인</a
+              ><a id="tab-prompts" href="#prompts">프롬프트 제작이력</a
+              ><a id="tab-works" href="#works">투고 리스트</a
+              ><a id="tab-notices" href="#notices">공지사항</a>
+            </nav>
+          </div>
+        </div>
+      </header>
+      <main id="content">
+        <section class="panel" id="home" aria-labelledby="tab-home">
+          <div class="hero">
+            <aside class="margin-note">시우의 창작과 캐릭터에 관한 기록</aside>
+            <article class="creator">
+              <div class="section-no" aria-hidden="true">
+                <strong>01</strong><span></span><b id="creator-label">CREATOR · 시우</b>
+              </div>
+              <h1 id="creator-name">시우</h1>
+              <p class="intro">
+                글과 캐릭터를 만드는 사람<br />이곳에 나와 나의 이야기를 모읍니다.
+              </p>
+              <ul class="tags" aria-label="관심 분야">
+                <li>창작</li>
+                <li>캐릭터</li>
+                <li>이미지</li>
+              </ul>
+            </article>
+            <article class="persona" aria-labelledby="persona-name">
+              <!-- 이미지 경로는 content.js의 persona.image에 입력합니다. -->
+              <div class="persona-image">
+                <img
+                  id="persona-image"
+                  class="is-placeholder"
+                  src="assets/images/persona-placeholder.svg"
+                  width="310"
+                  height="410"
+                  alt="페소캐 이미지 자리 표시용 실루엣"
+                />
+              </div>
+              <div class="persona-copy">
+                <div class="section-no" aria-hidden="true">
+                  <strong>02</strong>PERSONA<span></span>
+                </div>
+                <div class="persona-title">
+                  <h2 id="persona-name">페소캐 · 이미지 예정</h2>
+                  <p>PERSONA</p>
+                </div>
+                <p class="persona-desc">캐릭터 소개를 담을 자리</p>
+              </div>
+            </article>
+          </div>
+          <div class="overview">
+            <section aria-labelledby="preview-prompts">
+              <div class="overview-head">
+                <h2 id="preview-prompts">프롬프트 제작이력</h2>
+                <a class="text-link" data-tab="prompts" href="#prompts">기록 보기</a>
+              </div>
+              <div id="prompt-preview" class="gallery"></div>
+            </section>
+            <section aria-labelledby="preview-works">
+              <div class="overview-head">
+                <h2 id="preview-works">투고 리스트</h2>
+                <a class="text-link" data-tab="works" href="#works">목록 보기</a>
+              </div>
+              <div id="work-preview"></div>
+            </section>
+            <section aria-labelledby="preview-notices">
+              <div class="overview-head">
+                <h2 id="preview-notices">공지사항</h2>
+                <a class="text-link" data-tab="notices" href="#notices">전체 보기</a>
+              </div>
+              <div id="notice-preview"></div>
+            </section>
+          </div>
+        </section>
+        <section class="panel" id="prompts" aria-labelledby="tab-prompts">
+          <header class="panel-head">
+            <div>
+              <p class="eyebrow">IMAGE / PROMPT ARCHIVE</p>
+              <h2>프롬프트 제작이력</h2>
+            </div>
+            <p>만든 이미지와 그 장면을 완성한 문장을 함께 기록합니다.</p>
+          </header>
+          <p class="example-note" id="prompt-example-note">
+            예시로 표시된 기록은 배치 확인을 위한 예시입니다. 실제 제작이력으로 교체할 예정이에요.
+          </p>
+          <div class="gallery records" id="prompt-records"></div>
+        </section>
+        <section class="panel" id="works" aria-labelledby="tab-works">
+          <header class="panel-head">
+            <div>
+              <p class="eyebrow">PUBLISHED WORKS</p>
+              <h2>투고 리스트</h2>
+            </div>
+            <p>투고한 작품과 만날 수 있는 곳을 모았습니다.</p>
+          </header>
+          <p class="example-note" id="work-example-note">
+            작품명·투고처·링크가 확정되면 아래 예시를 실제 목록으로 바꿉니다.
+          </p>
+          <table class="work-table">
+            <caption class="example-note">
+              작품별 투고 기록
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">작품명</th>
+                <th scope="col">투고처</th>
+                <th scope="col">공개일</th>
+                <th scope="col">링크</th>
+              </tr>
+            </thead>
+            <tbody id="work-rows"></tbody>
+          </table>
+        </section>
+        <section class="panel" id="notices" aria-labelledby="tab-notices">
+          <header class="panel-head">
+            <div>
+              <p class="eyebrow">NOTICE BOARD</p>
+              <h2>공지사항</h2>
+            </div>
+            <p>페이지 이용 안내와 새로운 소식을 전합니다.</p>
+          </header>
+          <div class="news-list" id="notice-list"></div>
+        </section>
+      </main>
+      <footer class="footer">
+        <strong>時雨 / SIWOO</strong><span>CREATIVE NOTES · 소개와 기록을 위한 공간</span>
+      </footer>
+    </div>
+    <noscript
+      ><p class="no-script">
+        자기소개와 페소캐 소개를 볼 수 있습니다. 제작이력·투고 목록·공지는 JavaScript를 사용할 때
+        표시됩니다.
+      </p></noscript
+    >
+    <dialog id="record-dialog" aria-labelledby="record-title">
+      <div class="dialog-head">
+        <div>
+          <p class="eyebrow">PROMPT RECORD</p>
+          <h2 id="record-title"></h2>
+        </div>
+        <button class="close" type="button" aria-label="제작이력 상세 닫기">닫기</button>
+      </div>
+      <div class="dialog-art" id="record-art"></div>
+      <div class="record-meta">
+        <span id="record-category"></span><span id="record-date"></span>
+      </div>
+      <blockquote id="record-text"></blockquote>
+      <button class="copy" type="button">문장 복사</button
+      ><span class="copy-status" role="status" aria-live="polite"></span>
+      <p class="dialog-hint">
+        디자인 확인용 예시 문장입니다. 실제 작업 당시의 프롬프트와 수정 이력으로 교체해 주세요.
+      </p>
+    </dialog>
+  </body>
 </html>
