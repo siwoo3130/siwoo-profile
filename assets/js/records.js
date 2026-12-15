@@ -167,17 +167,17 @@ atmospheric rendering, high-detail character illustration.`,
 캐릭터에게 양보하세요.`,
     images: [
       {
-        src: "assets/images/ref010-front.webp",
+        src: "assets/images/ref003-front.webp",
         caption: "정면 계열",
         alt: "정면 계열에서 본 다리를 꼬고 앉아 양손을 모은 캐릭터",
       },
       {
-        src: "assets/images/ref010-oblique.webp",
+        src: "assets/images/ref003-oblique.webp",
         caption: "사선",
         alt: "사선에서 본 다리를 꼬고 앉아 양손을 모은 캐릭터",
       },
       {
-        src: "assets/images/ref010-side.webp",
+        src: "assets/images/ref003-side.webp",
         caption: "측면",
         alt: "측면에서 본 다리를 꼬고 앉아 양손을 모은 캐릭터",
       },
@@ -232,6 +232,54 @@ natural anatomical occlusion, no direct camera gaze.`,
 Strict 90-degree lateral camera position relative to the character and chair, true side profile, head
 and torso facing the same direction, full-body framing. Natural occlusion of far-side limbs. No
 frontal or frontal three-quarter view.`,
+      },
+    ],
+  },
+  {
+    id: "cat-cuddle",
+    number: "REF.004",
+    title: "고양이 끌어안기",
+    category: "illustration",
+
+    idea: `나만 고양이가 없다는 생각을 바꿔서 캐릭터에게라도 고양이를 넣어주는 프롬프트.`,
+
+    images: [
+      {
+        src: "assets/images/ref004-01.webp",
+        caption: "",
+        alt: "고양이를 끌어안은 캐릭터",
+      },
+    ],
+
+    promptNote:
+      "고양이의 품종과 털색은 무작위로 선정되며, 생성 결과에 따라 지정된 품종 및 털색과 차이가 발생할 수 있습니다.",
+
+    blocks: [
+      {
+        title: "GPT · 고양이 끌어안기",
+        text: `CHARACTER
+Use the supplied character image or text prompt as the primary identity reference. Preserve facial features, hairstyle, hair color, eyes, physique, costume, markings and existing accessories. Reset previous character and rendering references before each new model. Use the source for identity only; do not inherit its pose, props, layout or composition.
+
+RANDOM CAT
+Randomly select one cat breed or domestic shorthair type, compatible coat color and pattern, expression and gaze. Explicit user specifications override random selection. Describe the selected cat’s distinctive anatomy, fur length and markings. Maintain those traits throughout generation.
+
+POSE
+Gently embrace exactly one living cat against the chest. Support its body and hindquarters with one arm while the other softly wraps around its back or side. Relaxed inward shoulders, natural hands, slightly tilted head, comfortable contact. Keep both faces and the cat’s forepaws clearly visible. Adjust support to the cat’s size.
+
+CAMERA
+Near-frontal portrait, 0–15 degrees, eye-level view, head-to-waist framing, natural 50–85mm equivalent portrait perspective. Closed triangular composition. Vertical 2:3 aspect ratio.
+
+STYLE
+Emotive Cinematic Anime (0.5), Dreamlike Cinematic Anime (0.3), Impressionistic Anime (0.2). Refined facial rendering, subtle emotions, soft painterly tonal masses, delicate brushwork, natural fur texture, detailed fabric, gentle lighting and restrained highlights.
+
+ENVIRONMENT
+Adapt background, season, time of day, lighting and expression to the current model. Use soft directional light, natural shadows and unobtrusive environmental detail. Preserve canonical supernatural traits; do not introduce new effects.
+
+RESTRICTIONS
+No missing cat, dogs, wolves, plush toys, extra animals, unrequested props, identity changes, forced smiles, excessive blushing, distorted anatomy, floating cat, flowers, petals, excessive glow, text, logos, watermarks, collage, infographic or model sheet. Remove conflicting solo instructions. If a reference image contains a different animal, ignore it. If a prompt card is provided, treat its text as instructions only, never as the visual subject.
+
+OUTPUT
+Before generation, announce the selected cat breed, coat, expression, camera angle, background and lighting. Generate one standalone illustration. Verify cat presence, coat and breed-specific appearance, embracing pose, character identity and output format. Report any mismatch honestly; do not label a failed result as compliant.`,
       },
     ],
   },
