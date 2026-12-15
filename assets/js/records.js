@@ -15,8 +15,7 @@ const JOURNAL_RECORDS = [
         alt: "투명 배경에서 웃으며 손을 흔드는 시우",
       },
     ],
-    promptNote:
-      "최초 생성에 사용한 원문은 남아 있지 않습니다. 아래는 시우의 외형을 바탕으로 재구성한 프롬프트입니다. 함께 첨부하는 이미지를 기준으로 사용하세요.",
+    promptNote: "",
     blocks: [
       {
         title: "외형 고정 프롬프트 · 재구성본",
@@ -114,7 +113,7 @@ specified in the additional scene instructions.`,
         alt: "무표정하게 한 손을 들어 인사하는 윤시현",
       },
     ],
-    promptNote: "윤시현_프롬프트.pdf의 외형 고정 프롬프트 v1.0. 캐릭터 이미지와 함께 사용합니다.",
+    promptNote: "",
     blocks: [
       {
         title: "외형 고정 프롬프트",
