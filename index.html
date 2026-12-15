@@ -10,6 +10,7 @@
     <title>時雨 · 시우라는 페이지</title>
     <link rel="stylesheet" href="assets/css/style.css" />
     <script src="assets/js/content.js" defer></script>
+    <script src="assets/js/records.js" defer></script>
     <script src="assets/js/app.js" defer></script>
   </head>
   <body>
@@ -19,7 +20,6 @@
       <header>
         <div class="topline">시우라는 페이지</div>
         <div class="masthead">
-          <div class="wordmark" aria-label="시우, 한자로 때 시와 비 우">時雨</div>
           <div class="mast-right">
             <p class="eyebrow">SIWOO / CREATIVE NOTES</p>
             <nav class="tabs" aria-label="프로필 메뉴">
@@ -34,44 +34,39 @@
       <main id="content">
         <section class="panel" id="home" aria-labelledby="tab-home">
           <div class="hero">
-            <aside class="margin-note">시우의 창작과 캐릭터에 관한 기록</aside>
+            <aside class="margin-note">시우의 제작과 그 기록들</aside>
             <article class="creator">
-              <div class="section-no" aria-hidden="true">
-                <strong>01</strong><span></span><b id="creator-label">CREATOR · 시우</b>
+              <div class="creator-heading">
+                <span class="creator-number" aria-hidden="true">01</span>
+                <h1 id="creator-name">시우 / siwoo / 時雨</h1>
               </div>
-              <h1 id="creator-name">시우</h1>
-              <p class="intro">
-                글과 캐릭터를 만드는 사람<br />이곳에 나와 나의 이야기를 모읍니다.
-              </p>
+              <p class="intro">글과 아이디어에서 시작되어<br />나와 나의 이야기를 엮는 사람</p>
               <ul class="tags" aria-label="관심 분야">
-                <li>창작</li>
+                <li>글</li>
+                <li>아이디어</li>
+                <li>제작</li>
                 <li>캐릭터</li>
-                <li>이미지</li>
               </ul>
             </article>
-            <article class="persona" aria-labelledby="persona-name">
-              <!-- 이미지 경로는 content.js의 persona.image에 입력합니다. -->
-              <div class="persona-image">
-                <img
-                  id="persona-image"
-                  class="is-placeholder"
-                  src="assets/images/persona-placeholder.svg"
-                  width="310"
-                  height="410"
-                  alt="페소캐 이미지 자리 표시용 실루엣"
-                />
+            <section
+              class="persona"
+              role="region"
+              aria-roledescription="캐러셀"
+              aria-label="시우와 윤시현 소개"
+            >
+              <div
+                class="persona-track"
+                id="persona-track"
+                tabindex="0"
+                aria-label="좌우로 넘기는 캐릭터 소개"
+              ></div>
+              <div class="persona-controls">
+                <button id="persona-prev" type="button" aria-label="이전 캐릭터">‹</button>
+                <div class="persona-dots" aria-label="캐릭터 선택"></div>
+                <button id="persona-next" type="button" aria-label="다음 캐릭터">›</button>
               </div>
-              <div class="persona-copy">
-                <div class="section-no" aria-hidden="true">
-                  <strong>02</strong>PERSONA<span></span>
-                </div>
-                <div class="persona-title">
-                  <h2 id="persona-name">페소캐 · 이미지 예정</h2>
-                  <p>PERSONA</p>
-                </div>
-                <p class="persona-desc">캐릭터 소개를 담을 자리</p>
-              </div>
-            </article>
+              <span id="persona-status" class="sr-only" role="status" aria-live="polite"></span>
+            </section>
           </div>
           <div class="overview">
             <section aria-labelledby="preview-prompts">
@@ -98,17 +93,29 @@
           </div>
         </section>
         <section class="panel" id="prompts" aria-labelledby="tab-prompts">
-          <header class="panel-head">
+          <header class="panel-head journal-page-head">
             <div>
-              <p class="eyebrow">IMAGE / PROMPT ARCHIVE</p>
+              <p class="eyebrow">IDEA / PROCESS / PROMPT</p>
               <h2>프롬프트 제작이력</h2>
             </div>
-            <p>만든 이미지와 그 장면을 완성한 문장을 함께 기록합니다.</p>
+            <p>아이디어에서 시작해 GPT와 구체화한 과정을 기록합니다.</p>
           </header>
-          <p class="example-note" id="prompt-example-note">
-            예시로 표시된 기록은 배치 확인을 위한 예시입니다. 실제 제작이력으로 교체할 예정이에요.
+          <div class="journal-toolbar">
+            <div class="journal-filters" role="group" aria-label="제작이력 분류">
+              <button type="button" data-journal-filter="all" aria-pressed="true">전체</button>
+              <button type="button" data-journal-filter="character" aria-pressed="false">
+                캐릭터
+              </button>
+              <button type="button" data-journal-filter="illustration" aria-pressed="false">
+                일러스트형 프롬프트
+              </button>
+            </div>
+            <span id="journal-count" role="status" aria-live="polite">3개의 기록</span>
+          </div>
+          <p id="journal-empty" class="empty-state" hidden>
+            이 분류에 등록된 제작이력이 아직 없습니다.
           </p>
-          <div class="gallery records" id="prompt-records"></div>
+          <div id="journal-list"></div>
         </section>
         <section class="panel" id="works" aria-labelledby="tab-works">
           <header class="panel-head">
@@ -118,13 +125,7 @@
             </div>
             <p>투고한 작품과 만날 수 있는 곳을 모았습니다.</p>
           </header>
-          <p class="example-note" id="work-example-note">
-            작품명·투고처·링크가 확정되면 아래 예시를 실제 목록으로 바꿉니다.
-          </p>
           <table class="work-table">
-            <caption class="example-note">
-              작품별 투고 기록
-            </caption>
             <thead>
               <tr>
                 <th scope="col">작품명</th>
@@ -153,28 +154,9 @@
     </div>
     <noscript
       ><p class="no-script">
-        자기소개와 페소캐 소개를 볼 수 있습니다. 제작이력·투고 목록·공지는 JavaScript를 사용할 때
+        자기소개를 볼 수 있습니다. 페소캐·제작이력·투고 목록·공지는 JavaScript를 사용할 때
         표시됩니다.
       </p></noscript
     >
-    <dialog id="record-dialog" aria-labelledby="record-title">
-      <div class="dialog-head">
-        <div>
-          <p class="eyebrow">PROMPT RECORD</p>
-          <h2 id="record-title"></h2>
-        </div>
-        <button class="close" type="button" aria-label="제작이력 상세 닫기">닫기</button>
-      </div>
-      <div class="dialog-art" id="record-art"></div>
-      <div class="record-meta">
-        <span id="record-category"></span><span id="record-date"></span>
-      </div>
-      <blockquote id="record-text"></blockquote>
-      <button class="copy" type="button">문장 복사</button
-      ><span class="copy-status" role="status" aria-live="polite"></span>
-      <p class="dialog-hint">
-        디자인 확인용 예시 문장입니다. 실제 작업 당시의 프롬프트와 수정 이력으로 교체해 주세요.
-      </p>
-    </dialog>
   </body>
 </html>
