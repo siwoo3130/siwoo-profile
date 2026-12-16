@@ -283,4 +283,46 @@ Before generation, announce the selected cat breed, coat, expression, camera ang
       },
     ],
   },
+  {
+    id: "christmas-through-cellophane",
+    number: "REF.005",
+    title: "셀로판지 속 크리스마스",
+    category: "illustration",
+
+    idea: `12월의 크리스마스를 재해석하다.`,
+
+    images: [
+      {
+        src: "assets/images/ref005-01.webp",
+        caption: "",
+        alt: "셀로판지의 굴절광이 비치는 크리스마스 밤의 윤시현",
+      },
+    ],
+
+    promptNote: "GPT에서 테스트 완료. 오류가 있을 수 있으니 같은 채팅창에서 여러번 진행하지 말 것.",
+
+    blocks: [
+      {
+        title: "영문 마스터 프롬프트",
+        text: `01 / CURRENT MODEL ONLY
+Create one fresh original Christmas holiday editorial illustration using ONLY the character(s) in the current explicitly designated reference image. Preserve recognizable facial features, hair, eyes, proportions, species, markings, original color identity and signature wearable accessories. The reference is a character design guide, not a composition template. Do not use any previous model or generated scene as a reference. Match the requested subject count; never introduce an unrequested companion.
+
+02 / FRESH EDITORIAL DIRECTION
+Independently invent a new pose, expression, gaze, camera angle, framing and festive interaction suited to this specific model. Choose a coherent visual story before rendering. The same holiday theme may recur, but do not carry over the previous image’s pose, action, prop arrangement or camera setup. Follow any explicitly requested action over creative defaults. Sky gazing and gift opening are optional, not universal.
+
+03 / WINTER STYLING & RENDERING
+Render the subject in refined full-color character artwork, with expressive eyes, detailed hair or fur, natural fabric and elegant atmospheric shading. When extra clothing is needed, design winter clothing consistent with the original outfit’s palette and aesthetic: similar or harmonious tones, not inverted colors. Preserve SD proportions and nonhuman anatomy. For animals and fantasy creatures, choose species-appropriate accessories rather than forcing human clothing.
+
+04 / CELLOPHANE CHRISTMAS WORLD
+A magical snowy Christmas night with layered clear cellophane-inspired folds, prismatic refractions, crystalline highlights and constellation-like intersections. The irregular reflections evoke sparkling snow, ice crystals, stars and luxurious gift wrapping. Keep the subject’s face, silhouette and material textures distinct from the film. Use deep midnight blues, cool silver-white winter light and warm golden festive illumination. Select trees, lanterns, ornaments, ribbons, wrapped gifts and other seasonal props only as appropriate to the new scene.
+
+05 / FINAL OUTPUT
+Premium character-focused holiday editorial, balanced composition, atmospheric depth, harmonious color, soft luminous contrast. Full-bleed vertical 2:3 artwork. No magazine text, watermark, graphic border or unrelated characters.`,
+      },
+      {
+        title: "네거티브 프롬프트",
+        text: `previous character, unrelated person, unrequested companion, previous scene reuse, copied pose, copied prop arrangement, wrong subject count, incorrect species, lost identity, altered signature markings, inverted clothing colors, forced human anatomy, extra limbs, distorted hands or paws, cellophane body or clothing, plastic skin or fur, white ink-only character, paper cutout, face-obscuring reflections, excessive bloom, visual clutter, typography, watermark, graphic border`,
+      },
+    ],
+  },
 ];
