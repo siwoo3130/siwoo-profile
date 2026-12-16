@@ -21,39 +21,84 @@ function safeURL(value) {
 }
 
 // 01. 메인 소개와 공통 머리말
-const { profile, persona, prompts, works, notices } = CONTENT;
+const { profile, personas, works, notices } = CONTENT;
 document.title = `時雨 · ${profile.title}`;
 $('meta[name="description"]').content = profile.description;
 $(".topline").textContent = profile.title;
 $(".mast-right > .eyebrow").textContent = `${profile.english} / CREATIVE NOTES`;
 $(".margin-note").textContent = profile.marginNote;
-$("#creator-label").textContent = `CREATOR · ${profile.name}`;
-$("#creator-name").textContent = profile.name;
+$("#creator-name").textContent = profile.displayName;
 $(".intro").textContent = profile.intro;
 $(".tags").replaceChildren(...profile.tags.map((tag) => element("li", "", tag)));
-$("#persona-name").textContent = persona.name;
-$(".persona-title p").textContent = persona.label;
-$(".persona-desc").textContent = persona.description;
 $(".footer strong").textContent = `時雨 / ${profile.english}`;
 
-const personaImage = $("#persona-image");
-const personaURL = safeURL(persona.image);
-if (personaURL) {
-  personaImage.src = personaURL;
-  personaImage.alt = persona.alt;
-  personaImage.classList.remove("is-placeholder");
-  personaImage.addEventListener(
-    "error",
-    () => {
-      personaImage.src = "assets/images/persona-placeholder.svg";
-      personaImage.alt = "페소캐 이미지 준비 중";
-      personaImage.classList.add("is-placeholder");
-    },
-    { once: true },
+// 페소캐 가로 목록: 터치·방향키·버튼으로 이동하며 자동 전환하지 않습니다.
+const track = $("#persona-track");
+const dots = $(".persona-dots");
+let personaIndex = 0;
+personas.forEach((person, index) => {
+  const slide = element("article", "persona-slide");
+  slide.setAttribute("role", "group");
+  slide.setAttribute("aria-roledescription", "슬라이드");
+  slide.setAttribute("aria-label", `${index + 1} / ${personas.length}: ${person.name}`);
+  const picture = element("div", "persona-portrait");
+  const img = element("img");
+  img.src = safeURL(person.image) || "assets/images/persona-placeholder.svg";
+  img.alt = person.alt;
+  img.width = 1024;
+  img.height = 1536;
+  img.draggable = false;
+  picture.append(img);
+  const copy = element("div", "persona-copy");
+  const number = element("div", "section-no");
+  number.setAttribute("aria-hidden", "true");
+  number.append(element("strong", "", "02"), document.createTextNode("PERSONA"), element("span"));
+  const title = element("div", "persona-title");
+  title.append(element("h2", "", person.name), element("p", "", person.label));
+  const description = element("div", "persona-desc");
+  if (person.subtitle) description.append(element("strong", "persona-subtitle", person.subtitle));
+  description.append(element("p", "", person.description));
+  copy.append(number, title, description);
+  slide.append(picture, copy);
+  track.append(slide);
+  const dot = element("button", "persona-dot");
+  dot.type = "button";
+  dot.setAttribute("aria-label", `${person.name} 보기`);
+  dot.addEventListener("click", () => goPersona(index));
+  dots.append(dot);
+});
+function syncPersona() {
+  if (!track.clientWidth) return;
+  personaIndex = Math.max(
+    0,
+    Math.min(personas.length - 1, Math.round(track.scrollLeft / track.clientWidth)),
   );
+  [...dots.children].forEach((dot, index) =>
+    dot.setAttribute("aria-current", String(index === personaIndex)),
+  );
+  $("#persona-prev").disabled = personaIndex === 0;
+  $("#persona-next").disabled = personaIndex === personas.length - 1;
+  $("#persona-status").textContent =
+    `${personaIndex + 1} / ${personas.length} · ${personas[personaIndex].name}`;
 }
+function goPersona(index) {
+  const target = Math.max(0, Math.min(index, personas.length - 1));
+  track.scrollTo({
+    left: target * track.clientWidth,
+    behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
+  });
+}
+$("#persona-prev").addEventListener("click", () => goPersona(personaIndex - 1));
+$("#persona-next").addEventListener("click", () => goPersona(personaIndex + 1));
+track.addEventListener("scroll", syncPersona, { passive: true });
+track.addEventListener("keydown", (event) => {
+  if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+  event.preventDefault();
+  goPersona(personaIndex + (event.key === "ArrowRight" ? 1 : -1));
+});
+syncPersona();
 
-// 02. 이미지와 기록 카드. 같은 SVG 파일을 썸네일·상세 화면에서 재사용합니다.
+// 02. 메인 분류 썸네일
 function art(record, className = "", eager = false) {
   const box = element("div", className);
   const image = element("img");
@@ -76,36 +121,6 @@ function art(record, className = "", eager = false) {
   return box;
 }
 
-const dialog = $("#record-dialog");
-let lastTrigger = null;
-
-function openRecord(record, trigger) {
-  lastTrigger = trigger;
-  $("#record-title").textContent = record.title;
-  $("#record-category").textContent = record.category;
-  $("#record-date").textContent = [record.date || "제작일 미입력", record.example ? "예시" : ""]
-    .filter(Boolean)
-    .join(" · ");
-  $("#record-text").textContent = record.text;
-  $("#record-art").replaceChildren(art(record, "", true));
-  $(".dialog-hint").hidden = !record.example;
-  $(".copy-status").textContent = "";
-  dialog.showModal();
-}
-
-function card(record) {
-  const button = element("button", "card");
-  button.type = "button";
-  button.setAttribute("aria-label", `${record.title} 상세 보기`);
-  button.append(
-    art(record, "thumb"),
-    element("h3", "", record.title),
-    element("small", "", record.example ? "제작이력 예시" : record.date || record.category),
-  );
-  button.addEventListener("click", () => openRecord(record, button));
-  return button;
-}
-
 function fill(selector, nodes, emptyText) {
   $(selector).replaceChildren(...(nodes.length ? nodes : [element("p", "empty-state", emptyText)]));
 }
@@ -122,7 +137,138 @@ function notice(item) {
 }
 
 // 03. 메인은 최근 기록 일부만 표시합니다. 전체 목록은 해당 탭을 열 때 만듭니다.
-fill("#prompt-preview", prompts.slice(0, 3).map(card), "아직 등록된 제작이력이 없습니다.");
+// 메인에서는 대표 분류 두 개로 제작이력에 진입합니다.
+const journalCategories = [
+  {
+    title: "페르소나",
+    category: "character",
+    image: "assets/images/siwoo-greeting.png",
+    alt: "손을 흔드는 시우",
+  },
+  {
+    title: "일러스트형 프롬프트",
+    category: "illustration",
+    image: "assets/images/ref010-oblique.webp",
+    alt: "사선에서 본 착석 인물화",
+  },
+];
+fill(
+  "#prompt-preview",
+  journalCategories.map((category) => {
+    const button = element("button", "card");
+    button.type = "button";
+    button.append(art(category, "thumb"), element("h3", "", category.title));
+    button.setAttribute("aria-label", `${category.title} 제작이력 보기`);
+    button.addEventListener("click", () => {
+      activate("prompts", { focus: true, historyMode: true });
+      applyJournalFilter(category.category);
+      $(".tabs").scrollIntoView({ block: "nearest" });
+    });
+    return button;
+  }),
+  "",
+);
+
+// 제작이력 공통 폼: 내용은 records.js 한 곳에서 관리합니다.
+function journalDetail(title, hint, body, open = false) {
+  const details = element("details", "journal-detail");
+  details.open = open;
+  const summary = element("summary");
+  summary.append(element("span", "", title), element("small", "", hint));
+  details.append(summary, body);
+  return details;
+}
+function promptBlock(block) {
+  const box = element("section", "prompt-block");
+  const header = element("div", "prompt-block-head");
+  const button = element("button", "copy", "복사");
+  button.type = "button";
+  button.setAttribute("aria-label", `${block.title} 복사`);
+  const status = element("span", "copy-status");
+  status.setAttribute("role", "status");
+  const pre = element("pre");
+  pre.tabIndex = 0;
+  const code = element("code", "", block.text);
+  pre.append(code);
+  button.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(block.text);
+      status.textContent = "복사했어요.";
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(code);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      status.textContent = "선택된 문장을 직접 복사해 주세요.";
+    }
+  });
+  header.append(element("h4", "", block.title), button);
+  box.append(header, pre, status);
+  return box;
+}
+function journalEntry(record) {
+  const entry = element("article", "journal-entry");
+  entry.id = `journal-${record.id}`;
+  entry.dataset.category = record.category;
+  const header = element("header", "journal-title");
+  const heading = element("h3", "", record.title);
+  heading.id = `title-${record.id}`;
+  entry.setAttribute("aria-labelledby", heading.id);
+  header.append(element("span", "reference-number", record.number), heading);
+  const idea = element("div", "journal-body journal-idea");
+  idea.append(element("h4", "", "시작된 아이디어"), element("p", "", record.idea));
+  const materials = element("div", "journal-body");
+  const gallery = element("div", "journal-media");
+  for (const item of record.images) {
+    const figure = element("figure");
+    const link = element("a");
+    link.href = safeURL(item.src);
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.setAttribute("aria-label", `${item.caption} 원본 보기`);
+    const image = element("img");
+    image.src = safeURL(item.src);
+    image.alt = item.alt;
+    image.loading = "lazy";
+    image.decoding = "async";
+    link.append(image);
+    figure.append(link, element("figcaption", "", item.caption));
+    gallery.append(figure);
+  }
+  materials.append(gallery);
+  if (record.materialNote) materials.append(element("p", "journal-note", record.materialNote));
+  const prompts = element("div", "journal-body");
+  if (record.promptNote) prompts.append(element("p", "journal-note", record.promptNote));
+  prompts.append(...record.blocks.map(promptBlock));
+  entry.append(
+    header,
+    journalDetail("제작일지", "시작된 아이디어", idea, true),
+    journalDetail("관련 자료", `${record.images.length}개의 이미지`, materials),
+    journalDetail("프롬프트", "블록별 복사", prompts),
+  );
+  return entry;
+}
+$("#journal-list").replaceChildren(...JOURNAL_RECORDS.map(journalEntry));
+
+function applyJournalFilter(category) {
+  const allowed = ["all", "character", "illustration"];
+  const selected = allowed.includes(category) ? category : "all";
+  let visibleCount = 0;
+  for (const entry of document.querySelectorAll(".journal-entry")) {
+    entry.hidden = selected !== "all" && entry.dataset.category !== selected;
+    if (!entry.hidden) visibleCount += 1;
+  }
+  for (const button of document.querySelectorAll("[data-journal-filter]")) {
+    button.setAttribute("aria-pressed", String(button.dataset.journalFilter === selected));
+  }
+  $("#journal-count").textContent = `${visibleCount}개의 기록`;
+  $("#journal-empty").hidden = visibleCount > 0;
+}
+for (const button of document.querySelectorAll("[data-journal-filter]")) {
+  button.addEventListener("click", () => applyJournalFilter(button.dataset.journalFilter));
+}
+applyJournalFilter("all");
 fill(
   "#work-preview",
   works.slice(0, 2).map((work) => {
@@ -147,7 +293,7 @@ fill(
       const link = element("a", "notice-pin", "고정 공지");
       link.href = "#notices";
       link.dataset.tab = "notices";
-      link.append(element("p", "", item.title));
+      link.append(element("p", "", item.text));
       return link;
     }
     const list = element("div", "mini-news");
@@ -161,8 +307,7 @@ const rendered = new Set(["home"]);
 function renderPanel(id) {
   if (rendered.has(id)) return;
   if (id === "prompts") {
-    fill("#prompt-records", prompts.map(card), "아직 등록된 제작이력이 없습니다.");
-    $("#prompt-example-note").hidden = !prompts.some((record) => record.example);
+    // 제작이력은 아래 공통 렌더러가 한 번만 만듭니다.
   } else if (id === "works") {
     const rows = works.map((work) => {
       const row = element("tr");
@@ -188,7 +333,11 @@ function renderPanel(id) {
       rows.push(row);
     }
     $("#work-rows").replaceChildren(...rows);
-    $("#work-example-note").hidden = !works.some((work) => work.example);
+    const workNote = $("#work-example-note");
+
+    if (workNote) {
+      workNote.hidden = !works.some((work) => work.example);
+    }
   } else if (id === "notices") {
     fill("#notice-list", orderedNotices.map(notice), "아직 등록된 공지사항이 없습니다.");
   }
@@ -250,31 +399,3 @@ window.addEventListener("hashchange", () => {
   if (panels.some((panel) => panel.id === location.hash.slice(1))) activate(location.hash.slice(1));
 });
 activate(location.hash.slice(1));
-
-// 05. 상세 보기와 복사. 복사가 차단된 환경에서는 직접 복사할 문장을 선택합니다.
-$(".close").addEventListener("click", () => dialog.close());
-dialog.addEventListener("click", (event) => {
-  if (event.target !== dialog) return;
-  const rect = dialog.getBoundingClientRect();
-  if (
-    event.clientX < rect.left ||
-    event.clientX > rect.right ||
-    event.clientY < rect.top ||
-    event.clientY > rect.bottom
-  )
-    dialog.close();
-});
-dialog.addEventListener("close", () => lastTrigger?.focus());
-$(".copy").addEventListener("click", async () => {
-  try {
-    await navigator.clipboard.writeText($("#record-text").textContent);
-    $(".copy-status").textContent = "문장을 복사했어요.";
-  } catch {
-    const range = document.createRange();
-    range.selectNodeContents($("#record-text"));
-    const selection = window.getSelection();
-    selection.removeAllRanges();
-    selection.addRange(range);
-    $(".copy-status").textContent = "선택된 문장을 직접 복사해 주세요.";
-  }
-});
