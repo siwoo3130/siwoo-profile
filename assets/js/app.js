@@ -148,7 +148,7 @@ const journalCategories = [
   {
     title: "일러스트형 프롬프트",
     category: "illustration",
-    image: "assets/images/ref010-oblique.webp",
+    image: "assets/images/ref003-oblique.webp",
     alt: "사선에서 본 착석 인물화",
   },
 ];
@@ -249,13 +249,51 @@ function journalEntry(record) {
   );
   return entry;
 }
-$("#journal-list").replaceChildren(...JOURNAL_RECORDS.map(journalEntry));
+// 대표 이미지 카드 + HTML 기본 팝오버. 별도의 열기/닫기 이벤트는 필요하지 않습니다.
+function journalCard(record) {
+  const entry = journalEntry(record);
+  const item = element("article", "journal-item");
+  item.dataset.category = record.category;
+  if (!("popover" in HTMLElement.prototype)) {
+    item.classList.add("journal-item-fallback");
+    item.append(entry);
+    return item;
+  }
+  const card = element("button", "journal-card");
+  card.type = "button";
+  card.setAttribute("popovertarget", entry.id);
+  card.setAttribute("aria-haspopup", "dialog");
+  const cover = record.images.find((image) => image.src === record.cover) || record.images[0];
+  card.append(
+    art({ title: record.title, image: cover?.src, alt: cover?.alt || record.title }, "journal-cover"),
+    element("span", "journal-card-number", record.number),
+    element("h3", "", record.title),
+  );
+  entry.classList.add("journal-popover");
+  entry.setAttribute("popover", "auto");
+  entry.setAttribute("role", "dialog");
+  const close = element("button", "journal-close", "×");
+  close.type = "button";
+  close.setAttribute("popovertarget", entry.id);
+  close.setAttribute("popovertargetaction", "hide");
+  close.setAttribute("aria-label", "제작이력 닫기");
+  close.setAttribute("autofocus", "");
+  const header = entry.querySelector(".journal-title");
+  const title = header.querySelector("h3");
+  const titleGroup = element("div", "journal-popup-title");
+  titleGroup.append(title, element("small", "journal-byline", "siwoo · 時雨"));
+  header.append(titleGroup, close);
+  for (const details of entry.querySelectorAll("details")) details.open = true;
+  item.append(card, entry);
+  return item;
+}
+$("#journal-list").replaceChildren(...JOURNAL_RECORDS.map(journalCard));
 
 function applyJournalFilter(category) {
   const allowed = ["all", "character", "illustration"];
   const selected = allowed.includes(category) ? category : "all";
   let visibleCount = 0;
-  for (const entry of document.querySelectorAll(".journal-entry")) {
+  for (const entry of document.querySelectorAll(".journal-item")) {
     entry.hidden = selected !== "all" && entry.dataset.category !== selected;
     if (!entry.hidden) visibleCount += 1;
   }

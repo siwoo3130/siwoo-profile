@@ -1545,3 +1545,101 @@ details p {
 .persona-track:focus-visible {
   outline-color: var(--blue);
 }
+
+/* 프롬프트 기록: 대표 이미지 갤러리 / 기본 HTML 팝오버 */
+#journal-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px 18px;
+  align-items: start;
+}
+.journal-item { min-width: 0; }
+.journal-item-fallback { grid-column: 1 / -1; }
+.journal-card {
+  display: block;
+  width: 100%;
+  padding: 0 0 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+.journal-cover {
+  aspect-ratio: 3 / 4;
+  background: var(--pastel-blue);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.journal-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform .2s ease;
+}
+.journal-card:hover .journal-cover img { transform: scale(1.035); }
+.journal-card-number {
+  display: block;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: .75rem;
+  letter-spacing: .08em;
+}
+.journal-card h3 {
+  margin-top: 5px;
+  font-size: 1rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.journal-popover {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(900px, calc(100% - 32px));
+  max-width: none;
+  max-height: min(86vh, 86dvh);
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 18px 60px #30374640;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.journal-popover::backdrop { background: #30374688; }
+.journal-popover .journal-title {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 18px 24px;
+  background: var(--paper);
+  gap: 14px;
+  align-items: center;
+  flex-direction: row;
+}
+.journal-popup-title { flex: 1; min-width: 0; }
+.journal-popup-title h3 { font-size: clamp(1.15rem, 2.3vw, 1.6rem); overflow-wrap: anywhere; }
+.journal-byline { display: block; color: var(--muted); font-size: .8rem; margin-top: 5px; }
+.journal-close {
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  font-size: 1.6rem;
+  line-height: 1;
+}
+.journal-close:hover { background: var(--pastel-blue); }
+.journal-popover .journal-detail summary { background: #edf0f4; }
+@media (max-width: 1000px) {
+  #journal-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 680px) {
+  #journal-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 12px; }
+  .journal-card h3 { font-size: .9rem; }
+  .journal-popover { width: calc(100% - 20px); max-height: min(90vh, 90dvh); }
+  .journal-popover .journal-title { padding: 14px 12px; flex-wrap: wrap; gap: 8px; }
+  .journal-popover .reference-number { font-size: .75rem; padding: 5px 8px; }
+  .journal-popup-title { order: 2; flex-basis: 100%; }
+  .journal-close { margin-left: auto; }
+}
