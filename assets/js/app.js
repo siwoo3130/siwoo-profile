@@ -240,12 +240,12 @@ function journalEntry(record) {
   if (record.materialNote) materials.append(element("p", "journal-note", record.materialNote));
   const prompts = element("div", "journal-body");
   if (record.promptNote) prompts.append(element("p", "journal-note", record.promptNote));
-  prompts.append(...record.blocks.map(promptBlock));
+  if (!record.promptPrivate) prompts.append(...record.blocks.map(promptBlock));
   entry.append(
     header,
     journalDetail("제작일지", "시작된 아이디어", idea, true),
     journalDetail("관련 자료", `${record.images.length}개의 이미지`, materials),
-    journalDetail("프롬프트", "블록별 복사", prompts),
+    journalDetail("프롬프트", record.promptPrivate ? "비공개" : "블록별 복사", prompts),
   );
   return entry;
 }

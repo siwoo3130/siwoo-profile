@@ -325,4 +325,21 @@ Premium character-focused holiday editorial, balanced composition, atmospheric d
       },
     ],
   },
+  {
+    id: "destiny-032",
+    number: "REF.006",
+    title: "인연이 빚어준 운명에게",
+    category: "illustration",
+    idea: "Reference 032 · 2026.12.19 아이패드 기획 스케치.",
+    images: [
+      {
+        src: "assets/images/ref006-sketch.webp",
+        caption: "초기 구도 기획 메모",
+        alt: "아이패드에서 작성한 두 인물의 구도와 배치 기획 스케치",
+      },
+    ],
+    promptPrivate: true,
+    promptNote: "프롬프트 비공개",
+    blocks: [],
+  },
 ];
