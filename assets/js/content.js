@@ -84,6 +84,12 @@ const CONTENT = {
       "alt": "Evanescent_043@X에게 받은 바다와 갈매기 일러스트 2",
       "creator": "Evanescent_043@X",
       "date": "2026.12.19"
+    },
+    {
+      "image": "assets/images/gifts/gift-004-01.webp",
+      "alt": "Siyeon_iii@X에게 받은 달빛과 은빛 늑대 캐릭터 일러스트",
+      "creator": "Siyeon_iii@X",
+      "date": "2026.12.19"
     }
   ],
   // 04. 투고 리스트
