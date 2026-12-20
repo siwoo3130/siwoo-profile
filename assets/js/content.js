@@ -35,7 +35,7 @@ const CONTENT = {
     },
   ],
   // 받은 선물: 실제 받은 작품만 등록합니다. 공개 가능한 이미지와 제작자 정보 사용.
-  // { title, image, alt, creator, handle, date: "YYYY.MM.DD", url, thanks }
+  // { image, alt, creator: "닉네임", date: "YYYY.MM.DD" }
   gifts: [],
   // 04. 투고 리스트
   works: [

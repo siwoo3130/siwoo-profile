@@ -352,42 +352,36 @@ giftDialog.addEventListener("click", (event) => {
   }
 });
 
-function giftMeta(gift) {
+function giftByline(gift) {
+  return "From. " + (gift.creator || gift.handle || "미상");
+}
+function giftMeta(gift, includeByline = true) {
   const meta = element("div", "gift-meta");
-  const byline = [gift.creator, gift.handle].filter(Boolean).join(" · ");
-  if (byline) meta.append(element("p", "", "보내주신 분 · " + byline));
-  if (gift.date) meta.append(element("p", "", "받은 날짜 · " + gift.date));
-  if (gift.thanks) meta.append(element("p", "gift-thanks", gift.thanks));
-  const source = safeURL(gift.url);
-  if (source) {
-    const link = element("a", "text-link gift-source", "원본 보기");
-    link.href = source;
-    link.target = "_blank";
-    link.rel = "noopener noreferrer";
-    meta.append(link);
-  }
+  if (includeByline) meta.append(element("h3", "gift-from", giftByline(gift)));
+  if (gift.date) meta.append(element("p", "gift-date", gift.date));
   return meta;
 }
 function giftCard(gift) {
   const card = element("article", "gift-card");
   const imageURL = safeURL(gift.image);
   const button = element("button", "gift-thumbnail");
+  const label = giftByline(gift);
   button.type = "button";
-  button.setAttribute("aria-label", gift.title + " 확대 보기");
+  button.setAttribute("aria-label", label + " · 선물 확대 보기");
   button.disabled = !imageURL;
-  button.append(art(gift, "gift-cover"));
+  button.append(art({ ...gift, title: label, alt: gift.alt || label + "의 선물" }, "gift-cover"));
   button.addEventListener("click", () => {
     if (typeof giftDialog.showModal !== "function") {
       window.open(imageURL, "_blank", "noopener,noreferrer");
       return;
     }
-    $("#gift-dialog-title").textContent = gift.title;
+    $("#gift-dialog-title").textContent = label;
     $("#gift-full-image").src = imageURL;
-    $("#gift-full-image").alt = gift.alt || gift.title;
-    $("#gift-dialog-meta").replaceChildren(giftMeta(gift));
+    $("#gift-full-image").alt = gift.alt || label + "의 선물";
+    $("#gift-dialog-meta").replaceChildren(giftMeta(gift, false));
     giftDialog.showModal();
   });
-  card.append(button, element("h3", "", gift.title), giftMeta(gift));
+  card.append(button, giftMeta(gift));
   return card;
 }
 function renderGifts() {
