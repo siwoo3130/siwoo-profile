@@ -114,6 +114,24 @@ const CONTENT = {
       "alt": "kyy_pup@X에게 받은 은발 캐릭터 SD 일러스트 2",
       "creator": "kyy_pup@X",
       "date": "2026.12.15"
+    },
+    {
+      "image": "assets/images/gifts/gift-008-01.webp",
+      "alt": "illee_1_@X에게 받은 스파클러 일러스트 1",
+      "creator": "illee_1_@X",
+      "date": "2026.12.20"
+    },
+    {
+      "image": "assets/images/gifts/gift-008-02.webp",
+      "alt": "illee_1_@X에게 받은 스파클러 일러스트 2",
+      "creator": "illee_1_@X",
+      "date": "2026.12.20"
+    },
+    {
+      "image": "assets/images/gifts/gift-008-03.webp",
+      "alt": "illee_1_@X에게 받은 스파클러 일러스트 3",
+      "creator": "illee_1_@X",
+      "date": "2026.12.20"
     }
   ],
   // 04. 투고 리스트
