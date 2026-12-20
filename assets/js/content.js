@@ -9,7 +9,7 @@ const CONTENT = {
     name: "시우",
     english: "SIWOO",
     title: "시우라는 페이지",
-    description: "시우의 프로필과 페소캐 소개, 이미지 프롬프트 제작이력, 투고 리스트와 공지사항.",
+    description: "시우의 프로필과 페소캐 소개, 이미지 프롬프트 제작이력, 받은 선물, 투고 리스트와 공지사항.",
     marginNote: "시우의 제작과 그 기록들",
     intro: "글과 아이디어에서 시작되어\n나와 나의 이야기를 엮는 사람",
     tags: ["글", "아이디어", "제작", "캐릭터"],
@@ -34,6 +34,9 @@ const CONTENT = {
       alt: "무표정하게 한 손을 들어 무심하게 인사하는 윤시현",
     },
   ],
+  // 받은 선물: 실제 받은 작품만 등록합니다. 공개 가능한 이미지와 제작자 정보 사용.
+  // { title, image, alt, creator, handle, date: "YYYY.MM.DD", url, thanks }
+  gifts: [],
   // 04. 투고 리스트
   works: [
     {

@@ -5,17 +5,17 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta
       name="description"
-      content="시우의 프로필과 페소캐 소개, 이미지 프롬프트 제작이력, 투고 리스트와 공지사항."
+      content="시우의 프로필과 페소캐 소개, 이미지 프롬프트 제작이력, 받은 선물, 투고 리스트와 공지사항."
     />
     <title>時雨 · 시우라는 페이지</title>
-    <link rel="stylesheet" href="assets/css/style.css?v=20261219-gallery" />
-    <script src="assets/js/content.js" defer></script>
+    <link rel="stylesheet" href="assets/css/style.css?v=20261220-gifts" />
+    <script src="assets/js/content.js?v=20261220-gifts" defer></script>
     <script src="assets/js/records.js?v=20261219-ref006" defer></script>
     <script src="assets/js/record-033.js" defer></script>
     <script src="assets/js/record-shiro.js?v=20261220-public" defer></script>
     <script src="assets/js/record-arcana.js?v=20261220" defer></script>
     <script src="assets/js/record-036.js?v=20261220" defer></script>
-    <script src="assets/js/app.js?v=20261219-ref006" defer></script>
+    <script src="assets/js/app.js?v=20261220-gifts" defer></script>
     <script src="assets/js/persona-autoplay.js" defer></script>
   </head>
   <body>
@@ -30,6 +30,7 @@
             <nav class="tabs" aria-label="프로필 메뉴">
               <a id="tab-home" href="#home">메인</a
               ><a id="tab-prompts" href="#prompts">프롬프트 제작이력</a
+              ><a id="tab-gifts" href="#gifts">받은 선물</a
               ><a id="tab-works" href="#works">투고 리스트</a
               ><a id="tab-notices" href="#notices">공지사항</a>
             </nav>
@@ -122,6 +123,25 @@
           </p>
           <div id="journal-list"></div>
         </section>
+        <section class="panel" id="gifts" aria-labelledby="tab-gifts">
+          <header class="panel-head">
+            <div>
+              <p class="eyebrow">GIFTS / FROM FRIENDS</p>
+              <h2>받은 선물</h2>
+            </div>
+            <p>소중한 마음을 기록합니다.</p>
+          </header>
+          <p id="gift-count" class="gift-count" role="status" aria-live="polite"></p>
+          <div id="gift-list" class="gift-gallery"></div>
+          <dialog id="gift-dialog" class="gift-dialog" aria-labelledby="gift-dialog-title">
+            <div class="gift-dialog-head">
+              <h3 id="gift-dialog-title"></h3>
+              <button type="button" id="gift-close" class="journal-close" aria-label="선물 이미지 닫기">×</button>
+            </div>
+            <img id="gift-full-image" alt="" />
+            <div id="gift-dialog-meta" class="gift-dialog-meta"></div>
+          </dialog>
+        </section>
         <section class="panel" id="works" aria-labelledby="tab-works">
           <header class="panel-head">
             <div>
@@ -159,7 +179,7 @@
     </div>
     <noscript
       ><p class="no-script">
-        자기소개를 볼 수 있습니다. 페소캐·제작이력·투고 목록·공지는 JavaScript를 사용할 때
+        자기소개를 볼 수 있습니다. 페소캐·제작이력·받은 선물·투고 목록·공지는 JavaScript를 사용할 때
         표시됩니다.
       </p></noscript
     >

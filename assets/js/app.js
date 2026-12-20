@@ -21,7 +21,7 @@ function safeURL(value) {
 }
 
 // 01. 메인 소개와 공통 머리말
-const { profile, personas, works, notices } = CONTENT;
+const { profile, personas, gifts = [], works, notices } = CONTENT;
 document.title = `時雨 · ${profile.title}`;
 $('meta[name="description"]').content = profile.description;
 $(".topline").textContent = profile.title;
@@ -341,11 +341,69 @@ fill(
   "아직 등록된 공지사항이 없습니다.",
 );
 
+// 받은 선물: 작품과 제작자 출처를 함께 표시하고 원본 비율로 확대합니다.
+const giftDialog = $("#gift-dialog");
+$("#gift-close").addEventListener("click", () => giftDialog.close());
+giftDialog.addEventListener("click", (event) => {
+  if (event.target === giftDialog) {
+    const rect = giftDialog.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right ||
+        event.clientY < rect.top || event.clientY > rect.bottom) giftDialog.close();
+  }
+});
+
+function giftMeta(gift) {
+  const meta = element("div", "gift-meta");
+  const byline = [gift.creator, gift.handle].filter(Boolean).join(" · ");
+  if (byline) meta.append(element("p", "", "보내주신 분 · " + byline));
+  if (gift.date) meta.append(element("p", "", "받은 날짜 · " + gift.date));
+  if (gift.thanks) meta.append(element("p", "gift-thanks", gift.thanks));
+  const source = safeURL(gift.url);
+  if (source) {
+    const link = element("a", "text-link gift-source", "원본 보기");
+    link.href = source;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    meta.append(link);
+  }
+  return meta;
+}
+function giftCard(gift) {
+  const card = element("article", "gift-card");
+  const imageURL = safeURL(gift.image);
+  const button = element("button", "gift-thumbnail");
+  button.type = "button";
+  button.setAttribute("aria-label", gift.title + " 확대 보기");
+  button.disabled = !imageURL;
+  button.append(art(gift, "gift-cover"));
+  button.addEventListener("click", () => {
+    if (typeof giftDialog.showModal !== "function") {
+      window.open(imageURL, "_blank", "noopener,noreferrer");
+      return;
+    }
+    $("#gift-dialog-title").textContent = gift.title;
+    $("#gift-full-image").src = imageURL;
+    $("#gift-full-image").alt = gift.alt || gift.title;
+    $("#gift-dialog-meta").replaceChildren(giftMeta(gift));
+    giftDialog.showModal();
+  });
+  card.append(button, element("h3", "", gift.title), giftMeta(gift));
+  return card;
+}
+function renderGifts() {
+  const sorted = [...gifts].sort((a, b) =>
+    String(b.date || "").localeCompare(String(a.date || ""))
+  );
+  $("#gift-count").textContent = `${sorted.length}개의 선물`;
+  fill("#gift-list", sorted.map(giftCard), "아직 등록된 선물이 없습니다.");
+}
 const rendered = new Set(["home"]);
 function renderPanel(id) {
   if (rendered.has(id)) return;
   if (id === "prompts") {
     // 제작이력은 아래 공통 렌더러가 한 번만 만듭니다.
+  } else if (id === "gifts") {
+    renderGifts();
   } else if (id === "works") {
     const rows = works.map((work) => {
       const row = element("tr");
