@@ -102,6 +102,18 @@ const CONTENT = {
       "alt": "Siyeon_iii@X에게 받은 강아지와 카페 일러스트",
       "creator": "Siyeon_iii@X",
       "date": "2026.12.16"
+    },
+    {
+      "image": "assets/images/gifts/gift-007-01.webp",
+      "alt": "kyy_pup@X에게 받은 은발 캐릭터 SD 일러스트 1",
+      "creator": "kyy_pup@X",
+      "date": "2026.12.15"
+    },
+    {
+      "image": "assets/images/gifts/gift-007-02.webp",
+      "alt": "kyy_pup@X에게 받은 은발 캐릭터 SD 일러스트 2",
+      "creator": "kyy_pup@X",
+      "date": "2026.12.15"
     }
   ],
   // 04. 투고 리스트
