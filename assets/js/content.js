@@ -72,6 +72,18 @@ const CONTENT = {
       "alt": "inging_gye@X에게 받은 레트로 다이너 일러스트",
       "creator": "inging_gye@X",
       "date": "2026.12.19"
+    },
+    {
+      "image": "assets/images/gifts/gift-003-01.webp",
+      "alt": "Evanescent_043@X에게 받은 바다와 갈매기 일러스트 1",
+      "creator": "Evanescent_043@X",
+      "date": "2026.12.19"
+    },
+    {
+      "image": "assets/images/gifts/gift-003-02.webp",
+      "alt": "Evanescent_043@X에게 받은 바다와 갈매기 일러스트 2",
+      "creator": "Evanescent_043@X",
+      "date": "2026.12.19"
     }
   ],
   // 04. 투고 리스트
