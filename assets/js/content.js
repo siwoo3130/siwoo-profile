@@ -96,6 +96,12 @@ const CONTENT = {
       "alt": "inging_gye@X에게 받은 회전목마 일러스트",
       "creator": "inging_gye@X",
       "date": "2026.12.18"
+    },
+    {
+      "image": "assets/images/gifts/gift-006-01.webp",
+      "alt": "Siyeon_iii@X에게 받은 강아지와 카페 일러스트",
+      "creator": "Siyeon_iii@X",
+      "date": "2026.12.16"
     }
   ],
   // 04. 투고 리스트
