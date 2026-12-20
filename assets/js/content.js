@@ -90,6 +90,12 @@ const CONTENT = {
       "alt": "Siyeon_iii@X에게 받은 달빛과 은빛 늑대 캐릭터 일러스트",
       "creator": "Siyeon_iii@X",
       "date": "2026.12.19"
+    },
+    {
+      "image": "assets/images/gifts/gift-005-01.webp",
+      "alt": "inging_gye@X에게 받은 회전목마 일러스트",
+      "creator": "inging_gye@X",
+      "date": "2026.12.18"
     }
   ],
   // 04. 투고 리스트
