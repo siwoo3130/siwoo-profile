@@ -36,7 +36,38 @@ const CONTENT = {
   ],
   // 받은 선물: 실제 받은 작품만 등록합니다. 공개 가능한 이미지와 제작자 정보 사용.
   // { image, alt, creator: "닉네임", date: "YYYY.MM.DD" }
-  gifts: [],
+  gifts: [
+    {
+      "image": "assets/images/gifts/gift-001-01.webp",
+      "alt": "Da_roming@X에게 받은 나비 테마 일러스트 1",
+      "creator": "Da_roming@X",
+      "date": "2026.12.20"
+    },
+    {
+      "image": "assets/images/gifts/gift-001-02.webp",
+      "alt": "Da_roming@X에게 받은 나비 테마 일러스트 2",
+      "creator": "Da_roming@X",
+      "date": "2026.12.20"
+    },
+    {
+      "image": "assets/images/gifts/gift-001-03.webp",
+      "alt": "Da_roming@X에게 받은 나비 테마 일러스트 3",
+      "creator": "Da_roming@X",
+      "date": "2026.12.20"
+    },
+    {
+      "image": "assets/images/gifts/gift-001-04.webp",
+      "alt": "Da_roming@X에게 받은 나비 테마 일러스트 4",
+      "creator": "Da_roming@X",
+      "date": "2026.12.20"
+    },
+    {
+      "image": "assets/images/gifts/gift-001-05.webp",
+      "alt": "Da_roming@X에게 받은 나비 테마 일러스트 5",
+      "creator": "Da_roming@X",
+      "date": "2026.12.20"
+    }
+  ],
   // 04. 투고 리스트
   works: [
     {

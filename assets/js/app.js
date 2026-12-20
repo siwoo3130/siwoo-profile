@@ -358,7 +358,7 @@ function giftByline(gift) {
 function giftMeta(gift, includeByline = true) {
   const meta = element("div", "gift-meta");
   if (includeByline) meta.append(element("h3", "gift-from", giftByline(gift)));
-  if (gift.date) meta.append(element("p", "gift-date", gift.date));
+  if (gift.date) meta.append(element("p", "gift-date", "Date. " + gift.date));
   return meta;
 }
 function giftCard(gift) {
