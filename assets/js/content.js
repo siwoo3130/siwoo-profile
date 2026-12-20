@@ -132,6 +132,12 @@ const CONTENT = {
       "alt": "illee_1_@X에게 받은 스파클러 일러스트 3",
       "creator": "illee_1_@X",
       "date": "2026.12.20"
+    },
+    {
+      "image": "assets/images/gifts/gift-009-01.webp",
+      "alt": "day_endz@X에게 받은 꽃을 든 은발 캐릭터 일러스트",
+      "creator": "day_endz@X",
+      "date": "2026.12.16"
     }
   ],
   // 04. 투고 리스트
