@@ -66,6 +66,12 @@ const CONTENT = {
       "alt": "Da_roming@X에게 받은 나비 테마 일러스트 5",
       "creator": "Da_roming@X",
       "date": "2026.12.20"
+    },
+    {
+      "image": "assets/images/gifts/gift-002-01.webp",
+      "alt": "inging_gye@X에게 받은 레트로 다이너 일러스트",
+      "creator": "inging_gye@X",
+      "date": "2026.12.19"
     }
   ],
   // 04. 투고 리스트
