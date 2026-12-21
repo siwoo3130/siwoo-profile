@@ -4,8 +4,8 @@ CONTENT.personas.push({
   "label": "YOON SEHYEON",
   "subtitle": "",
   "description": "윤시현의 형",
-  "image": "assets/images/sehyeon-greeting.webp",
-  "alt": "검은 정장과 은색 이중 체인 브로치를 착용하고 손을 흔드는 윤세현"
+  "image": "assets/images/sehyeon-greeting-transparent-v2.webp",
+  "alt": "검은 정장과 은색 이중 체인 브로치를 착용하고 무심하게 한 손을 들어 인사하는 윤세현"
 });
 JOURNAL_RECORDS.push({
   "id": "sehyeon",
@@ -15,9 +15,9 @@ JOURNAL_RECORDS.push({
   "idea": "윤시현의 형. PixAI 외형 고정 프롬프트와 기존 정복 디자인을 정리한 기록.",
   "images": [
     {
-      "src": "assets/images/sehyeon-transparent.webp",
+      "src": "assets/images/sehyeon-greeting-transparent-v2.webp",
       "caption": "",
-      "alt": "검은 정장과 은색 이중 체인 브로치를 착용한 윤세현의 투명 배경 전신 일러스트"
+      "alt": "투명 배경에서 검은 정장과 은색 이중 체인 브로치를 착용하고 무심하게 손을 흔드는 윤세현"
     }
   ],
   "promptPrivate": false,
