@@ -4,8 +4,8 @@ CONTENT.personas.push({
   "label": "YOON SEHYEON",
   "subtitle": "",
   "description": "윤시현의 형",
-  "image": "assets/images/sehyeon-transparent.webp",
-  "alt": "검은 정장과 은색 이중 체인 브로치를 착용한 윤세현의 투명 배경 전신 일러스트"
+  "image": "assets/images/sehyeon-greeting.webp",
+  "alt": "검은 정장과 은색 이중 체인 브로치를 착용하고 손을 흔드는 윤세현"
 });
 JOURNAL_RECORDS.push({
   "id": "sehyeon",

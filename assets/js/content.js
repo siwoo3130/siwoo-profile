@@ -150,6 +150,30 @@ const CONTENT = {
       "alt": "Yuram_0iDa@X에게 받은 크리스마스 일러스트",
       "creator": "Yuram_0iDa@X",
       "date": "2026.12.20"
+    },
+    {
+      "image": "assets/images/gifts/gift-012-01.webp",
+      "alt": "SC_01_030@X에게 받은 베이스 기타를 연주하는 윤세현 일러스트",
+      "creator": "SC_01_030@X",
+      "date": "2026.12.21"
+    },
+    {
+      "image": "assets/images/gifts/gift-012-02.webp",
+      "alt": "SC_01_030@X에게 받은 마이크로 노래하는 윤세현 일러스트",
+      "creator": "SC_01_030@X",
+      "date": "2026.12.21"
+    },
+    {
+      "image": "assets/images/gifts/gift-012-03.webp",
+      "alt": "SC_01_030@X에게 받은 산타 모자를 쓴 윤세현 일러스트",
+      "creator": "SC_01_030@X",
+      "date": "2026.12.21"
+    },
+    {
+      "image": "assets/images/gifts/gift-012-04.webp",
+      "alt": "SC_01_030@X에게 받은 손하트를 만드는 윤세현 일러스트",
+      "creator": "SC_01_030@X",
+      "date": "2026.12.21"
     }
   ],
   // 04. 투고 리스트
