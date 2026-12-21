@@ -174,6 +174,12 @@ const CONTENT = {
       "alt": "SC_01_030@X에게 받은 손하트를 만드는 윤세현 일러스트",
       "creator": "SC_01_030@X",
       "date": "2026.12.21"
+    },
+    {
+      "image": "assets/images/gifts/gift-013-01.webp",
+      "alt": "Yang_gaeng_S2@X에게 받은 붉은 꽃과 검은 장발 캐릭터 일러스트",
+      "creator": "Yang_gaeng_S2@X",
+      "date": "2026.12.21"
     }
   ],
   // 04. 투고 리스트
