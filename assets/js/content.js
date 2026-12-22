@@ -180,6 +180,18 @@ const CONTENT = {
       "alt": "Yang_gaeng_S2@X에게 받은 붉은 꽃과 검은 장발 캐릭터 일러스트",
       "creator": "Yang_gaeng_S2@X",
       "date": "2026.12.21"
+    },
+    {
+      "image": "assets/images/gifts/gift-014-01.webp",
+      "alt": "inging_gye@X에게 받은 작전판 앞의 윤세현 일러스트",
+      "creator": "inging_gye@X",
+      "date": "2026.12.22"
+    },
+    {
+      "image": "assets/images/gifts/gift-015-01.webp",
+      "alt": "_x_s_kixx_in@X에게 받은 나침반을 띄운 윤세현 일러스트",
+      "creator": "_x_s_kixx_in@X",
+      "date": "2026.12.22"
     }
   ],
   // 04. 투고 리스트
