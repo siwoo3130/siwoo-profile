@@ -914,7 +914,8 @@ details p {
 .intro,
 .persona-desc,
 .news-list p,
-.mini-news p {
+.mini-news p,
+.notice-pin p {
   white-space: pre-line;
 }
 .section-no b {
