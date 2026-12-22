@@ -192,6 +192,12 @@ const CONTENT = {
       "alt": "_x_s_kixx_in@X에게 받은 나침반을 띄운 윤세현 일러스트",
       "creator": "_x_s_kixx_in@X",
       "date": "2026.12.22"
+    },
+    {
+      "image": "assets/images/gifts/gift-016-01.webp",
+      "alt": "CRT_file@X에게 받은 별자리와 겨울 의상의 캐릭터 일러스트",
+      "creator": "CRT_file@X",
+      "date": "2026.12.22"
     }
   ],
   // 04. 투고 리스트
