@@ -204,6 +204,42 @@ const CONTENT = {
       "alt": "day_endz@X에게 받은 산타 모자와 빨간 전화기의 은발 캐릭터 일러스트",
       "creator": "day_endz@X",
       "date": "2026.12.22"
+    },
+    {
+      "image": "assets/images/gifts/gift-018-01.webp",
+      "alt": "dawn_new_mo0n@X에게 받은 눈 내리는 거리에서 투명 우산을 든 SD 캐릭터 일러스트 1",
+      "creator": "dawn_new_mo0n@X",
+      "date": "2026.12.22"
+    },
+    {
+      "image": "assets/images/gifts/gift-018-02.webp",
+      "alt": "dawn_new_mo0n@X에게 받은 눈 내리는 거리에서 투명 우산을 든 SD 캐릭터 일러스트 2",
+      "creator": "dawn_new_mo0n@X",
+      "date": "2026.12.22"
+    },
+    {
+      "image": "assets/images/gifts/gift-018-03.webp",
+      "alt": "dawn_new_mo0n@X에게 받은 눈 내리는 거리에서 투명 우산을 든 SD 캐릭터 일러스트 3",
+      "creator": "dawn_new_mo0n@X",
+      "date": "2026.12.22"
+    },
+    {
+      "image": "assets/images/gifts/gift-018-04.webp",
+      "alt": "dawn_new_mo0n@X에게 받은 눈 내리는 거리에서 투명 우산을 든 SD 캐릭터 일러스트 4",
+      "creator": "dawn_new_mo0n@X",
+      "date": "2026.12.22"
+    },
+    {
+      "image": "assets/images/gifts/gift-019-01.webp",
+      "alt": "Yang_gaeng_S2@X에게 받은 팥죽을 건네는 한복 차림의 캐릭터 일러스트",
+      "creator": "Yang_gaeng_S2@X",
+      "date": "2026.12.22"
+    },
+    {
+      "image": "assets/images/gifts/gift-020-01.webp",
+      "alt": "Pinangil@X에게 받은 GAME OVER 팻말을 든 캐릭터 일러스트",
+      "creator": "Pinangil@X",
+      "date": "2026.12.22"
     }
   ],
   // 04. 투고 리스트
