@@ -198,6 +198,12 @@ const CONTENT = {
       "alt": "CRT_file@X에게 받은 별자리와 겨울 의상의 캐릭터 일러스트",
       "creator": "CRT_file@X",
       "date": "2026.12.22"
+    },
+    {
+      "image": "assets/images/gifts/gift-017-01.webp",
+      "alt": "day_endz@X에게 받은 산타 모자와 빨간 전화기의 은발 캐릭터 일러스트",
+      "creator": "day_endz@X",
+      "date": "2026.12.22"
     }
   ],
   // 04. 투고 리스트
