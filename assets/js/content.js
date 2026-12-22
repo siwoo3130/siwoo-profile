@@ -240,6 +240,24 @@ const CONTENT = {
       "alt": "Pinangil@X에게 받은 GAME OVER 팻말을 든 캐릭터 일러스트",
       "creator": "Pinangil@X",
       "date": "2026.12.22"
+    },
+    {
+      "image": "assets/images/gifts/gift-021-01.webp",
+      "alt": "kyy_pup@X에게 받은 2027 풍선을 든 SD 캐릭터 일러스트",
+      "creator": "kyy_pup@X",
+      "date": "2026.12.22"
+    },
+    {
+      "image": "assets/images/gifts/gift-021-02.webp",
+      "alt": "kyy_pup@X에게 받은 일출을 배경으로 소원을 비는 캐릭터 일러스트 1",
+      "creator": "kyy_pup@X",
+      "date": "2026.12.22"
+    },
+    {
+      "image": "assets/images/gifts/gift-021-03.webp",
+      "alt": "kyy_pup@X에게 받은 일출을 배경으로 소원을 비는 캐릭터 일러스트 2",
+      "creator": "kyy_pup@X",
+      "date": "2026.12.22"
     }
   ],
   // 04. 투고 리스트
