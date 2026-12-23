@@ -102,7 +102,7 @@ specified in the additional scene instructions.`,
   },
   {
     id: "sihyeon",
-    number: "REF.002",
+    number: "REF.003",
     title: "윤시현 · 새벽녘을 방랑하는 소년",
     category: "character",
     idea: "AI 채팅 플랫폼에서 쓰고 있는 캐릭터를 구체화시킴.",
@@ -160,24 +160,24 @@ atmospheric rendering, high-detail character illustration.`,
   },
   {
     id: "seated",
-    number: "REF.003",
+    number: "REF.005",
     title: "다중 시점형 착석 인물화",
     category: "illustration",
     idea: `현실에서 하면 지갑이 깨지는 자세.
 캐릭터에게 양보하세요.`,
     images: [
       {
-        src: "assets/images/ref003-front.webp",
+        src: "assets/images/ref005-front.webp",
         caption: "정면 계열",
         alt: "정면 계열에서 본 다리를 꼬고 앉아 양손을 모은 캐릭터",
       },
       {
-        src: "assets/images/ref003-oblique.webp",
+        src: "assets/images/ref005-oblique.webp",
         caption: "사선",
         alt: "사선에서 본 다리를 꼬고 앉아 양손을 모은 캐릭터",
       },
       {
-        src: "assets/images/ref003-side.webp",
+        src: "assets/images/ref005-side.webp",
         caption: "측면",
         alt: "측면에서 본 다리를 꼬고 앉아 양손을 모은 캐릭터",
       },
@@ -237,7 +237,7 @@ frontal or frontal three-quarter view.`,
   },
   {
     id: "cat-cuddle",
-    number: "REF.004",
+    number: "REF.006",
     title: "고양이 끌어안기",
     category: "illustration",
 
@@ -245,7 +245,7 @@ frontal or frontal three-quarter view.`,
 
     images: [
       {
-        src: "assets/images/ref004-01.webp",
+        src: "assets/images/ref006-01.webp",
         caption: "",
         alt: "고양이를 끌어안은 캐릭터",
       },
@@ -285,7 +285,7 @@ Before generation, announce the selected cat breed, coat, expression, camera ang
   },
   {
     id: "christmas-through-cellophane",
-    number: "REF.005",
+    number: "REF.007",
     title: "셀로판지 속 크리스마스",
     category: "illustration",
 
@@ -293,7 +293,7 @@ Before generation, announce the selected cat breed, coat, expression, camera ang
 
     images: [
       {
-        src: "assets/images/ref005-01.webp",
+        src: "assets/images/ref007-01.webp",
         caption: "",
         alt: "셀로판지의 굴절광이 비치는 크리스마스 밤의 윤시현",
       },
@@ -327,13 +327,13 @@ Premium character-focused holiday editorial, balanced composition, atmospheric d
   },
   {
     id: "destiny-032",
-    number: "REF.006",
+    number: "REF.008",
     title: "인연이 빚어준 운명에게",
     category: "illustration",
     idea: "Reference 032 · 2026.12.19 아이패드 기획 스케치.",
     images: [
       {
-        src: "assets/images/ref006-sketch.webp",
+        src: "assets/images/ref008-sketch.webp",
         caption: "초기 구도 기획 메모",
         alt: "아이패드에서 작성한 두 인물의 구도와 배치 기획 스케치",
       },

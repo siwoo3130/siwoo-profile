@@ -294,6 +294,12 @@ const CONTENT = {
       "alt": "reve_zzx@X에게 받은 시우의 겨울 네 컷 사진 일러스트 4",
       "creator": "reve_zzx@X",
       "date": "2026.12.23"
+    },
+    {
+      "image": "assets/images/gifts/gift-024-01.webp",
+      "alt": "dammoire_04@X에게 받은 눈 내리는 거리에서 작은 정장 차림 SD 캐릭터를 안고 걷는 일러스트",
+      "creator": "dammoire_04@X",
+      "date": "2026.12.23"
     }
   ],
   // 04. 투고 리스트

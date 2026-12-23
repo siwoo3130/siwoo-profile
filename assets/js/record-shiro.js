@@ -10,7 +10,7 @@ const SHIRO_PERSONA = {
 CONTENT.personas.push(SHIRO_PERSONA);
 JOURNAL_RECORDS.push({
   id: "shiro",
-  number: "REF.008",
+  number: "REF.004",
   title: "시로 · 세계관을 호령하는 버그 리포터",
   category: "character",
   idea: "세계관을 호령하는 버그 리포터",

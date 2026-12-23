@@ -148,7 +148,7 @@ const journalCategories = [
   {
     title: "일러스트형 프롬프트",
     category: "illustration",
-    image: "assets/images/ref003-oblique.webp",
+    image: "assets/images/ref005-oblique.webp",
     alt: "사선에서 본 착석 인물화",
   },
 ];
@@ -287,7 +287,7 @@ function journalCard(record) {
   item.append(card, entry);
   return item;
 }
-$("#journal-list").replaceChildren(...JOURNAL_RECORDS.map(journalCard));
+$("#journal-list").replaceChildren(...[...JOURNAL_RECORDS].sort((a, b) => a.number.localeCompare(b.number, "en", { numeric: true })).map(journalCard));
 
 function applyJournalFilter(category) {
   const allowed = ["all", "character", "illustration"];

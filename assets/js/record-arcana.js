@@ -1,13 +1,13 @@
 // Reference 034: complete public prompt and Shiro output example.
 JOURNAL_RECORDS.push({
   "id": "arcana-034",
-  "number": "REF.009",
+  "number": "REF.010",
   "title": "ARCANA — The Twenty-Two",
   "category": "illustration",
   "idea": "Reference 034 · Ver.3.0 · 메이저 아르카나 22장과 정·역위치의 난수 추첨, 모델 맞춤형 일러스트, 프레임 독립 회전. 제작: siwoo • 時雨",
   "images": [
     {
-      "src": "assets/images/ref009-arcana.webp",
+      "src": "assets/images/ref010-arcana.webp",
       "caption": "모델: 시로 | X — Wheel of Fortune (운명의 수레바퀴) · 정위치",
       "alt": "금빛 아르누보 타로 카드 속 운명의 수레바퀴와 붉은 리본을 단 은빛 고양이 시로"
     }

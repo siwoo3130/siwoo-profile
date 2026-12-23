@@ -34,7 +34,7 @@ JOURNAL_RECORDS.push({
   "idea": "소파에 나른하게 기대어 쉬는 캐릭터를 느와르풍 패션 화보로 표현한 구도. 제작: siwoo • 時雨",
   "images": [
     {
-      "src": "assets/images/ref012-noir.webp",
+      "src": "assets/images/ref013-noir.webp",
       "caption": "PixAI 생성 예시 · 모델: 윤세현",
       "alt": "어두운 라운지의 와인색 소파에 나른하게 기댄 정장 차림의 윤세현"
     }

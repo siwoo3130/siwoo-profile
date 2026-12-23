@@ -9,7 +9,7 @@ CONTENT.personas.push({
 });
 JOURNAL_RECORDS.push({
   "id": "sehyeon",
-  "number": "REF.011",
+  "number": "REF.002",
   "title": "윤세현",
   "category": "character",
   "idea": "윤시현의 형. PixAI 외형 고정 프롬프트와 기존 정복 디자인을 정리한 기록.",
