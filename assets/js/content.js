@@ -270,6 +270,30 @@ const CONTENT = {
       "alt": "SC_03_003@X에게 받은 헤드폰을 목에 걸고 카페에 앉아 있는 은발 캐릭터 일러스트 2",
       "creator": "SC_03_003@X",
       "date": "2026.12.23"
+    },
+    {
+      "image": "assets/images/gifts/gift-023-01.webp",
+      "alt": "reve_zzx@X에게 받은 시우의 겨울 네 컷 사진 일러스트 1",
+      "creator": "reve_zzx@X",
+      "date": "2026.12.23"
+    },
+    {
+      "image": "assets/images/gifts/gift-023-02.webp",
+      "alt": "reve_zzx@X에게 받은 시우의 겨울 네 컷 사진 일러스트 2",
+      "creator": "reve_zzx@X",
+      "date": "2026.12.23"
+    },
+    {
+      "image": "assets/images/gifts/gift-023-03.webp",
+      "alt": "reve_zzx@X에게 받은 시우의 겨울 네 컷 사진 일러스트 3",
+      "creator": "reve_zzx@X",
+      "date": "2026.12.23"
+    },
+    {
+      "image": "assets/images/gifts/gift-023-04.webp",
+      "alt": "reve_zzx@X에게 받은 시우의 겨울 네 컷 사진 일러스트 4",
+      "creator": "reve_zzx@X",
+      "date": "2026.12.23"
     }
   ],
   // 04. 투고 리스트
