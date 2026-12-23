@@ -258,6 +258,18 @@ const CONTENT = {
       "alt": "kyy_pup@X에게 받은 일출을 배경으로 소원을 비는 캐릭터 일러스트 2",
       "creator": "kyy_pup@X",
       "date": "2026.12.22"
+    },
+    {
+      "image": "assets/images/gifts/gift-022-01.webp",
+      "alt": "SC_03_003@X에게 받은 헤드폰을 목에 걸고 카페에 앉아 있는 은발 캐릭터 일러스트 1",
+      "creator": "SC_03_003@X",
+      "date": "2026.12.23"
+    },
+    {
+      "image": "assets/images/gifts/gift-022-02.webp",
+      "alt": "SC_03_003@X에게 받은 헤드폰을 목에 걸고 카페에 앉아 있는 은발 캐릭터 일러스트 2",
+      "creator": "SC_03_003@X",
+      "date": "2026.12.23"
     }
   ],
   // 04. 투고 리스트
