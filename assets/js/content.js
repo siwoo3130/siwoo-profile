@@ -396,6 +396,12 @@ const CONTENT = {
       "alt": "SC_03_003@X에게 받은 꽃다발과 반지를 건네는 윤세현 2 일러스트",
       "creator": "SC_03_003@X",
       "date": "2026.12.24"
+    },
+    {
+      "image": "assets/images/gifts/gift-031-01.jpeg",
+      "alt": "SC_01_030@X에게 받은 흰 헤드폰을 착용한 윤세현 일러스트",
+      "creator": "SC_01_030@X",
+      "date": "2026.12.24"
     }
   ],
   // 04. 투고 리스트
