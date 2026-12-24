@@ -324,6 +324,30 @@ const CONTENT = {
       "alt": "lshdi03@X에게 받은 정장 차림의 은발 캐릭터 일러스트 2",
       "creator": "lshdi03@X",
       "date": "2026.12.24"
+    },
+    {
+      "image": "assets/images/gifts/gift-028-01.jpeg",
+      "alt": "dammoire_04@X에게 받은 꽃을 든 흰 정장 차림의 윤세현 일러스트 1",
+      "creator": "dammoire_04@X",
+      "date": "2026.12.24"
+    },
+    {
+      "image": "assets/images/gifts/gift-028-02.jpeg",
+      "alt": "dammoire_04@X에게 받은 꽃을 든 흰 정장 차림의 윤세현 일러스트 2",
+      "creator": "dammoire_04@X",
+      "date": "2026.12.24"
+    },
+    {
+      "image": "assets/images/gifts/gift-028-03.jpeg",
+      "alt": "dammoire_04@X에게 받은 꽃을 든 흰 정장 차림의 윤세현 일러스트 3",
+      "creator": "dammoire_04@X",
+      "date": "2026.12.24"
+    },
+    {
+      "image": "assets/images/gifts/gift-028-04.jpeg",
+      "alt": "dammoire_04@X에게 받은 꽃을 든 흰 정장 차림의 윤세현 일러스트 4",
+      "creator": "dammoire_04@X",
+      "date": "2026.12.24"
     }
   ],
   // 04. 투고 리스트
