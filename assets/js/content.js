@@ -306,6 +306,24 @@ const CONTENT = {
       "alt": "mem3zi@X에게 받은 크리스마스 선물 일러스트",
       "creator": "mem3zi@X",
       "date": "2026.12.24"
+    },
+    {
+      "image": "assets/images/gifts/gift-026-01.webp",
+      "alt": "Saeony@X에게 받은 푸른 잠옷과 크리스마스 조명 일러스트",
+      "creator": "Saeony@X",
+      "date": "2026.12.24"
+    },
+    {
+      "image": "assets/images/gifts/gift-027-01.webp",
+      "alt": "lshdi03@X에게 받은 정장 차림의 은발 캐릭터 일러스트 1",
+      "creator": "lshdi03@X",
+      "date": "2026.12.24"
+    },
+    {
+      "image": "assets/images/gifts/gift-027-02.webp",
+      "alt": "lshdi03@X에게 받은 정장 차림의 은발 캐릭터 일러스트 2",
+      "creator": "lshdi03@X",
+      "date": "2026.12.24"
     }
   ],
   // 04. 투고 리스트
