@@ -348,6 +348,12 @@ const CONTENT = {
       "alt": "dammoire_04@X에게 받은 꽃을 든 흰 정장 차림의 윤세현 일러스트 4",
       "creator": "dammoire_04@X",
       "date": "2026.12.24"
+    },
+    {
+      "image": "assets/images/gifts/gift-029-01.jpeg",
+      "alt": "sc_03_005@X에게 받은 크리스마스 트리와 선물 배경의 안경을 쓴 캐릭터 일러스트",
+      "creator": "sc_03_005@X",
+      "date": "2026.12.24"
     }
   ],
   // 04. 투고 리스트
