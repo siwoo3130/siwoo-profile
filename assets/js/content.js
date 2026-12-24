@@ -354,6 +354,48 @@ const CONTENT = {
       "alt": "sc_03_005@X에게 받은 크리스마스 트리와 선물 배경의 안경을 쓴 캐릭터 일러스트",
       "creator": "sc_03_005@X",
       "date": "2026.12.24"
+    },
+    {
+      "image": "assets/images/gifts/gift-030-01.jpeg",
+      "alt": "SC_03_003@X에게 받은 소파에 앉은 검은 정장 차림의 윤세현 1 일러스트",
+      "creator": "SC_03_003@X",
+      "date": "2026.12.24"
+    },
+    {
+      "image": "assets/images/gifts/gift-030-02.jpeg",
+      "alt": "SC_03_003@X에게 받은 소파에 앉은 검은 정장 차림의 윤세현 2 일러스트",
+      "creator": "SC_03_003@X",
+      "date": "2026.12.24"
+    },
+    {
+      "image": "assets/images/gifts/gift-030-03.jpeg",
+      "alt": "SC_03_003@X에게 받은 천문대에서 별을 바라보는 윤세현 1 일러스트",
+      "creator": "SC_03_003@X",
+      "date": "2026.12.24"
+    },
+    {
+      "image": "assets/images/gifts/gift-030-04.jpeg",
+      "alt": "SC_03_003@X에게 받은 천문대에서 별을 바라보는 윤세현 2 일러스트",
+      "creator": "SC_03_003@X",
+      "date": "2026.12.24"
+    },
+    {
+      "image": "assets/images/gifts/gift-030-05.jpeg",
+      "alt": "SC_03_003@X에게 받은 천문대에서 별을 바라보는 윤세현 3 일러스트",
+      "creator": "SC_03_003@X",
+      "date": "2026.12.24"
+    },
+    {
+      "image": "assets/images/gifts/gift-030-06.jpeg",
+      "alt": "SC_03_003@X에게 받은 꽃다발과 반지를 건네는 윤세현 1 일러스트",
+      "creator": "SC_03_003@X",
+      "date": "2026.12.24"
+    },
+    {
+      "image": "assets/images/gifts/gift-030-07.jpeg",
+      "alt": "SC_03_003@X에게 받은 꽃다발과 반지를 건네는 윤세현 2 일러스트",
+      "creator": "SC_03_003@X",
+      "date": "2026.12.24"
     }
   ],
   // 04. 투고 리스트
