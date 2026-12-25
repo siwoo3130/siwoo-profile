@@ -402,6 +402,18 @@ const CONTENT = {
       "alt": "SC_01_030@X에게 받은 흰 헤드폰을 착용한 윤세현 일러스트",
       "creator": "SC_01_030@X",
       "date": "2026.12.24"
+    },
+    {
+      "image": "assets/images/gifts/gift-032-01.webp",
+      "alt": "_x_s_kixx_in@X에게 받은 겨우살이 아래에서 양손을 올린 SD 캐릭터 일러스트 1",
+      "creator": "_x_s_kixx_in@X",
+      "date": "2026.12.25"
+    },
+    {
+      "image": "assets/images/gifts/gift-032-02.webp",
+      "alt": "_x_s_kixx_in@X에게 받은 겨우살이 아래에서 양손을 올린 SD 캐릭터 일러스트 2",
+      "creator": "_x_s_kixx_in@X",
+      "date": "2026.12.25"
     }
   ],
   // 04. 투고 리스트
