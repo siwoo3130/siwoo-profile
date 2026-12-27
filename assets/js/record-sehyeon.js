@@ -4,8 +4,8 @@ CONTENT.personas.push({
   "label": "YOON SEHYEON",
   "subtitle": "",
   "description": "윤시현의 형",
-  "image": "assets/images/sehyeon-greeting-transparent-v2.webp?v=20261222-smile",
-  "alt": "나른한 미소를 지으며 무심하게 한 손을 들어 인사하는 윤세현"
+  "image": "assets/images/sehyeon-portrait-20261227.webp",
+  "alt": "검은색 3피스 정장을 입고 나른한 미소를 짓는 윤세현"
 });
 JOURNAL_RECORDS.push({
   "id": "sehyeon",
@@ -15,9 +15,9 @@ JOURNAL_RECORDS.push({
   "idea": "윤시현의 형. 윤세현의 헤어스타일, 벽안, 나른한 인상과 검은색 3피스 정장을 반영한 캐릭터 프롬프트 기록.",
   "images": [
     {
-      "src": "assets/images/sehyeon-greeting-transparent-v2.webp?v=20261222-smile",
+      "src": "assets/images/sehyeon-portrait-20261227.webp",
       "caption": "",
-      "alt": "투명 배경에서 나른한 미소로 무심하게 손을 흔드는 윤세현"
+      "alt": "검은색 3피스 정장 차림의 윤세현 정면 초상"
     }
   ],
   "promptPrivate": false,
