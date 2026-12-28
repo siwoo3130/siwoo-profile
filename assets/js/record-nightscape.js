@@ -1,9 +1,9 @@
 JOURNAL_RECORDS.push({
   "id": "nightscape",
-  "number": "REF.015",
-  "title": "NIGHTSCAPE — Model-Adaptive Celestial Wallpaper (GPT)",
+  "number": "REF-003",
+  "title": "밤하늘: 프리퀄",
   "category": "illustration",
-  "idea": "아이디어 스케치 중에 회식 썰이 돌아서 슬픈…",
+  "idea": "밤하늘 시리즈, 첫 번째.\n스마트폰에서도 그 감성을.",
   "images": [
     {
       "src": "assets/images/ref015-nightscape-sihyun.jpg",
@@ -22,7 +22,6 @@ JOURNAL_RECORDS.push({
     }
   ],
   "promptPrivate": false,
-  "promptNote": "GPT용 공개 프롬프트 · Ver.1.4 · 2026.12.23. 캐릭터 레퍼런스 첨부 후 실행하세요. 9:19.5 세로형 모바일 배경화면, 최종 1440×3120 px. 생성 및 후처리 결과는 실행 환경에 따라 달라질 수 있습니다.",
   "blocks": [
     {
       "title": "GPT · 영문 마스터 프롬프트",

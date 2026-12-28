@@ -414,6 +414,30 @@ const CONTENT = {
       "alt": "_x_s_kixx_in@X에게 받은 겨우살이 아래에서 양손을 올린 SD 캐릭터 일러스트 2",
       "creator": "_x_s_kixx_in@X",
       "date": "2026.12.25"
+    },
+    {
+      "image": "assets/images/gifts/gift-033-01.webp",
+      "alt": "_x_s_kixx_in@X에게 받은 꽃과 나비 사이의 윤세현 일러스트 1",
+      "creator": "_x_s_kixx_in@X",
+      "date": "2026.12.28"
+    },
+    {
+      "image": "assets/images/gifts/gift-033-02.webp",
+      "alt": "_x_s_kixx_in@X에게 받은 꽃과 나비 사이의 윤세현 일러스트 2",
+      "creator": "_x_s_kixx_in@X",
+      "date": "2026.12.28"
+    },
+    {
+      "image": "assets/images/gifts/gift-034-01.webp",
+      "alt": "dammoire_04@X에게 받은 눈 덮인 대나무숲에서 흰 강아지들과 함께하는 윤세현 일러스트 1",
+      "creator": "dammoire_04@X",
+      "date": "2026.12.28"
+    },
+    {
+      "image": "assets/images/gifts/gift-034-02.webp",
+      "alt": "dammoire_04@X에게 받은 눈 덮인 대나무숲에서 흰 강아지들과 함께하는 윤세현 일러스트 2",
+      "creator": "dammoire_04@X",
+      "date": "2026.12.28"
     }
   ],
   // 04. 투고 리스트

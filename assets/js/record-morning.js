@@ -1,24 +1,23 @@
 JOURNAL_RECORDS.push({
   "id": "morning-portrait",
-  "number": "REF.014",
-  "title": "REFINED DECADENCE — Morning Portrait (GPT)",
+  "number": "REF-002",
+  "title": "REFINED DECADENCE — Morning Portrait",
   "category": "illustration",
-  "idea": "사심을 담아",
+  "idea": "사심을 담아.",
   "images": [
     {
       "src": "assets/images/ref014-morning-gpt-62.webp",
-      "caption": "GPT 6.2 · 첫 테스트",
+      "caption": "GPT 출력예시",
       "alt": "아침 햇살 아래 흰 잠옷 차림으로 비스듬히 누워 막 눈을 뜬 흑발 장발 남성"
     },
     {
       "src": "assets/images/ref014-morning-gpt-63.webp",
-      "caption": "GPT 6.3 · A화풍 v2.0",
+      "caption": "GPT 출력예시",
       "alt": "연보랏빛 침구 위에 흰 잠옷 차림으로 비스듬히 누워 막 눈을 뜬 흑발 장발 남성"
     }
   ],
   "cover": "assets/images/ref014-morning-gpt-63.webp",
   "promptPrivate": false,
-  "promptNote": "GPT용 프롬프트 · 2026.12.23. 성인 캐릭터 이미지 한 장을 첨부하고 아래 프롬프트를 입력해 주세요. 두 예시의 구도와 연출을 바탕으로 정리했습니다.",
   "blocks": [
     {
       "title": "GPT · 영문 마스터 프롬프트",

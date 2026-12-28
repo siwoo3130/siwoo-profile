@@ -1,18 +1,20 @@
 JOURNAL_RECORDS.push({
   "id": "my-only-queen",
-  "number": "REF.017",
-  "title": "MY ONLY QUEEN — Christmas Night (GPT)",
+  "number": "SEF-004",
+  "title": "MY ONLY QUEEN — Christmas Night",
   "category": "illustration",
-  "idea": "크리스마스의 낭만을 담은 커플 배경화면.",
+  "created": "26.12.25",
+  "idea": "아이패드 기획 스케치",
   "images": [
     {
       "src": "assets/images/ref017-my-only-queen-composition.jpeg",
-      "caption": "구도 스케치 · 2026.12.25",
+      "caption": "초기 구도 기획 스케치",
       "alt": "커플 배경화면 구도 스케치"
     }
   ],
   "cover": "assets/images/ref017-my-only-queen-composition.jpeg",
   "promptPrivate": true,
-  "promptNote": "비공개 프롬프트 · Ver.1.0 · 2026.12.25. 구도 이미지만 공개합니다.",
+  "promptNote": "프롬프트 비공개자료",
+  "privateLabel": "프롬프트 비공개자료",
   "blocks": []
 });
