@@ -8,7 +8,7 @@ const action = (text,fn,cls="button") => {const b=node("button",cls,text);b.type
 const image = (src,alt="",cls="") => {const n=node("img",cls); n.src=src;n.alt=alt;n.loading="lazy";return n;};
 const find = id => JOURNAL_RECORDS.find(r=>r.id===id);
 const characters = [
- {id:"sehyeon",number:"SC-001",name:"윤세현",cardCaption:"사장컴퍼니 특수사업부 4기",image:"assets/images/characters/sc-001.jpeg",profile:[["나이","20대 후반"],["신장","194cm"],["소속","사장 컴퍼니"],["사원번호","SC-04-012"]],idCard:"assets/images/characters/sc-001-id.webp",sheets:[["일반 레퍼런스 시트","assets/images/characters/sc-001-sheet.webp"],["SD 레퍼런스 시트","assets/images/characters/sc-001-sd.webp"]],summary:"사장 컴퍼니 특수사업부 4기.\n흑색 허리까지 내려오는 머리카락을 로우형 포니테일로 묶고, 벽안과 훤칠한 키를 가진 사내.\n\n서늘서늘한 표정의 소유자. 매사 나른한 미소를 짓는다. 상대를 늘 존중하는 존댓말 캐릭터. 화를 잘 내지 못하지만, 화를 낼 땐 침착하게 조곤조곤 말하는 편이다. 팬서비스에는 익숙하게 대처한다.\n일이 없으면 보통 조용한 곳에 쉬고 있으나, 요즘은 같이 다니는 이의 곁에 있다고.\n\n좋아하는 것은 배구, 운동, 독서.\n싫어하는 것은 카메라.",past:"전직 배구선수. 포지션은 OH. 왼손 공격수.\n실업팀 배구선수인 부모의 뒤를 따라 배구를 시작하였으며, 국제 대회에 입상 경력이 있다. 파파라치를 피하다 왼팔을 다쳐 은퇴한 이력이 있다.\n이후 기나긴 재활 치료 후 퇴원. 배구팀 코치직을 제안받았으나, 사생팬의 과도한 집착으로 관두게 된다."},
+ {id:"sehyeon",number:"SC-001",name:"윤세현",cardCaption:"사장컴퍼니 특수사업부 4기",image:"assets/images/characters/sc-001.jpeg",profile:[["나이","20대 후반"],["신장","194cm"],["소속","사장 컴퍼니"],["사원번호","SC-04-012"]],idCard:"assets/images/characters/sc-001-id.webp",sheets:[["일반 레퍼런스 시트","assets/images/characters/sc-001-sheet.webp"],["SD 레퍼런스 시트","assets/images/characters/sc-001-sd.webp"]],summary:"사장 컴퍼니 특수사업부 4기.\n흑색 허리까지 내려오는 머리카락을 로우형 포니테일로 묶고, 벽안과 훤칠한 키를 가진 사내.\n\n서늘서늘한 표정의 소유자. 매사 나른한 미소를 짓는다. 상대를 늘 존중하는 존댓말 캐릭터. 화를 잘 내지 못하지만, 화를 낼 땐 침착하게 조곤조곤 말하는 편이다. 팬서비스에는 익숙하게 대처한다.\n일이 없으면 보통 조용한 곳에 쉬고 있으나, 요즘은 같이 다니는 이의 곁에 있다고.\n\n좋아하는 것은 배구, 운동, 독서.\n싫어하는 것은 카메라.",pastLabel:"과거 기록 · 전직 배구선수 (OH, 왼손 공격수)",past:"전직 배구선수. 포지션은 OH. 왼손 공격수.\n실업팀 배구선수인 부모의 뒤를 따라 배구를 시작하였으며, 국제 대회에 입상 경력이 있다. 파파라치를 피하다 왼팔을 다쳐 은퇴한 이력이 있다.\n이후 기나긴 재활 치료 후 퇴원. 배구팀 코치직을 제안받았으나, 사생팬의 과도한 집착으로 관두게 된다."},
  {id:"sihyeon",number:"SC-003",name:"윤시현",image:"assets/images/characters/sc-003.png",profile:[["나이","20대 초반"],["신장","192cm"],["소속","■■대학교 배구부"]],summary:"■■대학교 배구부 소속 배구선수. 포지션은 OP. 오른손 공격수.\n\n윤세현의 남동생.\n어깨선까지 내려오는 레이어드 형태의 은발과 백안을 가진 사내. 대학교 배구부 배구선수이며, 포지션은 OP. 집안 분위기에 따라 배구를 시작하였지만, 본인은 취미로 남기려는 분위기다.",past:"누나인 지현과 달리 형의 부상 및 은퇴로 인해 배구선수라는 진로에 회의감을 느끼고 있다. 이로 인해 누나와 자주 갈등을 일으킨다."},
  {id:"siwoo",number:"SC-004",name:"시우",image:"assets/images/characters/sc-004.png",profile:[["나이","불명"],["성별","미상"],["신장","150cm"],["소속","미상"]],caption:"기억을 잇고 기록하는 연금술사."}
 ];
@@ -186,9 +186,9 @@ function showProfile(c){
  if(c.id==="sehyeon"&&c.idCard)a.append(action("신분증 보기",()=>showIdCard(c),"button secondary"));
  info.append(a);append(top,image(c.image,c.name+" 대표 이미지"),info);append(body,top,manual);
  if(c.summary) append(body,node("h3","","소개글"),node("p","profile-text",c.summary));
- if(c.past) append(body,node("h3","","과거 기록"),node("p","profile-text",c.past));
- if(c.sheets){body.append(node("h3","","외형 레퍼런스 시트"));const links=node("div","sheet-links");c.sheets.forEach(([title,src])=>{const a=link(title,src);a.target="_blank";a.rel="noopener";links.append(a);});body.append(links);}
- promptActions(rec,body);show(c.name,body);
+ if(c.past){const history=node("details","prompt-block profile-history");append(history,node("summary","",c.pastLabel||"과거 기록"),node("p","profile-text",c.past));body.append(history);}
+ if(c.sheets?.length){const sheets=node("div","model-sheet-links");sheets.append(action("외형 레퍼런스 시트 바로가기",()=>showModelSheets(c,()=>showProfile(c)),"button secondary model-sheet-button"));body.append(sheets);}
+ show(c.name,body);
 }
 function referenceExamples(items){
  const area=node("div","reference-examples"),stage=node("div","detail-images reference-example-stage");
@@ -254,12 +254,12 @@ function showReference(r){
 }
 function showGift(g){const body=node("div","detail-content");body.append(node("p","note","From. "+g.creator+" · "+g.date));const pics=node("div","detail-images");g.images.forEach(i=>pics.append(imageFigure(i.image,i.alt,i.alt)));body.append(pics);show("받은 선물",body);}
 function tile(src,alt,title,sub,fn){const b=action("",fn,"tile");append(b,image(src,alt),node("span","",title),sub?node("small","",sub):null);return b;}
-function showModelSheets(m){
+function showModelSheets(m,back){
  const body=node("div","detail-content model-sheet-viewer"),stage=node("div","detail-images model-sheet-stage"),controls=node("div","model-sheet-controls"),status=node("p","model-sheet-status");
  status.setAttribute("aria-live","polite");let index=0,start=null;
  function display(n){index=(n+m.sheets.length)%m.sheets.length;const [title,src]=m.sheets[index];status.textContent=title+" · "+(index+1)+" / "+m.sheets.length;stage.replaceChildren(imageFigure(src,m.name+" "+title,title));}
  const prev=action("‹ 이전",()=>display(index-1),"button secondary"),next=action("다음 ›",()=>display(index+1),"button secondary");
- append(controls,prev,status,next);append(body,stage,m.sheets.length>1?controls:null);
+ append(controls,prev,status,next);append(body,back?action("‹ 프로필 돌아가기",back,"button secondary"):null,stage,m.sheets.length>1?controls:null);
  stage.addEventListener("touchstart",e=>{const t=e.touches?.[0];start=t?{x:t.clientX,y:t.clientY}:null;},{passive:true});
  stage.addEventListener("touchend",e=>{const t=e.changedTouches?.[0];if(start&&t){const dx=t.clientX-start.x,dy=t.clientY-start.y;if(Math.abs(dx)>48&&Math.abs(dx)>Math.abs(dy)*1.3)display(index+(dx<0?1:-1));}start=null;},{passive:true});
  stage.addEventListener("touchcancel",()=>{start=null;},{passive:true});
