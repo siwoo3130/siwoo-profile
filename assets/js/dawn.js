@@ -59,6 +59,12 @@ const models = [
         "assets/images/characters/model-atoka-derin-sheet.webp"
       ]
     ]
+  },
+  {
+    "id": "phoebe",
+    "name": "피비",
+    "image": "assets/images/characters/model-phoebe.png",
+    "prompt": "1girl, solo, adult woman, androgynous beauty, tall, long legs, slender build, pale porcelain skin, sharp delicate jawline, soft muted rose lips,\n(one short perfectly straight smooth black horn on right side of forehead, like a small sharp cone, horn length one third of her head height, tip level with the top of her head:1.6), (exactly two thin silver bands near the base of the horn:1.4),\n(one tiny broken black horn stump on left forehead, snapped off near the base, flat top, barely rising above her bangs:1.5),\n(small patches of iridescent pastel blue and pink scales below broken horn and beside outer corner of left eye:1.2),\n(vivid rose pink eyes:1.4), (solid black four-pointed star-shaped pupils:1.5), long eyelashes, winged eyeliner, straight dark eyebrows,\n(chin-length straight dark navy-indigo bob:1.4), blunt wispy bangs, hair tucked behind left ear,\n(three small silver ring piercings on outer ear rim, one long straight silver bar earring on earlobe:1.3)\n\nblack single-button tailored suit jacket, white collared dress shirt, black necktie, silver tie clip, black tailored trousers, black leather dress shoes, black fingerless gloves, black nail polish,\n(long black coat draped over shoulders like a cape, wide open to show lining:1.4), (deep magenta plum satin lining with crisp metallic silver floral damask pattern:1.5)"
   }
 ];
 // SC-002 윤지현 및 시로는 보류. 기존 원문 레퍼런스 데이터 수정 없음.
