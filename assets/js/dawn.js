@@ -65,6 +65,84 @@ const models = [
     "name": "피비",
     "image": "assets/images/characters/model-phoebe.png",
     "prompt": "1girl, solo, adult woman, androgynous beauty, tall, long legs, slender build, pale porcelain skin, sharp delicate jawline, soft muted rose lips,\n(one short perfectly straight smooth black horn on right side of forehead, like a small sharp cone, horn length one third of her head height, tip level with the top of her head:1.6), (exactly two thin silver bands near the base of the horn:1.4),\n(one tiny broken black horn stump on left forehead, snapped off near the base, flat top, barely rising above her bangs:1.5),\n(small patches of iridescent pastel blue and pink scales below broken horn and beside outer corner of left eye:1.2),\n(vivid rose pink eyes:1.4), (solid black four-pointed star-shaped pupils:1.5), long eyelashes, winged eyeliner, straight dark eyebrows,\n(chin-length straight dark navy-indigo bob:1.4), blunt wispy bangs, hair tucked behind left ear,\n(three small silver ring piercings on outer ear rim, one long straight silver bar earring on earlobe:1.3)\n\nblack single-button tailored suit jacket, white collared dress shirt, black necktie, silver tie clip, black tailored trousers, black leather dress shoes, black fingerless gloves, black nail polish,\n(long black coat draped over shoulders like a cape, wide open to show lining:1.4), (deep magenta plum satin lining with crisp metallic silver floral damask pattern:1.5)"
+  },
+  {
+    "id": "dongbaek",
+    "name": "동백",
+    "image": "assets/images/characters/model-dongbaek.webp",
+    "prompt": "1 beautiful woman, solo, exquisite feminine beauty, flawless porcelain-white translucent skin, small delicate face with a slim V-shaped jawline, petite refined nose with a high elegant bridge, soft natural lips, large deep almond-shaped eyes with slightly elongated outer corners, deep black irises, long delicate eyelashes, clear and captivating gaze, pure, graceful, elegant and mysterious aura. Extremely long, straight pastel pink hair flowing gracefully below the waist, soft pale pink hue, subtle silky shine, delicate fine strands, naturally flowing and gently floating hair, light and airy see-through bangs softly covering the forehead, long face-framing side locks gently framing both sides of the face. Exquisite and delicate facial features, slender feminine facial proportions, harmonious facial symmetry, soft natural facial shading, beautifully detailed almond-shaped eyes, intricately rendered eyelashes, highly detailed individual hair strands, soft and refined facial contours, ethereal feminine elegance, delicate and dreamy beauty."
+  },
+  {
+    "id": "byeoldal",
+    "name": "별달",
+    "image": "assets/images/characters/model-byeoldal.webp",
+    "prompt": "1girl, silver-white hair with soft, voluminous waves, slightly tousled and naturally curved ends, long layered bangs framing the face, large round bright yellow-green eyes with a clear and gentle gaze, fair skin, a small rounded face, soft and delicate facial features, a subtle warm smile, faint rosy cheeks, a gentle, innocent, cheerful, and cozy atmosphere, overall cute and soft appearance, a delicate star and crescent moon hair accessory on the right side.\n\n[정장 의상]\nwhite collared blouse, black necktie, clean and neat black short blazer with subtle buckles, black single-layer flared mini skirt with soft gathers, mid-thigh length, not tight, black belt with delicate chain, crescent moon and star charms, white ankle socks, black formal loafers"
+  },
+  {
+    "id": "ibi",
+    "name": "이비",
+    "image": "assets/images/characters/model-ibi.webp",
+    "prompt": "masterpiece, best quality, ultra-detailed, high-end semi-realistic anime illustration, sophisticated character portrait, beautiful facial rendering, 1girl, solo, adult woman, vertical 9:16 composition,\n\n[Appearance]\n\n2.5::extremely long jet-black hair, waist-length hair, voluminous soft wavy hair, layered hairstyle, wispy full bangs, silky glossy black hair, delicate face-framing strands::,\n\n2::pale lavender-gray eyes, refined cat-like eyes, slightly half-lidded eyes, luminous jewel-like irises, long thick black eyelashes, delicate lower eyelashes, dark eyebrows::,\n\n2::porcelain-white skin, flawless fair complexion, luminous glossy skin, soft translucent skin shading::,\n\ndelicate feminine facial features, softly defined jawline, small elegant nose, glossy rose-pink lips, subtle rosy blush, slender feminine waist, graceful collarbones, naturally feminine body proportions,\n\n[Outfit & Accessories]\n\n2::luxurious black military dress uniform jacket, intricate silver embroidery, silver braided aiguillettes, silver shoulder epaulettes, metallic silver buttons, silver military insignia, elegant silver piping::,\n\nunbuttoned military jacket, asymmetrically draped jacket, one exposed shoulder, relaxed off-shoulder styling,\n\n1.8::white fitted spaghetti-strap crop top, smooth slightly glossy fabric, subtle natural fabric folds, slightly exposed midriff::,\n\n[Pose & Expression]\n\nfront-facing composition, looking directly at viewer, waist-up portrait, slightly tilted head, relaxed shoulders, calm and alluring expression, soft half-lidded gaze, slightly parted lips, effortless elegance,\n\n[Background & Lighting]\n\nmuted olive-green military interior, simple industrial wall panels, warm directional sunlight, diagonal sunlight across the background, natural cast shadows, cinematic lighting, delicate facial highlights, glossy hair reflections, soft ambient shadows,\n\n[Art Style]\n\n2::high-end semi-realistic anime art, refined digital painting, delicate anime facial anatomy, exceptionally detailed eyes, realistic hair rendering, smooth gradient shading, luminous skin highlights, sophisticated color palette::,\n\nluxurious editorial portrait, sharp facial details, dimensional lighting, polished illustration, elegant and mysterious atmosphere, ultra-high resolution"
+  },
+  {
+    "id": "onda",
+    "name": "온다",
+    "image": "assets/images/characters/model-onda.webp",
+    "prompt": "1girl, solo, (adult woman:1.2), androgynous, very long black hair, loose wet-looking hair strands, messy hair falling over shoulders, hair between eyes, forehead showing, dark blue eyes, half-lidded eyes, sharp eyes, thick eyelashes, brown eyeshadow, pale skin, thin eyebrows, (feminine face:1.1), slim jawline, (healthy female body:1.1), soft body lines, graceful, slender fingers.\n\n[표정]\nclosed mouth, (faint smile:1.1), calm polite expression"
+  },
+  {
+    "id": "lee-gangdol",
+    "name": "이강돌",
+    "image": "assets/images/characters/model-lee-gangdol.webp",
+    "prompt": "1man, 194cm, 20-year-old Korean boy,late 20s, athletic muscular build, (broad shoulders:1.2), thick neck, mature handsome masculine face, (strong defined jawline:1.2), angular jaw, straight thick eyebrows, high nose bridge, very short curly hair, up bangs, platinum blonde hair, (two tiny cute horns:1.4), (short stubby rounded white horns:1.3), small nubs peeking through hair, (heterochromia:1.3), (green left eye, blue right eye:1.2), (detailed eyes:1.2), natural lips, bright smile, one tiny mole under lower lip, even skin tone, relaxed-fit trousers, high contrast, masterpiece, best quality, absurdres, depth of field"
+  },
+  {
+    "id": "shinwol",
+    "name": "신월",
+    "image": "assets/images/characters/model-shinwol.webp",
+    "prompt": "masterpiece, best quality, polished modern anime illustration, breathtakingly beautiful woman, captivating beauty, aristocratic refined facial features, arrogant and haughty expression, faintly raised lips, sharp upturned eyes, pale silver-gray eyes, piercing disdainful gaze, long voluminous wavy deep navy-blue hair with striking golden-yellow highlights and streaks, wearing a tailored black formal business suit, crisp white dress shirt, single silver crescent moon drop earring on her right ear, clearly visible earring, exquisite rendering, intricate hair strands"
+  },
+  {
+    "id": "shasha",
+    "name": "샤샤",
+    "image": "assets/images/characters/model-shasha.webp",
+    "prompt": "adult, male wild cat beastfolk, solo. His only ears are two very tall, wide, rounded animal ears on top of his head, tawny in front, with black backs marked by a single white patch. A long tawny tail with black spots and rings. blonde short hair, Choppy hair, curtained hair, pale gray droopy eyes, no human ears",
+    "sheets": [
+      [
+        "전신 턴어라운드",
+        "assets/images/characters/model-shasha-sheet.png"
+      ]
+    ]
+  },
+  {
+    "id": "euak",
+    "name": "으악",
+    "image": "assets/images/characters/model-euak.webp",
+    "prompt": "soft red hair, forehead horn, one horn, soft red horn, solid black eyes, (solid black sclera:1.5), (completely black eyes:1.5), tsurime, wild untamed hair, short hair, (black mouth:1.5), (no teeth:1.5), wide smile, open mouth,\n\nblack asymmetrical tailored blazer, sharp wide lapels, long uneven blazer hem, slightly oversized black suit jacket, The button is undone white dress shirt, A disheveled black tie, unbuttoned collar, high-waisted black dress trousers, asymmetrical layered side panels, silver buckle details, small crimson brooch, subtle red accents, elegant rebellious uniform, stylish disheveled formalwear, slim silhouette, black leather dress shoes"
+  },
+  {
+    "id": "seorin",
+    "name": "서린",
+    "image": "assets/images/characters/model-seorin.webp",
+    "prompt": "성숙한 여성, 갸름하고 부드러운 얼굴형, 살짝 뾰족한 턱, 다크 그레이 어깨까지 닿는 단발, 풍성한 웨이브 펌, 자연스럽게 헝클어진 머리, 눈가를 덮는 긴 앞머리, 얼굴을 감싸는 웨이브, 여러 방향으로 말린 머리, 길고 살짝 올라간 눈매, 채도 낮은 연보라색 나른하게 반쯤 감긴 눈, 길고 섬세한 속눈썹, 자연스럽고 완만한 눈썹, 작고 섬세한 코, 자연스러운 분홍빛 입술, 밝고 매끄러운 피부, 뺨과 코 주변의 은은한 홍조, 작고 심플한 은색 귀걸이, 나른하고 차분한 분위기, 세련되고 중성적인 이미지, 168cm의 키, 풍만하고 둥근 가슴, 도드라진 쇄골, 여성스러운 늘씬한 몸매"
+  },
+  {
+    "id": "seoyeon",
+    "name": "서연",
+    "image": "assets/images/characters/model-seoyeon.webp",
+    "prompt": "oversized black double-breasted coat, wide lapels, relaxed dropped shoulders, loose sleeves, mid-thigh length coat, worn open, naturally flowing coat, crisp white collared button-up shirt, black necktie, black pleated skirt, knee-length skirt, plain white knee-high socks, black polished leather loafers, slightly chunky soles, elegant neat corporate uniform, relaxed oversized silhouette, full-body view, all clothing details clearly visible\n\n1girl, solo, cute woman, waist-length straight black hair, middle part, curtained hair, forehead, large round gentle eyes, deep black eyes, soft droopy eyes, puppy-like eyes, innocent and sweet appearance, adorable facial features, small button nose, cute and charming appearance, petite height, small stature, semi-realistic anime art, delicate thin lineart, soft painterly rendering, muted low-saturation colors, realistic facial anatomy"
+  },
+  {
+    "id": "ireum",
+    "name": "이름",
+    "image": "assets/images/characters/model-ireum.webp",
+    "prompt": "1boy, handsome adult man, black hair, black eyes, half-up hairstyle, loose bangs, tired eyes, droopy eyelids, 1.5::round glasses::, (1.5::beauty mark below lower lip), semi-realistic anime art, delicate thin lineart, soft painterly rendering, muted low-saturation colors, realistic facial anatomy, broad shoulders, lean physique, lean muscle definition, narrow waist, Submissive,\n\n[의상]\nblack suit jacket, white long-sleeved collared dress shirt, black necktie, black long dress trousers, black formal shoes"
+  },
+  {
+    "id": "mijeong",
+    "name": "미정",
+    "image": "assets/images/characters/model-mijeong.webp",
+    "prompt": "1.9::masterpiece, best quality, highly detailed anime illustration, elegant mature anime art style, sophisticated character design, refined lineart, beautiful cel shading::,\n\n1.9::one main character, consistent character design, identical character appearance, adult character proportions, approximately 7.5 to 8 heads tall, naturally proportioned head size, tall and slender body, elongated limbs, long legs, well-defined body silhouette, anatomically balanced proportions::,\n\n2::1boy, 성인 남성::,\n\n1.8::풍성한 은백색 머리카락, 차가운 백금빛의 흰 머리, 층이 풍부한 레이어드 헤어, 머리 위쪽의 자연스러운 볼륨, 양옆으로 부드럽게 뻗치는 옆머리, 이마와 눈썹을 부분적으로 덮는 불규칙한 앞머리, 목과 어깨까지 내려오는 긴 뒷머리::,\n\n1.7::크고 둥근 회청색 눈동자, 선명한 청록색과 주황색의 눈동자 포인트, 섬세한 속눈썹, 차분하고 살짝 무표정한 눈매::,\n\n1.8::얼굴 왼쪽에 그려진 선명한 붉은색 문양, 이마 왼쪽에서 시작해 눈썹 위쪽을 세로로 가로지르는 짧은 붉은 점선, 왼쪽 눈 아래쪽에서 볼 중앙 방향으로 이어지는 붉은색 가로 점선, 볼 중앙 부근에 위치한 짧은 붉은 세로 점선, 얼굴 위에 직접 그려진 독특한 붉은색 점선 문양, 가늘고 선명한 붉은색 선, 문양의 위치와 방향 및 형태 고정::,\n\n1.9::머리 위에 솟아 있는 한 쌍의 검은색 뾰족한 악마형 뿔, 길고 매끄럽게 위쪽으로 휘어진 뿔, 뿔 끝부분에 은은하게 반짝이는 무지개빛 광택, 뿔의 고정된 위치와 형태 유지::,\n\n1.9::몸 뒤쪽에서 이어지는 하나의 길고 유연한 문어 촉수 꼬리, 전체적으로 짙은 차콜 블랙과 검은색, 촉수 안쪽은 선명한 청록색, 촉수 안쪽을 따라 규칙적으로 배열된 둥근 빨판, 빨판의 은색 테두리와 청록색 중심부, 끝부분이 안쪽으로 둥글게 말리는 형태, 매끄럽고 광택이 있는 촉수 표면::,\n\n1.9::캐릭터의 오른쪽 옆에 항상 함께 등장하는 작은 미니 해양 생물 캐릭터, 본체와 구별되는 독립적인 작은 마스코트, 둥글고 커다란 아이보리색 구형 머리, 작은 청록색 눈, 머리 아래에 달린 작고 짧은 청록색 문어 형태의 몸체, 짧은 촉수 형태의 팔다리, 귀엽고 단순한 실루엣, 본체와 별개의 캐릭터로 유지::,\n\n1.7::메인 캐릭터는 성숙하고 우아한 애니메이션 비율, 현실적인 성인 체형 구조, 길고 가느다란 다리, 길게 뻗은 팔, 자연스럽게 균형 잡힌 머리와 신체 비율, 세련된 애니메이션 캐릭터 일러스트 스타일::,\n\n1.6::작은 해양 마스코트만 귀여운 치비 비율, 커다랗고 둥근 머리, 아주 작은 몸체, 짧고 작은 촉수 형태의 팔다리, 메인 캐릭터와 명확하게 구분되는 독립적인 외형::,\n\n1.8::일관된 딥 에메랄드 그린, 다크 틸, 차콜 블랙, 아이보리 및 앤티크 골드 색상 팔레트, 조화로운 색상 배색::,\n\n1.9::luxurious black tailored jacket, deep charcoal black color, elegantly fitted waistline, precise tailoring, asymmetrical diagonal front closure, overlapping diagonal double-breasted front panels, a few understated antique silver ornamental frog buttons, smooth premium formal suiting fabric with a subtle sheen::,\n\n1.6::one small antique silver brooch on the left chest, a single delicate silver chain attached to one side of the waist, one short silver tassel, minimal and refined metallic embellishments::,\n\n1.8::sharp tailored lapels, long-sleeved black jacket, subtle ivory white shirt cuffs peeking out from the sleeves, crisp white formal dress shirt, neatly knotted black necktie::,\n\n1.9::dark black tailored trousers, slim straight-leg silhouette, long clean trouser lines, sharply pressed center creases, polished black leather lace-up dress shoes with a subtle sheen::,\n\n1.7::minimalist luxury black formalwear, restrained antique silver accents, elegant sophisticated asymmetrical tailoring::"
   }
 ];
 // SC-002 윤지현 및 시로는 보류. 기존 원문 레퍼런스 데이터 수정 없음.
