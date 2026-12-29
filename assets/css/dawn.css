@@ -254,3 +254,9 @@ dialog::backdrop{background:#47496880;backdrop-filter:blur(7px)}
 .notice-compact .notice-summary{padding:10px 0;font-size:14px;min-height:44px}
 .notice-compact+.notice-compact{border-top:1px solid var(--border)}
 .notice-compact .notice-content{padding:12px 0 16px;font-size:13px}
+
+/* Home: engine buttons stay visible without opening a disclosure. */
+.sehyeon-home-copy{min-width:0}
+.sehyeon-home-copy .reference-engine-buttons{margin:0;gap:8px}
+.sehyeon-home-copy:has(.manual-copy:not([hidden])){flex:1 0 100%}
+.persona-quick-buttons:has(.sehyeon-home-copy .manual-copy:not([hidden])) .persona-quick-separator{display:none}

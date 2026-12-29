@@ -157,14 +157,17 @@ function copyFeedbackButton(text,title,onFail){
 function promptActions(record,parent){if(!record||record.promptPrivate||!record.blocks?.length)return;for(const block of record.blocks){const d=node("details","prompt-block");const sum=node("summary","",block.title);append(d,sum,block.note?node("p","note",block.note):null,node("pre","",block.text),copyFeedbackButton(block.text,block.title+" 복사"));parent.append(d);}}
 const allPrompt=record=>record?.blocks?.map(b=>b.text).join("\n\n")||"";
 // Shared chooser for Sehyeon's home shortcut and character profile.
-function sehyeonPromptChoices(record){
+function sehyeonPromptChoices(record,home=false){
  const row=node("div","reference-engine-buttons"),manual=node("div","manual-copy");
  manual.hidden=true;
  const ta=node("textarea");ta.readOnly=true;ta.rows=7;ta.setAttribute("aria-label","윤세현 프롬프트 직접 복사");
  append(manual,node("p","","자동 복사가 제한됩니다. 아래 프롬프트를 길게 눌러 전체 선택 후 복사해 주세요."),ta);
- for(const [title,text] of [["PixAI 버전 복사",allPrompt(record)],["GPT 버전 복사",record?.gptPrompt]]){
+ for(const [engine,text] of [["PixAI",allPrompt(record)],["GPT",record?.gptPrompt]]){
+  const title=home?"윤세현 · "+engine+" 버전":engine+" 버전 복사";
   if(!text)continue;
-  row.append(copyFeedbackButton(text,title,()=>{ta.value=text;ta.setAttribute("aria-label",title+" · 직접 복사");manual.hidden=false;}));
+  const button=copyFeedbackButton(text,title,()=>{ta.value=text;ta.setAttribute("aria-label",title+" · 직접 복사");manual.hidden=false;});
+  if(home)button.setAttribute("aria-label","윤세현 "+engine+" 버전 복사");
+  row.append(button);
  }
  // Do not display a stale manual fallback after another version is copied.
  row.addEventListener("click",()=>{manual.hidden=true;});
@@ -321,7 +324,7 @@ const orderModels=list=>[...list].sort((a,b)=>(a.id==="lee-doyeon"?0:1)-(b.id===
 function renderCharacters(type){const out=$("#character-list");out.replaceChildren();$("#model-persona-note").hidden=type!=="model";if(type==="model"){orderModels(models).forEach(m=>out.append(renderModel(m)));if(!models.length)out.append(node("p","empty","아직 등록된 캐릭터가 없습니다."));return;}characters.forEach(c=>{const card=node("article","glass character-card");const b=action("",()=>showProfile(c),"tile");b.append(image(c.image,c.name));const txt=node("div","card-text");append(txt,node("small","",c.number),node("h2","",c.name),c.cardCaption?node("p","",c.cardCaption):null);append(b,txt);card.append(b);out.append(card);});}
 function renderReferences(type){const out=$("#reference-list");out.classList.toggle("private-grid",type==="private");out.replaceChildren();references.filter(r=>type==="private"?r.promptPrivate:!r.promptPrivate).forEach(r=>{const card=node("article","glass reference-card");const b=action("",()=>showReference(r),"tile");b.append(image(r.cover||r.images?.[0]?.src,r.title));const txt=node("div","card-text");append(txt,node("small","",r.number),node("h2","",r.title),r.promptPrivate?node("p","",r.created?"작성일 "+r.created:"프롬프트 비공개"):null);if(!r.promptPrivate&&pendingRemakes.has(r.id))txt.append(node("p","remake-status","리메이크 예정"));b.append(txt);card.append(b);out.append(card);});if(!out.children.length)out.append(node("p","empty","등록된 레퍼런스가 없습니다."));}
 function renderGifts(){const out=$("#gift-list");gifts.forEach(g=>{const card=node("article","glass gift-card");const b=action("",()=>showGift(g),"tile");b.append(image(g.images[0].image,g.images[0].alt,"gift-cover"));const txt=node("div","card-text");append(txt,node("h2","","From. "+g.creator),node("p","",g.date+(g.images.length>1?" · "+g.images.length+"장":"")));b.append(txt);card.append(b);out.append(card);});}
-function renderHome(){const rc=$("#recent-refs"),gc=$("#recent-gifts"),nc=$("#recent-notices");references.slice(0,3).forEach(r=>rc.append(tile(r.cover||r.images[0].src,r.title,r.title,r.number,()=>showReference(r))));gifts.slice(0,3).forEach(g=>gc.append(tile(g.images[0].image,g.images[0].alt,g.creator,g.date,()=>showGift(g))));notices.slice(0,3).forEach(n=>nc.append(noticeDetails(n,true)));const sehyeon=find("sehyeon");$("#quick-copy-details").append(sehyeonPromptChoices(sehyeon));$("#quick-siwoo-copy-manual").value=allPrompt(find("siwoo"));$("#quick-siwoo-copy").onclick=e=>copyQuick("quick-siwoo-copy","siwoo",e);}
+function renderHome(){const rc=$("#recent-refs"),gc=$("#recent-gifts"),nc=$("#recent-notices");references.slice(0,3).forEach(r=>rc.append(tile(r.cover||r.images[0].src,r.title,r.title,r.number,()=>showReference(r))));gifts.slice(0,3).forEach(g=>gc.append(tile(g.images[0].image,g.images[0].alt,g.creator,g.date,()=>showGift(g))));notices.slice(0,3).forEach(n=>nc.append(noticeDetails(n,true)));const sehyeon=find("sehyeon");$("#quick-sehyeon-copy").append(sehyeonPromptChoices(sehyeon,true));$("#quick-siwoo-copy-manual").value=allPrompt(find("siwoo"));$("#quick-siwoo-copy").onclick=e=>copyQuick("quick-siwoo-copy","siwoo",e);}
 function noticeDetails(n,compact=false){const card=node("details",compact?"notice-accordion notice-compact":"glass notice notice-accordion");const summary=node("summary","notice-summary",n.title);append(card,summary,append(node("div","notice-content"),node("p","",n.text)));return card;}
 function renderNotices(){notices.forEach(n=>$("#notice-list").append(noticeDetails(n)));}
 function setupHeroCarousel(){
