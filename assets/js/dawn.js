@@ -161,6 +161,12 @@ const models = [
     "name": "문희운",
     "image": "assets/images/characters/model-moon-heeun.webp",
     "prompt": "[Character]\n1girl, solo, 23-year-old Korean woman, 172cm tall, slender feminine figure, C-cup breasts, slim waist, long legs, pale skin, cat-like face, almond-shaped eyes, slightly upturned eyes, vivid crimson red eyes, long eyelashes, straight nose, defined jawline, elegant lips, cool expression, (bob cut:1.4), straight hair, blunt bangs, (black hair:1.3), (white inner hair:1.2),\n\n[Accessories]\n(a single silver couple ring with a small lavender heart gem, worn only on her left ring finger:1.3), no additional rings,\n\n[Outfit]\n(oversized black men's-style suit jacket:1.5), relaxed boxy silhouette, slightly dropped shoulders, long loose sleeves, classic notched lapels, single-breasted design, unbuttoned jacket, matte black suiting fabric, (oversized white long-sleeve button-up dress shirt:1.5), classic pointed collar, loosely fitted shirt, (untucked white shirt:1.5), shirt hem hanging naturally over the trousers, subtle natural fabric wrinkles, (classic solid black necktie:1.5), long straight necktie, slightly relaxed tie knot, (low-rise black wide-leg tailored trousers:1.4), loose baggy silhouette, relaxed straight wide legs, slightly pooled trouser hems, (chunky black leather derby shoes:1.4), thick black lug soles, rounded square toes"
+  },
+  {
+    "id": "uren",
+    "name": "우렌",
+    "image": "assets/images/characters/model-uren.webp",
+    "prompt": "auburn hair, very long hair, waist-length hair, fully loose hair, completely untied hair, long flowing wavy hair, soft natural waves, loose cascading curls, voluminous flowing hair, hair falling freely over both shoulders, hair cascading down the back, naturally flowing hair strands, middle-parted hair, curtain bangs, long face-framing bangs, loose forehead strands, hair ribbon as decoration."
   }
 ];
 // SC-002 윤지현 및 시로는 보류. 기존 원문 레퍼런스 데이터 수정 없음.
@@ -393,7 +399,7 @@ function showModelSheets(m,back){
  display(0);show(m.name+" · 레퍼런스 시트",body);
 }
 // Model ID-photo framing: preserve original assets, crop only the card preview.
-const modelPhotoFrames={"phoebe":["320.000%","49.902%","2%"],"dongbaek":["330.323%","50.391%","2%"],"byeoldal":["320.000%","49.805%","2%"],"ibi":["181.867%","49.413%","2%"],"onda":["194.857%","50.147%","2%"],"lee-gangdol":["257.101%","50.169%","2%"],"shinwol":["330.667%","49.899%","-4%"],"shasha":["262.564%","49.805%","2%"],"euak":["246.389%","49.718%","2%"],"seorin":["284.444%","49.805%","2%"],"seoyeon":["315.077%","49.805%","2%"],"ireum":["325.079%","49.609%","2%"],"mijeong":["315.077%","48.145%","2%"]};
+const modelPhotoFrames={"phoebe":["320.000%","49.902%","2%"],"dongbaek":["330.323%","50.391%","2%"],"byeoldal":["320.000%","49.805%","2%"],"ibi":["181.867%","49.413%","2%"],"onda":["194.857%","50.147%","2%"],"lee-gangdol":["257.101%","50.169%","2%"],"shinwol":["330.667%","49.899%","-4%"],"shasha":["262.564%","49.805%","2%"],"euak":["246.389%","49.718%","2%"],"seorin":["284.444%","49.805%","2%"],"seoyeon":["315.077%","49.805%","2%"],"ireum":["325.079%","49.609%","2%"],"mijeong":["315.077%","48.145%","2%"],"uren":["149.153%","51.477%","0%"]};
 function renderModel(m){
  const card=node("article","glass character-card model-card");
  const photo=image(m.image,m.name+" 대표 이미지",m.portraitCrop?"model-portrait-crop":"");
