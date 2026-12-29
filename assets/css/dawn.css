@@ -260,3 +260,7 @@ dialog::backdrop{background:#47496880;backdrop-filter:blur(7px)}
 .sehyeon-home-copy .reference-engine-buttons{margin:0;gap:8px}
 .sehyeon-home-copy:has(.manual-copy:not([hidden])){flex:1 0 100%}
 .persona-quick-buttons:has(.sehyeon-home-copy .manual-copy:not([hidden])) .persona-quick-separator{display:none}
+
+/* Model cards: head-and-shoulders ID photo, responsive and non-destructive. */
+.model-id-photo{position:relative;width:100%;aspect-ratio:496/638;overflow:hidden;border-radius:6px;background:#fff}
+.model-card .model-id-photo img{position:absolute;left:50%;top:var(--photo-top,0%);width:var(--photo-width,100%);max-width:none;height:auto;aspect-ratio:auto;transform:translateX(calc(-1 * var(--photo-center,50%)));object-fit:contain;border-radius:0;background:#fff}

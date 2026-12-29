@@ -374,9 +374,19 @@ function showModelSheets(m,back){
  stage.addEventListener("touchcancel",()=>{start=null;},{passive:true});
  display(0);show(m.name+" · 레퍼런스 시트",body);
 }
+// Model ID-photo framing: preserve original assets, crop only the card preview.
+const modelPhotoFrames={"phoebe":["320.000%","49.902%","2%"],"dongbaek":["330.323%","50.391%","2%"],"byeoldal":["320.000%","49.805%","2%"],"ibi":["181.867%","49.413%","2%"],"onda":["194.857%","50.147%","2%"],"lee-gangdol":["257.101%","50.169%","2%"],"shinwol":["330.667%","49.899%","-4%"],"shasha":["262.564%","49.805%","2%"],"euak":["246.389%","49.718%","2%"],"seorin":["284.444%","49.805%","2%"],"seoyeon":["315.077%","49.805%","2%"],"ireum":["325.079%","49.609%","2%"],"mijeong":["315.077%","48.145%","2%"]};
 function renderModel(m){
  const card=node("article","glass character-card model-card");
- card.append(image(m.image,m.name+" 대표 이미지",m.portraitCrop?"model-portrait-crop":""));
+ const photo=image(m.image,m.name+" 대표 이미지",m.portraitCrop?"model-portrait-crop":"");
+ const frame=modelPhotoFrames[m.id];
+ if(frame){
+  const viewport=node("div","model-id-photo");
+  viewport.style.setProperty("--photo-width",frame[0]);
+  viewport.style.setProperty("--photo-center",frame[1]);
+  viewport.style.setProperty("--photo-top",frame[2]);
+  viewport.append(photo);card.append(viewport);
+ }else{card.append(photo);}
  const txt=node("div","card-text"),details=node("details","persona-copy-option model-copy-option");
  const summary=node("summary","button copy-button"),ripple=node("span","copy-ripple"),label=node("span","","레퍼런스 복사하기");
  ripple.setAttribute("aria-hidden","true");label.setAttribute("aria-live","polite");
