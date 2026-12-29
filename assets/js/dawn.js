@@ -149,6 +149,18 @@ const models = [
     "name": "우오왕",
     "image": "assets/images/characters/model-uowang.png",
     "prompt": "[CHARACTER] A handsome 25-year-old man, 182cm tall, with a slender, elongated physique. Clear, fair skin and a soft facial appearance. Slightly drooping eyes with deep dark gray irises. Dark black hair with a deep teal gradient at the ends. Medium-length hair slightly covering the nape. A natural side-parted hairstyle, with one side of the front hair casually swept back."
+  },
+  {
+    "id": "crt",
+    "name": "CRT",
+    "image": "assets/images/characters/model-crt.webp",
+    "prompt": "solo, 1man, adult male humanoid, 220cm tall,\n[Head]\n(object head:1.6),\n(proportionate CRT monitor head:1.4),\n(CRT monitor replacing entire human head:1.6),\n(featureless curved black glass screen:1.5),\nvintage silver-gray metallic casing,\npurple digital glitches, lavender static, scanlines,\nscratches, small cracks, ventilation slits,\ncontrol buttons, purple power button, barcode sticker,\nno human facial features, no hair, no human ears,\n[Body]\n(natural human neck:1.5),\nfair skin, prominent Adam's apple, thick neck,\nbroad shoulders, muscular V-shaped physique,\nthick muscular torso,\n(extremely large pectoral muscles:1.7),\n(full rounded masculine pectorals:1.6),\n(forward-projecting muscular chest:1.5),\nwide ribcage, defined pectoral separation,\n[Clothing]\n(naturally draped clothing:1.4),\n(non-clinging fabric:1.4),\ntailored black suit jacket, white dress shirt, black necktie,\n[Style]\nKorean webtoon manhwa style,\nsemi-realistic illustration, sharp lineart,\nhighly detailed, masterpiece, best quality"
+  },
+  {
+    "id": "moon-heeun",
+    "name": "문희운",
+    "image": "assets/images/characters/model-moon-heeun.webp",
+    "prompt": "[Character]\n1girl, solo, 23-year-old Korean woman, 172cm tall, slender feminine figure, C-cup breasts, slim waist, long legs, pale skin, cat-like face, almond-shaped eyes, slightly upturned eyes, vivid crimson red eyes, long eyelashes, straight nose, defined jawline, elegant lips, cool expression, (bob cut:1.4), straight hair, blunt bangs, (black hair:1.3), (white inner hair:1.2),\n\n[Accessories]\n(a single silver couple ring with a small lavender heart gem, worn only on her left ring finger:1.3), no additional rings,\n\n[Outfit]\n(oversized black men's-style suit jacket:1.5), relaxed boxy silhouette, slightly dropped shoulders, long loose sleeves, classic notched lapels, single-breasted design, unbuttoned jacket, matte black suiting fabric, (oversized white long-sleeve button-up dress shirt:1.5), classic pointed collar, loosely fitted shirt, (untucked white shirt:1.5), shirt hem hanging naturally over the trousers, subtle natural fabric wrinkles, (classic solid black necktie:1.5), long straight necktie, slightly relaxed tie knot, (low-rise black wide-leg tailored trousers:1.4), loose baggy silhouette, relaxed straight wide legs, slightly pooled trouser hems, (chunky black leather derby shoes:1.4), thick black lug soles, rounded square toes"
   }
 ];
 // SC-002 윤지현 및 시로는 보류. 기존 원문 레퍼런스 데이터 수정 없음.
