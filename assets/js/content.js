@@ -444,6 +444,18 @@ const CONTENT = {
       "alt": "NoA_SaCom@X에게 받은 꽃으로 장식된 새장 속 윤세현 SD 일러스트",
       "creator": "NoA_SaCom@X",
       "date": "2026.12.30"
+    },
+    {
+      "image": "assets/images/gifts/gift-036-01.png",
+      "alt": "_x_s_kixx_in@X에게 받은 빛나는 꽃과 나비 사이의 윤세현 정장 초상 일러스트 1",
+      "creator": "_x_s_kixx_in@X",
+      "date": "2026.12.29"
+    },
+    {
+      "image": "assets/images/gifts/gift-036-02.png",
+      "alt": "_x_s_kixx_in@X에게 받은 빛나는 꽃과 나비 사이의 윤세현 정장 초상 일러스트 2",
+      "creator": "_x_s_kixx_in@X",
+      "date": "2026.12.29"
     }
   ],
   // 04. 투고 리스트
