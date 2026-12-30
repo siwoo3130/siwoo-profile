@@ -264,3 +264,6 @@ dialog::backdrop{background:#47496880;backdrop-filter:blur(7px)}
 /* Model cards: head-and-shoulders ID photo, responsive and non-destructive. */
 .model-id-photo{position:relative;width:100%;aspect-ratio:496/638;overflow:hidden;border-radius:6px;background:#fff}
 .model-card .model-id-photo img{position:absolute;left:50%;top:var(--photo-top,0%);width:var(--photo-width,100%);max-width:none;height:auto;aspect-ratio:auto;transform:translateX(calc(-1 * var(--photo-center,50%)));object-fit:contain;border-radius:0;background:#fff}
+
+/* Gallery video plays only inside the original viewer. */
+#original-body .original-video{width:100%;max-height:80dvh;object-fit:contain;background:#000}

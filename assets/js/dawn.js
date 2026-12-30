@@ -290,14 +290,37 @@ dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close();});
 const originalViewer=$("#original-viewer");
 let originalTrigger;
 function showOriginal(src,alt){
+ $("#original-title").textContent="원본 보기";
  originalTrigger=document.activeElement;
  const img=image(src,alt,"original-image");img.loading="eager";
  $("#original-body").replaceChildren(img);
  originalViewer.showModal();originalViewer.scrollTop=0;$("#original-close").focus();
 }
 $("#original-close").onclick=()=>originalViewer.close();
-originalViewer.addEventListener("close",()=>{originalTrigger?.focus();});
+originalViewer.addEventListener("close",()=>{
+ const video=$("#original-body").querySelector("video");
+ if(video){video.pause();video.removeAttribute("src");video.load();$("#original-body").replaceChildren();}
+ originalTrigger?.focus();
+});
 originalViewer.addEventListener("click",e=>{if(e.target===originalViewer)originalViewer.close();});
+function showOriginalVideo(item){
+ $("#original-title").textContent="영상 재생";
+ originalTrigger=document.activeElement;
+ const video=node("video","original-image original-video");
+ video.controls=true;video.playsInline=true;video.preload="none";video.poster=item.image;
+ video.setAttribute("aria-label",item.alt);
+ $("#original-body").replaceChildren(video);
+ originalViewer.showModal();originalViewer.scrollTop=0;$("#original-close").focus();
+ video.src=item.video;
+ video.play().catch(()=>{/* Controls remain available if autoplay is blocked. */});
+}
+function giftVideoFigure(item){
+ const figure=node("figure");
+ function videoLink(text){const a=link(text,item.video);a.addEventListener("click",e=>{e.preventDefault();showOriginalVideo(item);});return a;}
+ const cover=videoLink("");cover.append(image(item.image,item.alt));
+ append(figure,cover,append(node("figcaption"),node("span","",item.alt),videoLink("크게 보기 · 영상 재생")));
+ return figure;
+}
 function originalLink(text,src,alt){
  const a=link(text,src);a.addEventListener("click",e=>{e.preventDefault();showOriginal(src,alt);});return a;
 }
@@ -385,7 +408,7 @@ function showReference(r){
  }
  show(r.title,body);
 }
-function showGift(g){const body=node("div","detail-content");body.append(node("p","note","From. "+g.creator+" · "+g.date));const pics=node("div","detail-images");g.images.forEach(i=>pics.append(imageFigure(i.image,i.alt,i.alt)));body.append(pics);show("받은 선물",body);}
+function showGift(g){const body=node("div","detail-content");body.append(node("p","note","From. "+g.creator+" · "+g.date));const pics=node("div","detail-images");g.images.forEach(i=>pics.append(i.video?giftVideoFigure(i):imageFigure(i.image,i.alt,i.alt)));body.append(pics);show("받은 선물",body);}
 function tile(src,alt,title,sub,fn){const b=action("",fn,"tile");append(b,image(src,alt),node("span","",title),sub?node("small","",sub):null);return b;}
 function showModelSheets(m,back){
  const body=node("div","detail-content model-sheet-viewer"),stage=node("div","detail-images model-sheet-stage"),controls=node("div","model-sheet-controls"),status=node("p","model-sheet-status");
@@ -435,7 +458,7 @@ function renderModel(m){
 const orderModels=list=>[...list].sort((a,b)=>(a.id==="lee-doyeon"?0:1)-(b.id==="lee-doyeon"?0:1)||a.name.localeCompare(b.name,"ko-KR")||a.id.localeCompare(b.id));
 function renderCharacters(type){const out=$("#character-list");out.replaceChildren();$("#model-persona-note").hidden=type!=="model";if(type==="model"){orderModels(models).forEach(m=>out.append(renderModel(m)));if(!models.length)out.append(node("p","empty","아직 등록된 캐릭터가 없습니다."));return;}characters.forEach(c=>{const card=node("article","glass character-card");const b=action("",()=>showProfile(c),"tile");b.append(image(c.image,c.name));const txt=node("div","card-text");append(txt,node("small","",c.number),node("h2","",c.name),c.cardCaption?node("p","",c.cardCaption):null);append(b,txt);card.append(b);out.append(card);});}
 function renderReferences(type){const out=$("#reference-list");out.classList.toggle("private-grid",type==="private");out.replaceChildren();references.filter(r=>type==="private"?r.promptPrivate:!r.promptPrivate).forEach(r=>{const card=node("article","glass reference-card");const b=action("",()=>showReference(r),"tile");b.append(image(r.cover||r.images?.[0]?.src,r.title));const txt=node("div","card-text");append(txt,node("small","",r.number),node("h2","",r.title),r.promptPrivate?node("p","",r.created?"작성일 "+r.created:"프롬프트 비공개"):null);if(!r.promptPrivate&&pendingRemakes.has(r.id))txt.append(node("p","remake-status","리메이크 예정"));b.append(txt);card.append(b);out.append(card);});if(!out.children.length)out.append(node("p","empty","등록된 레퍼런스가 없습니다."));}
-function renderGifts(){const out=$("#gift-list");gifts.forEach(g=>{const card=node("article","glass gift-card");const b=action("",()=>showGift(g),"tile");b.append(image(g.images[0].image,g.images[0].alt,"gift-cover"));const txt=node("div","card-text");append(txt,node("h2","","From. "+g.creator),node("p","",g.date+(g.images.length>1?" · "+g.images.length+"장":"")));b.append(txt);card.append(b);out.append(card);});}
+function renderGifts(){const out=$("#gift-list");gifts.forEach(g=>{const card=node("article","glass gift-card");const b=action("",()=>showGift(g),"tile");b.append(image(g.images[0].image,g.images[0].alt,"gift-cover"));const txt=node("div","card-text");append(txt,node("h2","","From. "+g.creator),node("p","",g.date+(g.images.some(i=>i.video)?" · 영상":"")+(g.images.length>1?" · "+g.images.length+(g.images.some(i=>i.video)?"개":"장"):"")));b.append(txt);card.append(b);out.append(card);});}
 function renderHome(){const rc=$("#recent-refs"),gc=$("#recent-gifts"),nc=$("#recent-notices");references.slice(0,3).forEach(r=>rc.append(tile(r.cover||r.images[0].src,r.title,r.title,r.number,()=>showReference(r))));gifts.slice(0,3).forEach(g=>gc.append(tile(g.images[0].image,g.images[0].alt,g.creator,g.date,()=>showGift(g))));notices.slice(0,3).forEach(n=>nc.append(noticeDetails(n,true)));const sehyeon=find("sehyeon");$("#quick-sehyeon-copy").append(sehyeonPromptChoices(sehyeon,true));$("#quick-siwoo-copy-manual").value=allPrompt(find("siwoo"));$("#quick-siwoo-copy").onclick=e=>copyQuick("quick-siwoo-copy","siwoo",e);}
 function noticeDetails(n,compact=false){const card=node("details",compact?"notice-accordion notice-compact":"glass notice notice-accordion");const summary=node("summary","notice-summary",n.title);append(card,summary,append(node("div","notice-content"),node("p","",n.text)));return card;}
 function renderNotices(){notices.forEach(n=>$("#notice-list").append(noticeDetails(n)));}
