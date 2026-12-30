@@ -474,6 +474,36 @@ const CONTENT = {
       "alt": "leed0yeon_arden@X에게 받은 장미 장식 배경의 검은 정장 차림 윤세현 초상 일러스트 2",
       "creator": "leed0yeon_arden@X",
       "date": "2026.12.28"
+    },
+    {
+      "image": "assets/images/gifts/gift-039-01.webp",
+      "alt": "ON_seo1@X에게 받은 윤세현과 이도연의 웨딩 일러스트 1",
+      "creator": "ON_seo1@X",
+      "date": "2026.12.27"
+    },
+    {
+      "image": "assets/images/gifts/gift-039-02.webp",
+      "alt": "ON_seo1@X에게 받은 윤세현과 이도연의 웨딩 일러스트 2",
+      "creator": "ON_seo1@X",
+      "date": "2026.12.27"
+    },
+    {
+      "image": "assets/images/gifts/gift-040-01.webp",
+      "alt": "inging_gye@X에게 받은 선글라스와 파란 막대사탕을 든 윤세현 일러스트 1",
+      "creator": "inging_gye@X",
+      "date": "2026.12.29"
+    },
+    {
+      "image": "assets/images/gifts/gift-040-02.webp",
+      "alt": "inging_gye@X에게 받은 선글라스와 파란 막대사탕을 든 윤세현 일러스트 2",
+      "creator": "inging_gye@X",
+      "date": "2026.12.29"
+    },
+    {
+      "image": "assets/images/gifts/gift-040-03.webp",
+      "alt": "inging_gye@X에게 받은 선글라스와 파란 막대사탕을 든 윤세현 일러스트 3",
+      "creator": "inging_gye@X",
+      "date": "2026.12.29"
     }
   ],
   // 04. 투고 리스트
