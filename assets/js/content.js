@@ -522,6 +522,24 @@ const CONTENT = {
       "alt": "mem3zi@X에게 받은 푸른 눈물에서 꽃이 피어나는 윤세현 일러스트",
       "creator": "mem3zi@X",
       "date": "2026.12.28"
+    },
+    {
+      "image": "assets/images/gifts/gift-044-01.webp",
+      "alt": "leed0yeon_arden@X에게 받은 카페에서 노트북과 음료를 함께하는 윤세현과 이도연 일러스트 1",
+      "creator": "leed0yeon_arden@X",
+      "date": "2026.12.28"
+    },
+    {
+      "image": "assets/images/gifts/gift-044-02.webp",
+      "alt": "leed0yeon_arden@X에게 받은 카페에서 노트북과 음료를 함께하는 윤세현과 이도연 일러스트 2",
+      "creator": "leed0yeon_arden@X",
+      "date": "2026.12.28"
+    },
+    {
+      "image": "assets/images/gifts/gift-044-03.webp",
+      "alt": "leed0yeon_arden@X에게 받은 카페에서 노트북과 음료를 함께하는 윤세현과 이도연 일러스트 3",
+      "creator": "leed0yeon_arden@X",
+      "date": "2026.12.28"
     }
   ],
   // 04. 투고 리스트
