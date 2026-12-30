@@ -456,6 +456,12 @@ const CONTENT = {
       "alt": "_x_s_kixx_in@X에게 받은 빛나는 꽃과 나비 사이의 윤세현 정장 초상 일러스트 2",
       "creator": "_x_s_kixx_in@X",
       "date": "2026.12.29"
+    },
+    {
+      "image": "assets/images/gifts/gift-037-01.webp",
+      "alt": "_x_s_kixx_in@X에게 받은 스파클러를 들고 마주 보는 윤세현과 이도연 일러스트",
+      "creator": "_x_s_kixx_in@X",
+      "date": "2026.12.30"
     }
   ],
   // 04. 투고 리스트
