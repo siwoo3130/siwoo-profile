@@ -510,6 +510,12 @@ const CONTENT = {
       "alt": "SC_02_025@X에게 받은 밤바다 위 천문실에 서 있는 윤세현 일러스트",
       "creator": "SC_02_025@X",
       "date": "2026.12.30"
+    },
+    {
+      "image": "assets/images/gifts/gift-042-01.webp",
+      "alt": "geom_bean@X의 당도 초과 — 이도연에게 딸기 케이크를 먹여 주는 윤세현 일러스트",
+      "creator": "geom_bean@X",
+      "date": "2026.12.29"
     }
   ],
   // 04. 투고 리스트
