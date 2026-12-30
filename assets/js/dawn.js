@@ -167,6 +167,12 @@ const models = [
     "name": "우렌",
     "image": "assets/images/characters/model-uren.webp",
     "prompt": "auburn hair, very long hair, waist-length hair, fully loose hair, completely untied hair, long flowing wavy hair, soft natural waves, loose cascading curls, voluminous flowing hair, hair falling freely over both shoulders, hair cascading down the back, naturally flowing hair strands, middle-parted hair, curtain bangs, long face-framing bangs, loose forehead strands, hair ribbon as decoration."
+  },
+  {
+    "id": "cell",
+    "name": "셀",
+    "image": "assets/images/characters/model-cell.webp",
+    "prompt": "1boy, mature male, adult man, sharp masculine facial features, defined jawline, black hair, deep side part, voluminous asymmetrical bangs swept to one side, long bangs partially covering one eye, stray hairs framing the face, messy layered hair, single side braid, one thick braid, braid draped over left shoulder, braid down to waist, vivid pink eyes, narrowed eyes, half-closed eyes, slightly upturned eyes, relaxed smirk, one-sided smirk, sly smile, mature demeanor, composed and aloof aura, calm effortless charisma, sophisticated adult charm\n\n[옷]\ntailored black suit, structured black two-button blazer with notched lapels, crisp white dress shirt, slim black silk necktie, matching black tailored trousers, black leather belt with silver buckle, polished black leather dress shoes"
   }
 ];
 // SC-002 윤지현 및 시로는 보류. 기존 원문 레퍼런스 데이터 수정 없음.
