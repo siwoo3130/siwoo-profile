@@ -504,6 +504,12 @@ const CONTENT = {
       "alt": "inging_gye@X에게 받은 선글라스와 파란 막대사탕을 든 윤세현 일러스트 3",
       "creator": "inging_gye@X",
       "date": "2026.12.29"
+    },
+    {
+      "image": "assets/images/gifts/gift-041-01.webp",
+      "alt": "SC_02_025@X에게 받은 밤바다 위 천문실에 서 있는 윤세현 일러스트",
+      "creator": "SC_02_025@X",
+      "date": "2026.12.30"
     }
   ],
   // 04. 투고 리스트
