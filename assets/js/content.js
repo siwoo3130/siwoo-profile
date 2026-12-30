@@ -462,6 +462,18 @@ const CONTENT = {
       "alt": "_x_s_kixx_in@X에게 받은 스파클러를 들고 마주 보는 윤세현과 이도연 일러스트",
       "creator": "_x_s_kixx_in@X",
       "date": "2026.12.30"
+    },
+    {
+      "image": "assets/images/gifts/gift-038-01.webp",
+      "alt": "leed0yeon_arden@X에게 받은 장미 장식 배경의 검은 정장 차림 윤세현 초상 일러스트 1",
+      "creator": "leed0yeon_arden@X",
+      "date": "2026.12.28"
+    },
+    {
+      "image": "assets/images/gifts/gift-038-02.webp",
+      "alt": "leed0yeon_arden@X에게 받은 장미 장식 배경의 검은 정장 차림 윤세현 초상 일러스트 2",
+      "creator": "leed0yeon_arden@X",
+      "date": "2026.12.28"
     }
   ],
   // 04. 투고 리스트
