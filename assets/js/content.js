@@ -516,6 +516,12 @@ const CONTENT = {
       "alt": "geom_bean@X의 당도 초과 — 이도연에게 딸기 케이크를 먹여 주는 윤세현 일러스트",
       "creator": "geom_bean@X",
       "date": "2026.12.29"
+    },
+    {
+      "image": "assets/images/gifts/gift-043-01.jpeg",
+      "alt": "mem3zi@X에게 받은 푸른 눈물에서 꽃이 피어나는 윤세현 일러스트",
+      "creator": "mem3zi@X",
+      "date": "2026.12.28"
     }
   ],
   // 04. 투고 리스트
