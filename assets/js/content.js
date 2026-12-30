@@ -438,6 +438,12 @@ const CONTENT = {
       "alt": "dammoire_04@X에게 받은 눈 덮인 대나무숲에서 흰 강아지들과 함께하는 윤세현 일러스트 2",
       "creator": "dammoire_04@X",
       "date": "2026.12.28"
+    },
+    {
+      "image": "assets/images/gifts/gift-035-01.webp",
+      "alt": "NoA_SaCom@X에게 받은 꽃으로 장식된 새장 속 윤세현 SD 일러스트",
+      "creator": "NoA_SaCom@X",
+      "date": "2026.12.30"
     }
   ],
   // 04. 투고 리스트
