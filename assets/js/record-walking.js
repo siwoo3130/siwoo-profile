@@ -7,12 +7,12 @@ JOURNAL_RECORDS.push({
   "idea": "사장컴퍼니 버전.\n“우린 그 길을 걸어갑니다.”",
   "images": [
     {
-      "src": "assets/images/ref011-walking-sehyeon.webp",
+      "src": "assets/images/ref011-walking-sehyeon-v2.webp",
       "caption": "GPT 환경 | 모델 윤세현",
       "alt": "Walking — 윤세현"
     }
   ],
-  "cover": "assets/images/ref011-walking-sehyeon.webp",
+  "cover": "assets/images/ref011-walking-sehyeon-v2.webp",
   "promptPrivate": false,
   "hideEngineLabel": true,
   "blocks": [
