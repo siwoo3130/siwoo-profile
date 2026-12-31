@@ -210,6 +210,13 @@ const models = [
     "owner": "dbgus0716@X",
     "image": "assets/images/characters/model-mukrin.webp",
     "prompt": "1man, solo, adult male, late twenties to early thirties, tall, handsome mature man, masculine elegance, refined appearance, naturally fair healthy skin, defined masculine facial structure, sharp jawline, straight prominent nose bridge, 1.2::long narrow eyes, sharply defined eyes, slightly upturned outer corners::, 1.3::deep amber golden irises, calm penetrating gaze, naturally round human pupils::, nonchalant expression, composed aloof demeanor, quiet confidence, 1.3::deep ink-black hair, waist-length long hair, silky straight hair, glossy smooth texture, high ponytail, long flowing ponytail, simple black hair tie::, neatly arranged crown, soft natural bangs slightly covering eyebrows, long face-framing strands on both sides, 1.2::broad shoulders, large skeletal frame, tall athletic physique, moderately defined muscles, naturally muscular male model build::, large hands, long slender fingers, prominent knuckles, subtle visible veins, elegant masculine hands, realistic anatomy, natural proportions, intricate facial details"
+  },
+  {
+    "id": "ato",
+    "name": "아토",
+    "owner": "Atoka_Lie@X",
+    "image": "assets/images/characters/model-ato.webp",
+    "prompt": "1boy, exceptionally beautiful young man, delicate and fragile-looking masculine appearance, ethereal beauty, soft and gentle facial features, pale porcelain skin, slender physique, delicate body frame, narrow shoulders, elegant slender neck, light pale platinum blonde hair, extremely long silky platinum blonde hair reaching below the waist, soft flowing hair, naturally loose layered hairstyle, loosely tied low ponytail at the nape of the neck, low-tied long hair, long delicate side locks cascading over his shoulders, wispy face-framing strands, soft airy bangs, pale sky-blue eyes, clear translucent light blue iris, gentle drooping eyes, delicate eyelashes, one eye completely covered with clean white medical bandages, neatly wrapped bandage covering one eye, slightly messy loose hair strands, faintly melancholic expression, fragile and innocent appearance, quiet mysterious aura, graceful and elegant atmosphere"
   }
 ];
 // SC-002 윤지현 및 시로는 보류. 기존 원문 레퍼런스 데이터 수정 없음.
