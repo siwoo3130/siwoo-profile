@@ -196,6 +196,13 @@ const models = [
     "owner": "",
     "image": "assets/images/characters/model-cell.webp",
     "prompt": "1boy, mature male, adult man, sharp masculine facial features, defined jawline, black hair, deep side part, voluminous asymmetrical bangs swept to one side, long bangs partially covering one eye, stray hairs framing the face, messy layered hair, single side braid, one thick braid, braid draped over left shoulder, braid down to waist, vivid pink eyes, narrowed eyes, half-closed eyes, slightly upturned eyes, relaxed smirk, one-sided smirk, sly smile, mature demeanor, composed and aloof aura, calm effortless charisma, sophisticated adult charm\n\n[옷]\ntailored black suit, structured black two-button blazer with notched lapels, crisp white dress shirt, slim black silk necktie, matching black tailored trousers, black leather belt with silver buckle, polished black leather dress shoes"
+  },
+  {
+    "id": "illi",
+    "name": "일리",
+    "owner": "SC_03_003@X",
+    "image": "assets/images/characters/model-illi.webp",
+    "prompt": "1girl, solo, 성인 여성, (매우 창백한 우유빛 파스텔 하늘색 머리:1.4), 길고 풍성한 웨이브 머리, 가르마, 앞머리 없음, 회색 아몬드형 눈, 긴 속눈썹, 흰 피부, 홍조 띤 볼, 섬세한 타원형 얼굴, 작은 코, 윤기 나는 빨간 입술, 슬렌더한 체형"
   }
 ];
 // SC-002 윤지현 및 시로는 보류. 기존 원문 레퍼런스 데이터 수정 없음.
