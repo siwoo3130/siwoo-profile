@@ -553,6 +553,12 @@ const CONTENT = {
       "alt": "Seol_On_Meow@X에게 받은 푸른 한복 차림으로 복주머니를 건네는 새해 선물 일러스트",
       "creator": "Seol_On_Meow@X",
       "date": "2026.12.31"
+    },
+    {
+      "image": "assets/images/gifts/gift-047-01.webp",
+      "alt": "SC_02_009@X에게 받은 2027년의 문을 열고 손을 내미는 윤세현 새해 일러스트",
+      "creator": "SC_02_009@X",
+      "date": "2026.12.31"
     }
   ],
   // 04. 투고 리스트
