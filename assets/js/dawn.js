@@ -16,7 +16,7 @@ const models = [
   {
     "id": "lee-doyeon",
     "name": "이도연",
-    "owner": "",
+    "owner": "leed0yeon_arden@X",
     "image": "assets/images/characters/model-lee-doyeon.webp",
     "prompt": "A breathtakingly beautiful young woman, extremely long white hair tied into a high ponytail with a luxurious black silk ribbon hair tie, long flowing ponytail cascading down her back, abundant soft bangs partially covering her forehead, vivid clear blue eyes, delicate pure-white eyelashes, porcelain-white skin with a subtle rosy undertone, an almost translucent complexion, graceful and delicate body lines, an ethereal and elegant appearance, soft feminine features, naturally proportioned figure, refined and graceful posture, small height,\n\nHAIRSTYLE DETAILS:\nhigh ponytail, black silk ribbon hair accessory, beautifully tied black ribbon bow, long white ponytail flowing naturally behind her, soft loose strands framing her face,\n\nCOLOR PALETTE:\ncool color palette, predominantly cool-toned coloring, icy blue undertones, soft cyan highlights, pale blue and silver color grading, cool-toned skin shading, subtle bluish shadows, cool white highlights, desaturated cool tones, blue-tinted ambient lighting, soft aqua reflections on skin and clothing, harmonious blue color palette, crisp and refreshing atmosphere, avoid warm tones, no orange or yellow color cast)"
   },
@@ -75,7 +75,7 @@ const models = [
   {
     "id": "dongbaek",
     "name": "동백",
-    "owner": "",
+    "owner": "_dayyyy__@X",
     "image": "assets/images/characters/model-dongbaek.webp",
     "prompt": "1 beautiful woman, solo, exquisite feminine beauty, flawless porcelain-white translucent skin, small delicate face with a slim V-shaped jawline, petite refined nose with a high elegant bridge, soft natural lips, large deep almond-shaped eyes with slightly elongated outer corners, deep black irises, long delicate eyelashes, clear and captivating gaze, pure, graceful, elegant and mysterious aura. Extremely long, straight pastel pink hair flowing gracefully below the waist, soft pale pink hue, subtle silky shine, delicate fine strands, naturally flowing and gently floating hair, light and airy see-through bangs softly covering the forehead, long face-framing side locks gently framing both sides of the face. Exquisite and delicate facial features, slender feminine facial proportions, harmonious facial symmetry, soft natural facial shading, beautifully detailed almond-shaped eyes, intricately rendered eyelashes, highly detailed individual hair strands, soft and refined facial contours, ethereal feminine elegance, delicate and dreamy beauty."
   },
@@ -172,14 +172,14 @@ const models = [
   {
     "id": "crt",
     "name": "CRT",
-    "owner": "",
+    "owner": "SC_03_005@X",
     "image": "assets/images/characters/model-crt.webp",
     "prompt": "solo, 1man, adult male humanoid, 220cm tall,\n[Head]\n(object head:1.6),\n(proportionate CRT monitor head:1.4),\n(CRT monitor replacing entire human head:1.6),\n(featureless curved black glass screen:1.5),\nvintage silver-gray metallic casing,\npurple digital glitches, lavender static, scanlines,\nscratches, small cracks, ventilation slits,\ncontrol buttons, purple power button, barcode sticker,\nno human facial features, no hair, no human ears,\n[Body]\n(natural human neck:1.5),\nfair skin, prominent Adam's apple, thick neck,\nbroad shoulders, muscular V-shaped physique,\nthick muscular torso,\n(extremely large pectoral muscles:1.7),\n(full rounded masculine pectorals:1.6),\n(forward-projecting muscular chest:1.5),\nwide ribcage, defined pectoral separation,\n[Clothing]\n(naturally draped clothing:1.4),\n(non-clinging fabric:1.4),\ntailored black suit jacket, white dress shirt, black necktie,\n[Style]\nKorean webtoon manhwa style,\nsemi-realistic illustration, sharp lineart,\nhighly detailed, masterpiece, best quality"
   },
   {
     "id": "moon-heeun",
     "name": "문희운",
-    "owner": "",
+    "owner": "inging_gye@X",
     "image": "assets/images/characters/model-moon-heeun.webp",
     "prompt": "[Character]\n1girl, solo, 23-year-old Korean woman, 172cm tall, slender feminine figure, C-cup breasts, slim waist, long legs, pale skin, cat-like face, almond-shaped eyes, slightly upturned eyes, vivid crimson red eyes, long eyelashes, straight nose, defined jawline, elegant lips, cool expression, (bob cut:1.4), straight hair, blunt bangs, (black hair:1.3), (white inner hair:1.2),\n\n[Accessories]\n(a single silver couple ring with a small lavender heart gem, worn only on her left ring finger:1.3), no additional rings,\n\n[Outfit]\n(oversized black men's-style suit jacket:1.5), relaxed boxy silhouette, slightly dropped shoulders, long loose sleeves, classic notched lapels, single-breasted design, unbuttoned jacket, matte black suiting fabric, (oversized white long-sleeve button-up dress shirt:1.5), classic pointed collar, loosely fitted shirt, (untucked white shirt:1.5), shirt hem hanging naturally over the trousers, subtle natural fabric wrinkles, (classic solid black necktie:1.5), long straight necktie, slightly relaxed tie knot, (low-rise black wide-leg tailored trousers:1.4), loose baggy silhouette, relaxed straight wide legs, slightly pooled trouser hems, (chunky black leather derby shoes:1.4), thick black lug soles, rounded square toes"
   },
