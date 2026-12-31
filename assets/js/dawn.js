@@ -217,6 +217,13 @@ const models = [
     "owner": "Atoka_Lie@X",
     "image": "assets/images/characters/model-ato.webp",
     "prompt": "1boy, exceptionally beautiful young man, delicate and fragile-looking masculine appearance, ethereal beauty, soft and gentle facial features, pale porcelain skin, slender physique, delicate body frame, narrow shoulders, elegant slender neck, light pale platinum blonde hair, extremely long silky platinum blonde hair reaching below the waist, soft flowing hair, naturally loose layered hairstyle, loosely tied low ponytail at the nape of the neck, low-tied long hair, long delicate side locks cascading over his shoulders, wispy face-framing strands, soft airy bangs, pale sky-blue eyes, clear translucent light blue iris, gentle drooping eyes, delicate eyelashes, one eye completely covered with clean white medical bandages, neatly wrapped bandage covering one eye, slightly messy loose hair strands, faintly melancholic expression, fragile and innocent appearance, quiet mysterious aura, graceful and elegant atmosphere"
+  },
+  {
+    "id": "debi",
+    "name": "데비",
+    "owner": "",
+    "image": "assets/images/characters/model-debi.webp",
+    "prompt": "solo, male, slender body, 1.5::curled black goat horns::,\nred eyes, narrow eyes, 1.5::glasses::, messy bangs covering eyebrows, 1.5::floor-length black hair::, sharp pointed teeth, multiple ear piercings, 1.5::human ears::,\ndemon tail, 1.5::disheveled oversized black suit::, loose-fitting black suit jacket, loosely worn black necktie, white chunky ugly sneakers,"
   }
 ];
 // SC-002 윤지현 및 시로는 보류. 기존 원문 레퍼런스 데이터 수정 없음.
@@ -472,7 +479,7 @@ function showModelSheets(m,back){
  display(0);show(m.name+" · 레퍼런스 시트",body);
 }
 // Model ID-photo framing: preserve original assets, crop only the card preview.
-const modelPhotoFrames={"phoebe":["320.000%","49.902%","2%"],"dongbaek":["330.323%","50.391%","2%"],"byeoldal":["320.000%","49.805%","2%"],"ibi":["181.867%","49.413%","2%"],"onda":["194.857%","50.147%","2%"],"lee-gangdol":["257.101%","50.169%","2%"],"shinwol":["330.667%","49.899%","-4%"],"shasha":["262.564%","49.805%","2%"],"euak":["246.389%","49.718%","2%"],"seorin":["284.444%","49.805%","2%"],"seoyeon":["315.077%","49.805%","2%"],"ireum":["325.079%","49.609%","2%"],"mijeong":["315.077%","48.145%","2%"],"uren":["149.153%","51.477%","0%"]};
+const modelPhotoFrames={"debi":["210%","50%","0%"],"phoebe":["320.000%","49.902%","2%"],"dongbaek":["330.323%","50.391%","2%"],"byeoldal":["320.000%","49.805%","2%"],"ibi":["181.867%","49.413%","2%"],"onda":["194.857%","50.147%","2%"],"lee-gangdol":["257.101%","50.169%","2%"],"shinwol":["330.667%","49.899%","-4%"],"shasha":["262.564%","49.805%","2%"],"euak":["246.389%","49.718%","2%"],"seorin":["284.444%","49.805%","2%"],"seoyeon":["315.077%","49.805%","2%"],"ireum":["325.079%","49.609%","2%"],"mijeong":["315.077%","48.145%","2%"],"uren":["149.153%","51.477%","0%"]};
 function renderModel(m){
  const card=node("article","glass character-card model-card");
  const photo=image(m.image,m.name+" 대표 이미지",m.portraitCrop?"model-portrait-crop":"");
