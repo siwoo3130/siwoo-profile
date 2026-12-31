@@ -221,7 +221,7 @@ const models = [
   {
     "id": "debi",
     "name": "데비",
-    "owner": "",
+    "owner": "Dev_H666@X",
     "image": "assets/images/characters/model-debi.webp",
     "prompt": "solo, male, slender body, 1.5::curled black goat horns::,\nred eyes, narrow eyes, 1.5::glasses::, messy bangs covering eyebrows, 1.5::floor-length black hair::, sharp pointed teeth, multiple ear piercings, 1.5::human ears::,\ndemon tail, 1.5::disheveled oversized black suit::, loose-fitting black suit jacket, loosely worn black necktie, white chunky ugly sneakers,"
   }
