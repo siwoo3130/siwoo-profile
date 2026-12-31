@@ -203,6 +203,13 @@ const models = [
     "owner": "SC_03_003@X",
     "image": "assets/images/characters/model-illi.webp",
     "prompt": "1girl, solo, 성인 여성, (매우 창백한 우유빛 파스텔 하늘색 머리:1.4), 길고 풍성한 웨이브 머리, 가르마, 앞머리 없음, 회색 아몬드형 눈, 긴 속눈썹, 흰 피부, 홍조 띤 볼, 섬세한 타원형 얼굴, 작은 코, 윤기 나는 빨간 입술, 슬렌더한 체형"
+  },
+  {
+    "id": "mukrin",
+    "name": "묵린",
+    "owner": "dbgus0716@X",
+    "image": "assets/images/characters/model-mukrin.webp",
+    "prompt": "1man, solo, adult male, late twenties to early thirties, tall, handsome mature man, masculine elegance, refined appearance, naturally fair healthy skin, defined masculine facial structure, sharp jawline, straight prominent nose bridge, 1.2::long narrow eyes, sharply defined eyes, slightly upturned outer corners::, 1.3::deep amber golden irises, calm penetrating gaze, naturally round human pupils::, nonchalant expression, composed aloof demeanor, quiet confidence, 1.3::deep ink-black hair, waist-length long hair, silky straight hair, glossy smooth texture, high ponytail, long flowing ponytail, simple black hair tie::, neatly arranged crown, soft natural bangs slightly covering eyebrows, long face-framing strands on both sides, 1.2::broad shoulders, large skeletal frame, tall athletic physique, moderately defined muscles, naturally muscular male model build::, large hands, long slender fingers, prominent knuckles, subtle visible veins, elegant masculine hands, realistic anatomy, natural proportions, intricate facial details"
   }
 ];
 // SC-002 윤지현 및 시로는 보류. 기존 원문 레퍼런스 데이터 수정 없음.
