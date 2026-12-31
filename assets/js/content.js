@@ -547,6 +547,12 @@ const CONTENT = {
       "alt": "Atoka_derin@X에게 받은 새벽비의 연금술사 시우 영상",
       "creator": "Atoka_derin@X",
       "date": "2026.12.27"
+    },
+    {
+      "image": "assets/images/gifts/gift-046-01.webp",
+      "alt": "Seol_On_Meow@X에게 받은 푸른 한복 차림으로 복주머니를 건네는 새해 선물 일러스트",
+      "creator": "Seol_On_Meow@X",
+      "date": "2026.12.31"
     }
   ],
   // 04. 투고 리스트
