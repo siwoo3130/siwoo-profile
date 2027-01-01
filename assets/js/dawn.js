@@ -231,6 +231,13 @@ const models = [
     "owner": "bulu_ovo@X",
     "image": "assets/images/characters/model-bulu.png",
     "prompt": "[외형]\n1boy, male, slender, silver beige hair, electric periwinkle inner hair, long hair, high half-up ponytail, voluminous fluffy hair, thick layered bangs, softly parted fluffy fringe, long wispy bangs partially covering eyebrows, irregular flowing front strands, heavily layered side hair, multiple feathered side layers, voluminous face-framing layers, cheek-length short side layers, long flowing side locks, wispy strands framing both cheeks, long flowing ponytail, visible electric periwinkle inner hair, pale icy blue eyes, vertical slit pupils, relaxed almond-shaped eyes, calm indifferent gaze, subtle ennui, pair of symmetrical black dragon horns growing from both sides of the crown, thick horn bases, upward-curving horns, slightly inward-curved tips, smooth solid horns, sharp tapered tips, (black scale tattoo on neck:1.5), (intricate overlapping reptilian scales:1.4), (individual curved scale-shaped ink patterns:1.4), (dense black scale-pattern tattoo:1.5), (detailed black ink linework:1.3), (dark scale-shaped shading:1.3),\n\n[복장] \nwhite dress shirt, 1.5::black necktie::, loosened necktie, black leather trench coat, black leather gloves, single black leather strap across the chest, one horizontal chest strap, single silver metal buckle,\n\n[꼬리] \nlong black dragon tail, thick muscular tail, black reptilian scales, pointed tail tip"
+  },
+  {
+    "id": "ganam",
+    "name": "가남",
+    "owner": "SC_05_008",
+    "image": "assets/images/characters/model-ganam.png",
+    "prompt": "(1boy:1.3), (solo:1.3), (adult man:1.3), late 20s, male focus,\n(breathtakingly handsome:1.5), (korean webtoon male lead, manhwa style:1.4), (slim sharp jawline:1.4), high straight nose, (sharp upturned narrow eyes:1.3), long eyelashes, dark eyes, flawless pale skin,\n(red mohawk:1.6), (tall spiked bright red hair strip along center of head:1.5), (shaved sides:1.5),\n(black sunglasses lowered on nose, eyes visible above sunglasses:1.4),\n(perverted grin:1.6), (lecherous smug expression:1.5), (wide crooked smile, teeth showing:1.4), (heavy blush across cheeks and nose:1.4), (leering gaze:1.4), one eyebrow raised, sweat drop, comedic,\nbroad shoulders, long neck, prominent adam's apple, fit muscular build"
   }
 ];
 // SC-002 윤지현 및 시로는 보류. 기존 원문 레퍼런스 데이터 수정 없음.
