@@ -7,7 +7,7 @@ JOURNAL_RECORDS.push({
   "images": [
     {
       "src": "assets/images/ref053-night-sky-lake.webp",
-      "caption": "GPT버전 | 모델 윤세현 | 세로형 3:5 기준",
+      "caption": "GPT버전 | 모델 윤세현",
       "alt": "밤하늘: 호수 — 윤세현"
     }
   ],
