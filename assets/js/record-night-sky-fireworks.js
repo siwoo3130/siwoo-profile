@@ -7,7 +7,7 @@ JOURNAL_RECORDS.push({
   "images": [
     {
       "src": "assets/images/ref052-fireworks-gpt.webp",
-      "caption": "GPT 예시 | 모델: 이도연 / 1:3 출력예시",
+      "caption": "GPT 예시 | 모델: 이도연",
       "alt": "밤하늘: 불꽃놀이 — GPT 겨울 예시, 이도연"
     },
     {
