@@ -297,7 +297,6 @@ const slotName = s => s === '[CHARACTER_APPEARANCE]' || /^\[Character appearance
 const isLook = s => /외형|의상정보|appearance/i.test(s);
 const fill = (t, v) => parts(t).map(x => x.slot && v[x.t]?.trim() ? v[x.t].trim() : x.t).join('');
 const engines = r => [...new Set(r.p.map(p => /pixai/i.test(p[0]) ? 'PixAI' : 'GPT'))];
-const hasSlots = r => r.p.some(p => slotsOf(p[1]).length);
 
 document.body.insertAdjacentHTML('beforeend','<dialog id="manual" aria-labelledby="manual-title"><h2 id="manual-title">직접 복사하기</h2><p>아래 내용을 길게 눌러 전체 선택 후 복사해 주세요.</p><textarea translate="no" aria-label="직접 복사할 내용" readonly></textarea><button type="button" class="go">닫기</button></dialog>');
 $('#manual button').onclick=()=>$('#manual').close();
@@ -534,13 +533,13 @@ function masonry(el, list, card, min) {
   list.forEach(x => { const k = h.indexOf(Math.min(...h)); col[k].push(card(x)); h[k] += x.r + .26; });
   el.innerHTML = col.map(c => `<div>${c.join('')}</div>`).join('');
 }
-const F = { '전체': r => !r.priv, 'GPT': r => !r.priv && engines(r).includes('GPT'), 'PixAI': r => engines(r).includes('PixAI'), '빈칸 채우기': hasSlots, '밤하늘 시리즈': r => r.t.startsWith('밤하늘'), '비공개형': r => r.priv }, RA = [...DATA.refs, ...DATA.priv];
+const F = { '전체': r => !r.priv, 'GPT': r => !r.priv && engines(r).includes('GPT'), 'PixAI': r => engines(r).includes('PixAI'), '밤하늘 시리즈': r => r.t.startsWith('밤하늘'), '비공개형': r => r.priv }, RA = [...DATA.refs, ...DATA.priv];
 let rf = '전체';
 function refs() {
   const q = $('#rq').value.trim().toLowerCase(), on = RA.filter(r => F[rf](r) && (r.t+' '+r.id+' '+r.idea).toLowerCase().includes(q));
   $('#rf').innerHTML = Object.keys(F).map(k => `<button type="button" class="chip" data-rf="${k}" aria-pressed="${k === rf}">${tr(k)} ${RA.filter(F[k]).length}</button>`).join('');
   if (!on.length) { $('#rl').innerHTML = `<p>${tr('찾은 레퍼런스가 없어요. 다른 말로 찾아보세요.')}</p>`; return; }
-  masonry($('#rl'), on.map(d => ({ d, r: d.im[d.cov][2] / d.im[d.cov][1] })), ({ d }) => { const m = d.im[d.cov]; return `<button type="button" class="card" data-ref="${d.id}"><img src="${img(m[0])}" width="${m[1]}" height="${m[2]}" loading="lazy" alt=""><span class="t">${esc(d.t)}<small>${d.id}</small></span><small>${d.priv ? tr('비공개형') : engines(d).join(', ')}${['REF-001', 'REF-002'].includes(d.id) ? ' · '+tr('리메이크 예정') : ''}</small>${hasSlots(d) ? '<em>'+tr('빈칸 채우기')+'</em>' : ''}</button>`; }, 250);
+  masonry($('#rl'), on.map(d => ({ d, r: d.im[d.cov][2] / d.im[d.cov][1] })), ({ d }) => { const m = d.im[d.cov]; return `<button type="button" class="card" data-ref="${d.id}"><img src="${img(m[0])}" width="${m[1]}" height="${m[2]}" loading="lazy" alt=""><span class="t">${esc(d.t)}<small>${d.id}</small></span><small>${d.priv ? tr('비공개형') : engines(d).join(', ')}${['REF-001', 'REF-002'].includes(d.id) ? ' · '+tr('리메이크 예정') : ''}</small></button>`; }, 250);
 }
 $('#rq').oninput = refs;
 $('#rf').onclick = e => { const b = e.target.closest('[data-rf]'); if (b) { rf = b.dataset.rf; refs(); } };
