@@ -74,7 +74,7 @@ header:not(.solid){background:linear-gradient(#090d244f,transparent);text-shadow
 .ref-links svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .share-note{font-size:13px;color:var(--soft);margin-top:8px}
 @media(max-width:480px){.prompt-tools>*{width:100%}.prompt-tools button{flex:1;padding-inline:6px}}
-</style><link rel="stylesheet" href="language.css?v=20270101-dialog"><script src="language.js"></script></head><body>
+</style><link rel="stylesheet" href="language.css?v=20270101-header"><script src="language.js"></script></head><body>
 <header id="hd"><div class="w"><nav aria-label="주 메뉴"><a href="#chars">캐릭터</a><a href="#refs">레퍼런스</a><a href="#gifts">선물</a><a href="#notices">공지</a></nav></div></header>
 <canvas id="rain" aria-hidden="true"></canvas>
 
@@ -315,11 +315,6 @@ async function copy(text, btn) {
 document.body.insertAdjacentHTML('beforeend', `<dialog id="dlg" aria-labelledby="dlg-t"><button id="dlg-x" autofocus type="button" aria-label="닫기">닫기</button><div id="dlg-b"></div></dialog>`);
 const dlg = $('#dlg');
 $('#hd .w').insertAdjacentHTML('beforeend',languagePicker());
-$('#dlg-x').insertAdjacentHTML('afterend',`<div class="dialog-languages" role="group" aria-label="언어 선택">
-  <button type="button" data-locale="ko" lang="ko" aria-label="한국어">KR</button>
-  <button type="button" data-locale="ja" lang="ja" aria-label="日本語">JP</button>
-  <button type="button" data-locale="en" lang="en" aria-label="English">EN</button>
-</div>`);
 let refreshPrompt=null;
 $('#dlg-x').onclick = () => dlg.close();
 dlg.addEventListener('close', () => $('#dlg-b').querySelector('video')?.pause());
@@ -633,7 +628,6 @@ function refreshLanguage(){
   clearTimeout($('#link')._t);
   $('#link').textContent='이 별자리 링크';
   translateUI(document);
-  dlg.querySelectorAll('[data-locale]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.locale===locale.code)));
   $('#link').dataset.was=tr('이 별자리 링크');
   $('#nl').innerHTML=DATA.notices.map(n=>`<article><h3>${esc(tr(n.title))}</h3><p>${esc(n.text.replace(/■ /g,'').split('\n').map(tr).join('\n'))}</p></article>`).join('');
   $('#cast').querySelectorAll('img').forEach((el,i)=>el.alt=DATA.chars[i].n+' '+tr('대표 이미지'));
@@ -650,7 +644,6 @@ function chooseLanguage(code){
   lastSize='';layout();
 }
 $('#hd .langpick select').addEventListener('change',e=>chooseLanguage(e.currentTarget.value));
-dlg.querySelectorAll('[data-locale]').forEach(b=>b.addEventListener('click',()=>chooseLanguage(b.dataset.locale)));
 function night() { const c = $('#stars'), b = $('#gifts'); c.width = b.clientWidth; c.height = b.clientHeight; const x = c.getContext('2d'); x.fillStyle = '#fff'; for (let i = 0; i < c.width * c.height / 4200; i++) { x.globalAlpha = .15 + Math.random() * .6; const s = Math.random() < .1 ? 2.2 : 1.1; x.fillRect(Math.random() * c.width, Math.random() * c.height, s, s); } }
 // #from-아이디 로 들어오면 그분의 별자리부터 보여 준다
 function route() {
