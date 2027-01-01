@@ -7,17 +7,17 @@ JOURNAL_RECORDS.push({
   "images": [
     {
       "src": "assets/images/ref051-starry-meadow-sehyeon.webp",
-      "caption": "모델: 윤세현 | 1:3 기준",
+      "caption": "모델: 윤세현",
       "alt": "밤하늘: 초원 — 윤세현"
     },
     {
       "src": "assets/images/ref051-starry-meadow-jihyeon.webp",
-      "caption": "모델: 윤지현 | 1:3 기준",
+      "caption": "모델: 윤지현",
       "alt": "밤하늘: 초원 — 윤지현"
     },
     {
       "src": "assets/images/ref051-starry-meadow-sihyeon.webp",
-      "caption": "모델: 윤시현 | 1:3 기준",
+      "caption": "모델: 윤시현",
       "alt": "밤하늘: 초원 — 윤시현"
     },
     {
