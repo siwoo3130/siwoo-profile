@@ -97,8 +97,6 @@ const labels={
 '캐릭터 외형 및 의상':['キャラクターの外見と衣装','Character appearance and outfit'],
 '캐릭터 및 의상정보':['キャラクターと衣装の詳細','Character and outfit details'],
 '캐릭터 외형정보':['キャラクターの外見の詳細','Character appearance details'],
-'PixAI Tsubaki 3.5 테스트 기반 · v1.1 · 특정 LoRA 불필요 · 네거티브 프롬프트 미사용':['PixAI Tsubaki 3.5 でテスト済み · v1.1 · 特定の LoRA は不要 · ネガティブプロンプトなし','Tested with PixAI Tsubaki 3.5 · v1.1 · No specific LoRA required · No negative prompt used'],
-'PixAI는 개선안이 나오는대로 업데이트 하겠습니다.':['PixAI 版は改良でき次第、更新します。','I’ll update the PixAI version when the revision is ready.'],
 '나이':['年齢','Age'],'성별':['性別','Gender'],'신장':['身長','Height'],'소속':['所属','Affiliation'],'사원번호':['社員番号','Employee ID'],
 '과거 기록':['経歴','Background'],'대표 이미지':['メイン画像','portrait'],
 '받은 선물':['いただいたギフト','Gifts received'],
