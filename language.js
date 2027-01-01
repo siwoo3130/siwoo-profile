@@ -39,9 +39,8 @@ const locale = (() => {
   };
 })();
 const labels={
-'【시네마틱: 황혼】':['【シネマティック：黄昏】','【Cinematic: Twilight】'],
-'같은 황혼, 서로 다른 이야기.':['同じ黄昏、異なる物語。','The same twilight, different stories.'],
-'캐릭터가 영화의 장르를 결정합니다.':['キャラクターが映画のジャンルを決めます。','The character defines the film’s genre.'],
+'시네마틱: 황혼':['シネマティック：黄昏','Cinematic: Twilight'],
+'노을을 등지고 상대를 보는 감성으로.':['夕焼けを背に、相手を見つめる情感で。','The feeling of gazing at someone with the sunset at your back.'],
 '언어 선택':['言語を選択','Choose language'],
 '주 메뉴':['メインメニュー','Main menu'],
 '캐릭터':['キャラクター','Characters'],

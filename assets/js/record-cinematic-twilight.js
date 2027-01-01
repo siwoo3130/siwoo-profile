@@ -1,10 +1,10 @@
 JOURNAL_RECORDS.push({
   "id": "cinematic-twilight",
   "number": "REF-013",
-  "title": "【시네마틱: 황혼】",
+  "title": "시네마틱: 황혼",
   "category": "illustration",
   "created": "2027.01.01",
-  "idea": "같은 황혼, 서로 다른 이야기.\n캐릭터가 영화의 장르를 결정합니다.\n부디, 즐겨주세요.\nどうか、お楽しみください。",
+  "idea": "노을을 등지고 상대를 보는 감성으로.",
   "images": [
     {
       "src": "assets/images/ref013-cinematic-twilight-sehyeon.webp",
