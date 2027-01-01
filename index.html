@@ -103,7 +103,6 @@ header:not(.solid){background:linear-gradient(#090d244f,transparent);text-shadow
 .dock a{background:var(--acc);color:#fff}
 @media(max-width:720px){
  .sc::before{inset:-5%;mask-image:linear-gradient(#000 45%,transparent 85%)}
- .sc .art{left:var(--phone-center);width:100%;width:min(var(--phone-width),var(--width));height:calc(100% - 126px);-webkit-mask-image:linear-gradient(#000 78%,transparent),linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(#000 78%,transparent),linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-composite:intersect}
  .sc .tx{text-shadow:0 1px 5px #14162a}
  .sc .tx{width:calc(100% - 84px);bottom:16px}.sc p{margin:2px 0 10px;font-size:15px}
  .name{top:68px}.name h1{font-size:13.5px;line-height:1.7}.step{right:0}
@@ -113,9 +112,21 @@ header:not(.solid){background:linear-gradient(#090d244f,transparent);text-shadow
  header:not(.solid) .w{justify-content:flex-start;padding-left:max(0px,5vw - 28px)}
  header:not(.solid) nav a{padding-inline:9px}
 }
+/* 앱 내부에서 높이가 줄어도 메뉴, 작품, 설명, 복사 바에 각자 자리를 준다. */
 @media(max-width:720px) and (min-height:561px), (max-width:559px){
- .sc .art{height:calc(100% - 148px);mask-image:linear-gradient(#000 86%,transparent),linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
- .sc:nth-child(4) .art{top:30px;height:calc(100% - 178px);mask-image:linear-gradient(transparent,#000 6%,#000 80%,transparent),linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+ .sc{display:grid;grid-template-rows:minmax(0,1fr) auto;padding-top:48px}
+ .sc .tx{position:relative;bottom:auto;left:auto;margin:0 0 16px max(5vw,18px)}
+ .sc[data-scene="REF-010"]{--fade-start:97%}
+ .art-window{position:relative;overflow:hidden;min-height:0;
+   -webkit-mask-image:linear-gradient(transparent,#000 7%,#000 var(--fade-start,91%),transparent);
+   mask-image:linear-gradient(transparent,#000 7%,#000 var(--fade-start,91%),transparent)}
+ /* 원본 높이와 인물 중심점을 기준으로 확대한다. 너비가 바뀌어도 세로 구도는 고정된다. */
+ .sc .art{top:var(--phone-y);left:var(--phone-center);width:auto;height:var(--phone-height);
+   transform:translate(var(--phone-x),calc(-1 * var(--phone-y)));
+   -webkit-mask-image:linear-gradient(90deg,transparent,#000 13%,#000 87%,transparent);
+   mask-image:linear-gradient(90deg,transparent,#000 13%,#000 87%,transparent)}
+ .sc::before{opacity:.62}
+ .sc::after{content:"";position:absolute;inset:0 0 auto;height:68px;background:linear-gradient(#090d2455,transparent);pointer-events:none}
 }
 @media(max-height:560px) and (min-width:560px){ /* 휴대폰을 눕혔을 때 */
  .name{top:62px}.name h1{writing-mode:horizontal-tb;font-size:14px;line-height:1.5;margin:0}
@@ -450,18 +461,18 @@ document.addEventListener('click', e => {
 </script><script>{
 const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
 
-/* ---------- 첫 장면: 밤하늘 시리즈 [번호, 몇 번째 그림, 하늘색, 세로 초점%, 최대 폭(화면 높이 기준), 가로 중심%, 모바일 폭%, 모바일 중심%] ---------- */
+/* 작품, 그림, 배경색, PC 초점/폭/중심, 모바일 높이/세로 초점/가로 기준점/화면 중심 (%) */
 const S = [
- ['REF-003', 0, '#191d38', 94, 81, 69, 114, 54],
- ['REF-007', 2, '#232c50', 95, 81, 61, 119, 34],
- ['REF-008', 1, '#1f2750', 100, 126, 69, 154, 50],
- ['REF-009', 0, '#2a3672', 0, 70, 69, 108, 50],
- ['REF-010', 0, '#7b6484', 96, 65, 70, 108, 54]
+ ['REF-003', 0, '#191d38', 94, 81, 69, 198, 88, 48, 52],
+ ['REF-007', 2, '#232c50', 95, 81, 61, 285, 95, 70, 57],
+ ['REF-008', 1, '#1f2750', 100, 126, 69, 252, 100, 51, 50],
+ ['REF-009', 0, '#2a3672', 0, 70, 69, 118, 0, 50, 50],
+ ['REF-010', 0, '#7b6484', 96, 65, 70, 108, 94, 46, 50]
 ];
 const ref = id => DATA.refs.find(r => r.id === id);
-$('#scs').innerHTML = S.map(([id, k, , y, w, x, mw, mx]) => {
+$('#scs').innerHTML = S.map(([id, k, , y, w, x, mh, my, anchor, mx]) => {
  const r = ref(id), src = img(r.im[k][0], 1);
- return `<article class="sc" style="--photo:url('${src}');--focus:${y}%;--width:${w}cqh;--center:${x}%;--phone-width:${mw}%;--phone-center:${mx}%"><img class="art" src="${src}" alt="${esc(r.t)}"><div class="tx"><h2>${esc(r.t)}</h2><p>${esc(r.idea)}</p><button type="button" class="bt" data-ref="${id}">프롬프트 열기</button></div></article>`; }).join('');
+ return `<article class="sc" data-scene="${id}" style="--photo:url('${src}');--focus:${y}%;--width:${w}cqh;--center:${x}%;--phone-height:${mh}%;--phone-y:${my}%;--phone-x:-${anchor}%;--phone-center:${mx}%"><div class="art-window"><img class="art" src="${src}" alt="${esc(r.t)}"></div><div class="tx"><h2>${esc(r.t)}</h2><p>${esc(r.idea)}</p><button type="button" class="bt" data-ref="${id}">프롬프트 열기</button></div></article>`; }).join('');
 $('#step').innerHTML = S.map(([id], i) => `<button type="button" data-go="${i}" aria-label="${esc(ref(id).t)}"></button>`).join('');
 const st=$('#home'),scs=[...document.querySelectorAll('.sc')],dots=[...document.querySelectorAll('#step [data-go]')];
 const pause=document.createElement('button');
